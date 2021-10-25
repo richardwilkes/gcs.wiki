@@ -3,7 +3,7 @@ By default, any new character will start with the default 10 in all **Basic Attr
 
 Any value in an underlined, blue (by default) field, including attributes and character description, can be changed by editing the value in the field.
 
-## Adding Advantages, Skills, Spells, and Equipment
+## Adding Advantages, Skills, Spells, Equipment, and Notes
 To add **Advantages**, **Skills**, **Spells**, or **Equipment** to your character, do the following.
 If using an item already available in the **Master Library** or any other Library:
 - Drag the item from the Library file onto a blank space on the edge of the character sheet, *or* onto the space corresponding to the type of item (e.g. an Advantage, Disadvantage, Perk, or Quirk will go in the **Advantages & Disadvantages** section, if one is present.
