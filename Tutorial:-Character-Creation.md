@@ -1,5 +1,5 @@
 To create a new character in GCS, go to `File` -> `New File...` -> `New Character Sheet`, or press `Ctrl+N`/`⌘ Cmd+N` on your keyboard.
-By default, any new character will start with the default 10 in all **Basic Attributes**, 250 unspent **Character Points**, and no **Advantages** or **Skills**, save for **Natural Attacks** (see B271). The character will also start with a random name and description, and your computer's current username in the **Player** field. To change any of these settings, see [Editing Default Settings]().
+By default, any new character will start with the default 10 in all [Basic Attributes](), a **Humanoid** [Hit Location Table]() 250 unspent [Character Points](), and no [Advantages]() or [Skills](), save for [Natural Attacks](). The character will also start with a random name and description, and your computer's current username in the **Player** field. To change any of these settings, see [Editing Default Settings]().
 
 Any value in an underlined, blue (by default) field, including attributes and character description, can be changed by editing the value in the field.
 
