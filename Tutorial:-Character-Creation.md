@@ -1,4 +1,3 @@
-# Tutorial: Character Creation
 To create a new character in GCS, go to `File` -> `New File...` -> `New Character Sheet`, or press `Ctrl+N`/`⌘ Cmd+N` on your keyboard.
 By default, any new character will start with the default 10 in all **Basic Attributes**, 100 unspent **Character Points**, and no **Advantages** or **Skills**, save for **Natural Attacks** (see B271).
 
