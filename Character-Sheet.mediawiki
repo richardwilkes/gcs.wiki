@@ -5,5 +5,5 @@ A character sheet is whole point to this program really. An electronic, automate
 Select File -> New Character Sheet
 
 =Related=
-[[Settings]]
+[[Default Sheet Settings]]<br/>
 [http://www.sjgames.com/gurps/ This guy]
