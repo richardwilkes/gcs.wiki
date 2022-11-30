@@ -1,0 +1,5 @@
+Notes is a free form field on a number of panels. The field contents appear in the [[Character Sheet|character sheet]] under the title of the element.
+
+=Variations=
+==Container==
+The data is not carried to the character sheet.
