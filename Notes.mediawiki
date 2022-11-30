@@ -1,17 +1,10 @@
 =Usage=
-This is a free form field, as part of a parent element. This field allows hard returns but not tabs. Field contents appear under the title of the element.
+This is a free form field, as part of a parent element. This field allows hard returns but not tabs. Field contents appear under the title of the parent element.
 
 Notes are displayed in the [[Character Sheet]].
 
 =Related=
-[[Note]] which has similar, but not the same, functionality.
+[[Note]] (similar, but not the same, functionality)
 
 ==Parent==
-Elements including the Notes field:
-* [[Container]]
-* [[Equipment]]
-* [[Equipment Modifier]]
-* [[Skill]]
-* [[Spell]]
-* [[Trait]]
-* [[Trait Modifier]]
+[[Container]], [[Equipment]], [[Equipment Modifier]], [[Skill]], [[Spell]], [[Trait]], [[Trait Modifier]]
