@@ -7,7 +7,10 @@ Notes are displayed in the [[Character Sheet]].
 ==VTT Notes==
 Used for Virtual Table Top notes. This data is not displayed. An element must be edited to view the VTT Notes contents.
 
-=Parent=
+=Related=
+[[Note]] which has similar, but not the same, functionality.
+
+==Parent==
 Elements including the Notes field:
 * [[Container]]
 * [[Spell]]
@@ -15,6 +18,3 @@ Elements including the Notes field:
 * [[Equipment Modifier]]
 * [[Trait]]
 * [[Trait Modifier]]
-
-=Related=
-[[Note]] which has similar, but not the same, functionality.
