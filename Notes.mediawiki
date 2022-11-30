@@ -13,8 +13,9 @@ Used for Virtual Table Top notes. This data is not displayed. An element must be
 ==Parent==
 Elements including the Notes field:
 * [[Container]]
-* [[Spell]]
 * [[Equipment]]
 * [[Equipment Modifier]]
+* [[Skill]]
+* [[Spell]]
 * [[Trait]]
 * [[Trait Modifier]]
