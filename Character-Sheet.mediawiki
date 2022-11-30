@@ -1,0 +1,9 @@
+A character sheet is whole point to this program really. An electronic, automated GURPS Character Sheet. Unless noted, when referencing the '''Character Sheet''' it means both the displayed, exported and printed character sheet.
+
+=Usage=
+=New=
+Select File -> New Character Sheet
+
+=Related=
+[[Settings]]
+[http://www.sjgames.com/gurps/ This guy]
