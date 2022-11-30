@@ -1,4 +1,4 @@
-A character sheet is whole point to this program really. An electronic, automated GURPS Character Sheet. Unless noted, when referencing the '''Character Sheet''' it means both the displayed, exported and printed character sheet.
+A character sheet is whole point to this program really. An electronic, automated GURPS Character Sheet. Unless noted, when referencing the '''Character Sheet''' it includes the displayed, exported and printed character sheets.
 
 =Usage=
 ==New==
