@@ -1,11 +1,7 @@
 =Usage=
-==Notes==
-Notes is a free form field as part of a number of elements. This field allows hard returns but not tabs. The field contents appears under the title of the element. When applied, the Notes value is included in whatever parent they are applied to.
+This is a free form field, as part of a parent element. This field allows hard returns but not tabs. Field contents appear under the title of the element.
 
 Notes are displayed in the [[Character Sheet]].
-
-==VTT Notes==
-Used for Virtual Table Top notes. This data is not displayed. An element must be edited to view the VTT Notes contents.
 
 =Related=
 [[Note]] which has similar, but not the same, functionality.
