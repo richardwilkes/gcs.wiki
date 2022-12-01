@@ -19,7 +19,7 @@ Double click to add or change a picture. Select a file, don't just draw on the s
 Select Edit -> Clear Portrait to remove the picture.
 
 ==Identity==
-These are all [[free form]] fields. Hard Return won't work.
+These are all free form fields. Hard Return won't work.
 
 ==Miscellaneous==
 The dates are automated. The Player name is free form.
