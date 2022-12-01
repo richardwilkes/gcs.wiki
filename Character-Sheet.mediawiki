@@ -1,32 +1,42 @@
-A character sheet is whole point to this program really. An electronic, automated GURPS Character Sheet. Unless noted, when referencing the '''Character Sheet''' it includes the displayed, exported and printed character sheets.
+A character sheet is pretty much the whole point to this program. An electronic, automated, GURPS Character Sheet. This will save so much of your time, you'll be able to learn how to cook donuts and speak Norwegian. Unless noted, when referencing the '''Character Sheet''' it includes the displayed, exported and printed character sheets.
 
 =Usage=
-Pretty much all of the character sheet is defined by [http://www.sjgames.com these guys], and they can provide you with all the answers you could possible want. There is no doubt it is just that easy to go there and ask. No doubt.
-
-And while you are there, ask about Vehicles 4e.
+Pretty much all of the character sheet is defined by [http://www.sjgames.com these guys], and they can provide you with all the answers you could possible want. And no doubt it is just that easy to go there and ask. No doubt. And while you're there, ask about Vehicles 4e.
 
 Only GCS specific functions will be discussed here.
 
 ==New==
 Select File -> New Character Sheet
 
-=Fields=
+Depending on [[Default Sheet Settings]] a panel will appear with stuff in it.
+
+=Field Sets=
 Some fields are [[free form]] and some are formatted. Some of the formats depend on the sheet settings. Some fields are calculated and you can't directly change them.
 
-==Calculated==
-Miscellaneous dates, Points (except the edit), Basic Damage, some Secondary Attributes.
+==Portrait==
+Double click to add or change a picture. Select a file, don't just draw on the screen and click Open.
 
-Reaction and Condition are populated based on character creation options.
+Select Edit -> Clear Portrait to remove the picture.
 
-Melee Weapon and Ranged Weapon lists are populated based on weapons in the Carried Equipment list.
+==Identity==
+These are all [[free form]] fields. Hard Return won't work.
 
-==Formatted==
-Height, Weight, Size, TL, all Primary Attributes, most Secondary Attributes, all Point Pools
+==Miscellaneous==
+The dates are automated. The Player name is free form.
 
-Altering attributes or Point Pools will alter calculated values, including Character Points. For the attributes, that is part of creating and growing a character. For the point pools, the first numbers reflect the character current state. It is best just to leave the second numbers alone.
+==Points==
+This is a calculated break down of available and used character points. The calculation works on the given total. The edit button in the title allows you to alter the given total by editing the Point Record.
 
-==Unformatted==
-Name, Title, Organization, Player, Gender, Age, Birthday, Religion, Hair, Eyes, Skin, Hand
+The Point Record is a list of point changes, plus or minus. The initial default is 150, which is accepted as reasonable in most of the known galaxy. Using this record is not required. You can just keep changing the first record and no one will know.
+
+===Points Record===
+Add a record with the "plus" icon. Remove a specific record with the "trash" icon next to each record. If all records are deleted, the Point total is 0. There are also [[Save and Cancel]] icons.
+
+First field is the record date, in a specific format. You can change the value, but it won't go well unless you follow the format.
+
+Second field is the addition or subtraction. The format is a signed floating point number. Yes, you can put in decimal fractions of a point. Why? Because, some traits and skills allow half points. And some really mean GMs assign them.
+
+Third field is a reason. "Just because" is perfectly acceptable.
 
 =Related=
 [[Default Sheet Settings]]<br/>
