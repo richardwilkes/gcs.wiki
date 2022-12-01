@@ -7,7 +7,7 @@ On the container's context menu, there are options to nest, edit, duplicate, del
 
 Containers are displayed in the Character Sheet as a named sub-grouping of elements.
 
-For reusable containers, set up container in a library, with all the elements as needed. The container can then be added to any number of templates as [[unlinked elements]].
+For reusable containers, set up container in a library, with all the elements as needed. The container can then be added to any number of templates as [[unlinked data]].
 
 =Fields=
 ==Name==
