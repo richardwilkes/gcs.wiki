@@ -1,35 +1,47 @@
-A character sheet is pretty much the whole point to this program. An electronic, automated, GURPS Character Sheet. This will save so much of your time, you'll be able to learn how to cook donuts and speak Norwegian. Unless noted, when referencing the '''Character Sheet''' it includes the displayed, exported and printed character sheets.
+A character sheet is pretty much the whole point to this program. An electronic, automated, GURPS Character Sheet. This will save so much of your time, you'll be able to learn how to cook donuts and speak Norwegian. Unless noted, when referencing the **Character Sheet** it includes the displayed, exported and printed character sheets.
 
-=Usage=
-Pretty much all of the character sheet is defined by [http://www.sjgames.com these guys], and they can provide all the possible answers. And no doubt it is just that easy to go there and ask. No doubt. And while there, ask about Vehicles 4e.
+# Usage
+Pretty much all of the character sheet is defined by [these guys](http://www.sjgames.com), and they can provide all the possible answers. And no doubt it is just that easy to go there and ask. No doubt. And while there, ask about Vehicles 4e.
 
 Only GCS specific functions are discussed here.
 
-==New==
-Select File -> New Character Sheet
+## New
+Create a new character sheet:\
+```Select File -> New Character Sheet```
 
 Depending on [[Default Sheet Settings]] a panel will appear with stuff in it.
 
-=Field Sets=
+## Building a Character
+The process is the same as in GURPS Basic Set Characters you bought (winkwinknudgenudge).
+
+* Set character point value
+* Set attribute
+* Add [[traits|Trait List]]
+* Add [[skills|Skill List]]
+
+Just that easy. Yeeeep.
+
+# Field Sets
 Some fields are [[free form]] and some are formatted. Some of the formats depend on the sheet settings. Some fields are calculated and you can't directly change them. Some fields are lists. To ''some'' it up, there are a lot of fields.
 
 None of these fields are required, but many auto populate or complain if you remove the value. The file will save regardless. The filename is not linked to any field value. Character sheets use .gcs extensions by default.
 
-==Portrait==
-Double click to add or change a picture. Select a file, don't just draw on the screen, and select Open.
+## Portrait
+Double click to add or change a picture. Select a file, don't just draw on the screen, and select Open. Or just drag and drop.
 
-Select Edit -> Clear Portrait to remove the picture.
+Remove the picture:\
+```Select Edit -> Clear Portrait```
 
-==Identity==
+## Identity
 These are all free form fields. Hard Return won't work.
 
-==Miscellaneous==
+## Miscellaneous
 The dates are automated. The Player name is free form.
 
-==Points==
+## Points
 This is a calculated break down of available and used character points. The calculation works on the given total. The edit button in the title allows you to alter the given total by editing the Point Record.
 
-===Points Record===
+### Points Record
 The Point Record is a list of point changes, plus or minus. The initial default is 150, which is accepted as reasonable in by everyone in the known galaxy, except Orks. Yes, those guys again. Using records is not required. You can just keep changing the first record and no one will know.
 
 Add a record with the "plus" icon. Remove a specific record with the "trash" icon next to each record. If all records are deleted, the Point total is 0. There are also [[Common icon]] tools.
@@ -40,70 +52,70 @@ Second field is the addition or subtraction. The format is a signed floating poi
 
 Third field is a reason. "Just because" is perfectly acceptable.
 
-==Description==
+## Description
 Height, Weight, Size, and TL are formatted fields. The rest are free form.
 
-==Primary Attributes==
+## Primary Attributes
 These are formatted fields and should be positive integers. Changing, or not changing, these is part of building a character.
 
-==Secondary Attributes==
+## Secondary Attributes
 All of these are calculated from the Primary Attributes. Most of these can be changed as part of the character build process. Again, positive integers are recommended.
 
-==Damage Table==
+## Damage Table
 That's not the title. The title will whatever the name of the character's body type. But, it's a damage table. It is all calculated, based on body type, armor, and more. It can't be directly changed.
 
-==Encumbrance, Move & Dodge==
+## Encumbrance, Move & Dodge
 Automatically calculated and can't be directly changed.
 
-==Basic Damage==
+## Basic Damage
 Automatically calculated and can't be directly changed.
 
-==Lifting & Moving Things==
+## Lifting & Moving Things
 Automatically calculated and can't be directly changed.
 
-==Point Pools==
+## Point Pools
 Automatically calculated. While both numbers can be changed, only changing the first number in each of the two sets would be meaningful. Changing these numbers would reflect the characters current health and fatigue. ... if you happen to be playing with a computer in front of you. Nerd.
 
-==Reaction==
+## Reaction
 This list is populated by trait and skill choices and can not be directly changed.
 
-==Condition==
+## Condition
 This list is populated by trait and skill choices and can not be directly changed.
 
-==Melee Weapon==
+## Melee Weapon
 This list is populated by traits and [[Carried Equipment]]. It can not be directly changed.
 
-==Ranged Weapon==
+## Ranged Weapon
 This list is populated by traits and [[Carried Equipment]]. It can not be directly changed.
 
-==Trait==
+## Trait
 A list of advantages, disadvantages, and quirks. The context menu and menu bar allows modification of this list.
 
 See [[Trait List]] for details on trait elements and modifications.
 
-==Skills/Technique==
+## Skills/Technique
 A list of skills and techniques. The context menu and menu bar allow modification of this list.
 
 See [[Skill List]] for details on skill and technique elements and modifications.
 
-==Spell==
+## Spell
 A list of spells. The context menu and menu bar allow modification of this list.
 
 See [[Spell List]] for details on spell elements and modifications.
 
-==Carried Equipment==
+## Carried Equipment
 A list of equipment in the characters pockets or pack. You have a pack, right? The context menu and menu bar allow modification of this list.
 
 See [[Carried Equipment List]] for details on equipment elements and modifications.
 
-==Other Equipment==
-A list of equipment in the characters pockets. Or pack. You have a pack, right? The context menu and menu bar allow modification of this list. This is stuff the character has some place, not on them at the moment.
+## Other Equipment
+A list of equipment in the characters pockets. Or pack. You have a pack, right? The context menu and menu bar allow modification of this list. This is stuff the character has some place, and not on them at the moment.
 
 See [[Other Equipment List]] for details on equipment elements and modifications.
 
-==Note==
-This is a list of [[Note]] elements. They could be added to the character sheet directly or added by a template.
+## Note
+This is a list of [[Note]] elements. They could be added to the character sheet directly or added by a template. These notes are intended to relate to the character, campaign, game play, or player. A note about the game, as opposed to [[Notes]].
 
-=Related=
-[[Default Sheet Settings]]<br/>
-[http://www.sjgames.com/gurps/ This guy]
+# Related
+[[Default Sheet Settings]]\
+[This guy](http://www.sjgames.com/gurps/)
