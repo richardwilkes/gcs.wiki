@@ -30,7 +30,7 @@ This is a calculated break down of available and used character points. The calc
 The Point Record is a list of point changes, plus or minus. The initial default is 150, which is accepted as reasonable in most of the known galaxy. Using this record is not required. You can just keep changing the first record and no one will know.
 
 ===Points Record===
-Add a record with the "plus" icon. Remove a specific record with the "trash" icon next to each record. If all records are deleted, the Point total is 0. There are also [[Common icons]] tools.
+Add a record with the "plus" icon. Remove a specific record with the "trash" icon next to each record. If all records are deleted, the Point total is 0. There are also [[Common icon]] tools.
 
 First field is the record date, in a specific format. You can change the value, but it won't go well unless you follow the format.
 
