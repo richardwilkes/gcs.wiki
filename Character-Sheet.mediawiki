@@ -1,8 +1,32 @@
 A character sheet is whole point to this program really. An electronic, automated GURPS Character Sheet. Unless noted, when referencing the '''Character Sheet''' it includes the displayed, exported and printed character sheets.
 
 =Usage=
+Pretty much all of the character sheet is defined by [http://www.sjgames.com these guys], and they can provide you with all the answers you could possible want. There is no doubt it is just that easy to go there and ask. No doubt.
+
+And while you are there, ask about Vehicles 4e.
+
+Only GCS specific functions will be discussed here.
+
 ==New==
 Select File -> New Character Sheet
+
+=Fields=
+Some fields are [[free form]] and some are formatted. Some of the formats depend on the sheet settings. Some fields are calculated and you can't directly change them.
+
+==Calculated==
+Miscellaneous dates, Points (except the edit), Basic Damage, some Secondary Attributes.
+
+Reaction and Condition are populated based on character creation options.
+
+Melee Weapon and Ranged Weapon lists are populated based on weapons in the Carried Equipment list.
+
+==Formatted==
+Height, Weight, Size, TL, all Primary Attributes, most Secondary Attributes, all Point Pools
+
+Altering attributes or Point Pools will alter calculated values, including Character Points. For the attributes, that is part of creating and growing a character. For the point pools, the first numbers reflect the character current state. It is best just to leave the second numbers alone.
+
+==Unformatted==
+Name, Title, Organization, Player, Gender, Age, Birthday, Religion, Hair, Eyes, Skin, Hand
 
 =Related=
 [[Default Sheet Settings]]<br/>
