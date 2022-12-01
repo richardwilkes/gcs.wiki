@@ -1,3 +1,5 @@
+This is a list of common tool bar icons. They are found on various panels.
+
 # Cancel
 A circle with a slash icon will cancel the changes and close the panel.
 
