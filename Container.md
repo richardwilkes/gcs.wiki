@@ -7,7 +7,7 @@ Containers can be nested to a depth greater than your patience to try and set th
 
 Containers are displayed in the Character Sheet as a named sub-grouping of elements.
 
-**Fancy Tip:** For reusable containers, set up container in a library, with all the elements as needed (e.g: an equipment inventory). The container can then be added to any number of templates or characters sheets, as [[unlinked data]].
+**Fancy Tip:** To setup a reusable container, set up the container in a library, with all the elements as needed (e.g: an equipment inventory). The container can then be added to any number of templates or characters sheets, as [[unlinked data]].
 
 # Fields
 Between all the various containers, some of these fields are not available and some appear after the container is first saved.
