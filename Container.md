@@ -3,7 +3,7 @@ Containers are elements that store other elements, for organizational or functio
 # Usage
 In the character sheet, containers pretty much just sit there. Holding stuff. As part of a template, a container can perform actions when the template is applied. The container context menus may have options to create, edit, duplicate, delete, and [[toggle the state|Toggle State]]. These actions affect the container and all contents.
 
-Containers can be nested to a depth greater than your patience to try and set them up. Nesting template containers with Template Choices configured is most likely not going to work out as expected. This is because, until a selection is made, the sub-container has zero points or count. This will defeat the template's depth first operation process. Just don't.
+Containers can be nested to a depth greater than your patience to try and set them up. Nesting template containers with Template Choices configured is most likely not going to work out as expected. This is because, until a selection is made, the sub-container has zero points or count. This will defeat the template's depth first operation process. So, just don't.
 
 Containers are displayed in the Character Sheet as a named sub-grouping of elements.
 
