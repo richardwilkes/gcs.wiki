@@ -29,7 +29,7 @@ Just that easy. Yeeeep.
 * Body Type: See [[Body Type]]
 
 # Field Sets
-Some fields are [[free form]] and some are formatted. Some of the formats depend on the sheet settings. Some fields are calculated and you can't directly change them. Some fields are lists. To ''some'' it up, there are a lot of fields.
+Some fields are [[free form data]] and some are formatted. Some of the formats depend on the sheet settings. Some fields are calculated and you can't directly change them. Some fields are lists. To ''some'' it up, there are a lot of fields.
 
 None of these fields are required, but many auto populate or complain if you remove the value. The file will save regardless. The filename is not linked to any field value. Character sheets use .gcs extensions by default.
 
