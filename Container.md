@@ -42,6 +42,7 @@ The three defaults means the template container and all its contents are duplica
 ## Enabled
 See [[Toggle State]]
 
-# Related
-## Parent
+# Parent
 Container, [[Equipment]], [[Skill]], [[Trait]]
+
+# Related
