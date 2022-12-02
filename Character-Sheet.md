@@ -48,18 +48,7 @@ These are all free form fields. Hard Return won't work.
 The dates are automated. The Player name is free form.
 
 ## Points
-This is a calculated break down of available and used character points. The calculation works on the given total. The edit button in the title allows you to alter the given total by editing the Point Record.
-
-### Points Record
-The Point Record is a list of point changes, plus or minus. The initial default is 150, which is accepted as reasonable in by everyone in the known galaxy, except Orks. Yes, those guys again. Using records is not required. You can just keep changing the first record and no one will know.
-
-Add a record with the "plus" icon. Remove a specific record with the "trash" icon next to each record. If all records are deleted, the Point total is 0. There are also [[Common icon]] tools.
-
-First field is the record date, in a specific format. You can change the value, but it won't go well unless you follow the format.
-
-Second field is the addition or subtraction. The format is a signed floating point number. Yes, decimal fractions are allowed. Why? Because, some traits and skills allow half points. And some really mean GMs assign them.
-
-Third field is a reason. "Just because" is perfectly acceptable.
+This is a calculated break down of available and used character points. The calculation works on the given total. The edit button in the title allows you to alter the given total by editing the [[Point Record]].
 
 ## Description
 Height, Weight, Size, and TL are formatted fields. The rest are free form.
