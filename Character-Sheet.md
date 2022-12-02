@@ -23,6 +23,11 @@ The process is the same as in GURPS Basic Set Characters you bought (winkwinknud
 
 Just that easy. Yeeeep.
 
+# Tool bar
+* Sheet settings: See [[Sheet Settings]]
+* Attributes: See [[Sheet Attributes]]
+* Body Type: See [[Body Type]]
+
 # Field Sets
 Some fields are [[free form]] and some are formatted. Some of the formats depend on the sheet settings. Some fields are calculated and you can't directly change them. Some fields are lists. To ''some'' it up, there are a lot of fields.
 
