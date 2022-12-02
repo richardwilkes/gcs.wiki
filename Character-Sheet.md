@@ -28,6 +28,8 @@ Some fields are [[free form]] and some are formatted. Some of the formats depend
 
 None of these fields are required, but many auto populate or complain if you remove the value. The file will save regardless. The filename is not linked to any field value. Character sheets use .gcs extensions by default.
 
+The Identity and Description fields with the crossed arrow icon beside them can be filled manually, by clicking the icon, or automatically with initial sheet values.
+
 ## Portrait
 Double click to add or change a picture. Select a file, don't just draw on the screen, and select Open. Or just drag and drop.
 
