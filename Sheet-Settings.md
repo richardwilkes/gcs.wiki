@@ -14,8 +14,8 @@ The menu bar option is available when a [[Character Sheet]] is active. Changes t
 # Fields
 * Damage Progression: sets an alternative damage systems (default: Basic Set)
 * Show 'xyz' cost adjustments: displays all the modifiers in-line with 'xyz', for you math whizzes
-* Show the title instead of thee name in the footer: does this really need an explanation?
-* Use Multiplicative Modifiers: this is a Powers thing, go read the book
+* Show the title instead of the name in the footer: does this really need an explanation?
+* Use Multiplicative Modifiers: a GURPS Powers thing, go read the book
 * Use Modifying Dice + Adds: an optional damage rule
 * Exclude unspent points from total: Is a character really that level if the points are unused? Does a bear pee in the woods if no one is there to hear?
 * Length Units: Metric or Imperial on various scales; use whatever you are use to
@@ -24,8 +24,8 @@ The menu bar option is available when a [[Character Sheet]] is active. Changes t
 * Page Settings: Used in printing and exporting
 * Block Layout: Arrangement of named blocks on the character sheet
   * default is how SJ Games designed it
-  * anything else is all on you
-  * blocks can be removed by not including them (e.g.: spells, in case of a non-magic campaign)
+  * block names case-insensitive but otherwise immutable
+  * blocks can be removed by not including them (e.g.: spells, for a non-magic campaign)
 
 # Parent
 [[Character Sheet]]
