@@ -3,8 +3,9 @@ This is a [[free form data]] field, as part of a parent element. Field contents 
 
 Notes are displayed in the [[Character Sheet]].
 
+=Parent=
+[[Container]], [[Equipment]], [[Equipment Modifier]], [[Skill]], [[Spell]], [[Trait]], [[Trait Modifier]]
+
 =Related=
 [[Note]] (similar, but not the same, functionality)
 
-==Parent==
-[[Container]], [[Equipment]], [[Equipment Modifier]], [[Skill]], [[Spell]], [[Trait]], [[Trait Modifier]]
