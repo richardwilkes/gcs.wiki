@@ -1,5 +1,5 @@
 =Usage=
-This is a [[free form]] field, as part of a parent element. Field contents appear under the title of the parent element.
+This is a [[free form data]] field, as part of a parent element. Field contents appear under the title of the parent element.
 
 Notes are displayed in the [[Character Sheet]].
 
