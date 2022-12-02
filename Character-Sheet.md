@@ -65,6 +65,8 @@ That's not the title. The title will whatever the name of the character's body t
 ## Encumbrance, Move & Dodge
 Automatically calculated and can't be directly changed.
 
+The bag icon to the left indicates the current encumbrance, based on [[Carrier Equipment]].
+
 ## Basic Damage
 Automatically calculated and can't be directly changed.
 
