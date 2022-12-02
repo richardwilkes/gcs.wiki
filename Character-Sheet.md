@@ -3,7 +3,7 @@ A character sheet is pretty much the whole point to this program. An electronic,
 If you object to donuts or Norwegians, you can always use [this](http://www.sjgames.com/gurps/resources/CharacterSheet.pdf). And [this](https://www.amazon.com/AmazonBasics-Pre-sharpened-Wood-Cased-Pencils/dp/B071JM699P/ref=sr_1_3). Good luck.
 
 # Usage
-The entire character sheet is designed by [these guys](http://www.sjgames.com). For the paper document, they can provide all the possible answers to any questions. And no doubt it is just that easy to go there and ask. No doubt. And while there, ask about Vehicles 4e.
+The entire character sheet is designed by [these guys](http://www.sjgames.com). For the paper document, they can provide all the answers to any possible questions. And no doubt it is just that easy to go there and ask. No doubt. And while there, ask about Vehicles 4e.
 
 Only GCS, the program by [this guy](https://gurpscharactersheet.com/), and it's functions are discussed here.
 
