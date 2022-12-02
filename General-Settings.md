@@ -1,7 +1,7 @@
 # Usage
 ```Settings -> General Settings ...```
 
-Menu bar option is available when a [[Character Sheet]] is active. Changes take effect immediately.
+Changes take effect immediately.
 
 # Tool Bar
 * Reset: puts everything back to where you found it
