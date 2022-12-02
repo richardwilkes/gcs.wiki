@@ -1,15 +1,17 @@
 A character sheet is pretty much the whole point to this program. An electronic, automated, GURPS Character Sheet. This will save so much of your time, you'll be able to learn how to cook donuts and speak Norwegian. Unless noted, when referencing the **Character Sheet** it includes the displayed, exported and printed character sheets.
 
-# Usage
-Pretty much all of the character sheet is defined by [these guys](http://www.sjgames.com), and they can provide all the possible answers. And no doubt it is just that easy to go there and ask. No doubt. And while there, ask about Vehicles 4e.
+If you object to donuts or Norwegians, you can always use [this](http://www.sjgames.com/gurps/resources/CharacterSheet.pdf). And [this](https://www.amazon.com/AmazonBasics-Pre-sharpened-Wood-Cased-Pencils/dp/B071JM699P/ref=sr_1_3). Good luck.
 
-Only GCS specific functions are discussed here.
+# Usage
+The entire character sheet is designed by [these guys](http://www.sjgames.com). For the paper document, they can provide all the possible answers to any questions. And no doubt it is just that easy to go there and ask. No doubt. And while there, ask about Vehicles 4e.
+
+Only GCS, the program by [this guy](https://gurpscharactersheet.com/), and it's functions are discussed here.
 
 ## New
 Create a new character sheet:\
 ```Select File -> New Character Sheet```
 
-Depending on [[Default Sheet Settings]] a panel will appear with stuff in it.
+Depending on [[General Settings]] and [[Default Sheet Settings]] a panel will appear with stuff in it.
 
 ## Building a Character
 The process is the same as in GURPS Basic Set Characters you bought (winkwinknudgenudge).
