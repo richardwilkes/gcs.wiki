@@ -1,8 +1,5 @@
-=Usage=
-This is a [[free form]] field, as part of a parent element. Field contents are not displayed in either the parent element or the [[Character Sheet]].
+# Usage
+This is a special use field.
 
-=Related=
-[[Note]] (similar, but not the same, functionality)
-
-==Parent==
+## Parent
 [[Container]], [[Equipment]], [[Equipment Modifier]], [[Skill]], [[Spell]], [[Trait]], [[Trait Modifier]]
