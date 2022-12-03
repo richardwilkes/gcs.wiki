@@ -118,5 +118,4 @@ See [[Other Equipment List]] for details on equipment elements and modifications
 This is a list of [[Note]] elements. They could be added to the character sheet directly or added by a template. These notes are intended to relate to the character, campaign, game play, or player. A note about the game, as opposed to [[Notes]].
 
 # Related
-[[Default Sheet Settings]]\
 [These guys](http://www.sjgames.com/gurps/)
