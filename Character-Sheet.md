@@ -1,4 +1,4 @@
-A character sheet is pretty much the whole point to this program. An electronic, automated, GURPS Character Sheet. This will save so much of your time, you'll be able to learn how to cook donuts and speak Norwegian. Unless noted, when referencing the **Character Sheet** it includes the displayed, exported and printed character sheets.
+A character sheet is pretty much the whole point to this program. An electronic, automated, GURPS Character Sheet. This will save so much of your time, you'll be able to learn to cook donuts and speak Norwegian. Unless noted, when referencing the **Character Sheet** it includes the displayed, exported and printed character sheets.
 
 If you object to donuts or Norwegians, you can always use [this](http://www.sjgames.com/gurps/resources/CharacterSheet.pdf). And [this](https://www.amazon.com/AmazonBasics-Pre-sharpened-Wood-Cased-Pencils/dp/B071JM699P/ref=sr_1_3). Good luck.
 
@@ -17,7 +17,8 @@ Depending on [[General Settings]] and [[Default Sheet Settings]] a panel will ap
 The process is the same as in GURPS Basic Set Characters you bought (winkwinknudgenudge).
 
 * Set character point value
-* Set attribute
+* Apply required [[templates|Templates]]
+* Set attributes
 * Add [[traits|Trait List]]
 * Add [[skills|Skill List]]
 
