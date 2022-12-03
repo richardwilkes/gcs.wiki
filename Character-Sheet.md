@@ -119,4 +119,4 @@ This is a list of [[Note]] elements. They could be added to the character sheet 
 
 # Related
 [[Default Sheet Settings]]\
-[This guy](http://www.sjgames.com/gurps/)
+[These guys](http://www.sjgames.com/gurps/)
