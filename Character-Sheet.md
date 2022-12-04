@@ -28,7 +28,7 @@ Depending on [[General Settings]] and [[Default Sheet Settings]] a panel will ap
 # Tool bar
 * View scale: As a percentage
 * Sheet settings: See [[Sheet Settings]]
-* Attributes: See [[Sheet Attributes]]
+* Attributes: See [[Attributes]]
 * Body Type: See [[Body Type]]
 
 # Field Sets
