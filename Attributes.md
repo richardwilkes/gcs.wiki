@@ -13,7 +13,7 @@ Initial values are found in [[Default Attributes]].
 The menu bar option is available when a [[Character Sheet]] is active. Changes must be saved.
 
 # Tool Bar
-* [[Common icon#Save|Save]] and [[Common icon#Cancel|Cancel]]
+* [[Save|Common icon#Save]] and [[Cancel|Common icon#Cancel]]
 * Plus: add an attribute
 * Menu
   * Export...: Writes a JSON file with these values
