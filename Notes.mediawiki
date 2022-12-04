@@ -1,7 +1,7 @@
 =Usage=
-This is a [[free form data]] field. Field contents appear under the title of the parent element.
+This is a [[free form data]] field. Field contents appear under the title of the parent element. The Notes field is included as part of an elements [[unlinked data]].
 
-Notes are displayed in the [[Character Sheet]].
+Notes are displayed as part of the [[Character Sheet]].
 
 =Parent=
 [[Container]], [[Equipment]], [[Equipment Modifier]], [[Skill]], [[Spell]], [[Trait]], [[Trait Modifier]]
