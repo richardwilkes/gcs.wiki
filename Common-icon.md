@@ -3,6 +3,7 @@ This is a list of common tool bar icons. They magically show up on various panel
 This will cancel the changes and closes the panel.
 
 # Menu: Three bars
+Panel specific menu options
 
 # Reset: Circle with a dash
 Puts everything back to where you found it
