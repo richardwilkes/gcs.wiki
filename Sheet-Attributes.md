@@ -5,6 +5,7 @@ You probably should just click Reset and close the panel.
 
 # Tool Bar
 ## [[Common icon]]
+## Plus: add an attribute
 ## Menu
   * Export...: Writes a JSON file with these values
   * Import...: Reads a JSON file with these values
