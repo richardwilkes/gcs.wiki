@@ -4,7 +4,7 @@
 Changes take effect immediately.
 
 # Tool Bar
-* [[Common icon]]: Save, Cancel, Reset
+* [[Common icon]]: Reset
 * Menu
   * Export...: Writes a JSON file with these values
   * Import...: Reads a JSON file with these values
