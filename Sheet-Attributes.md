@@ -4,7 +4,7 @@ Here you can change, add or delete character attributes. Like all character data
 You probably should just click Reset and close the panel.
 
 # Tool Bar
-# [[Common icons]]
-# Menu
+## [[Common icons]]
+## Menu
   * Export...: Writes a JSON file with these values
   * Import...: Reads a JSON file with these values
