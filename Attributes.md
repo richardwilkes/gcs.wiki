@@ -19,7 +19,7 @@ The menu bar option is available when a [[Character Sheet]] is active. Changes m
   * Export...: Writes a JSON file with these values
   * Import...: Reads a JSON file with these values
 
-# Attribute Fields
+# Fields
 * ID: variable name in code
 * Attribute type: variable type in code
 * Short name: the name, but shorter
