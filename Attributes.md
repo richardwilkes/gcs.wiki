@@ -29,3 +29,6 @@ The menu bar option is available when a [[Character Sheet]] is active. Changes m
 * SM Reduction: Size modifier change
 
 Each attribute has a [[trash can|Common icon#Delete]] icon to delete.
+
+# Parent
+[[Character Sheet]]
