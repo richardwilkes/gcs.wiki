@@ -2,6 +2,18 @@ A character sheet is pretty much the whole point to this program. An electronic,
 
 If you object to donuts or Norwegians, you can always use [this](http://www.sjgames.com/gurps/resources/CharacterSheet.pdf). And [this](https://www.amazon.com/AmazonBasics-Pre-sharpened-Wood-Cased-Pencils/dp/B071JM699P/ref=sr_1_3). Good luck.
 
+# Building a Character
+The process is the same as in GURPS Basic Set Characters you bought (winkwinknudgenudge).
+
+* Create a [[new character sheet|Character Sheet#New]]
+* Set character point value
+* Apply required [[templates|Templates]]
+* Set attributes
+* Add [[traits|Trait List]]
+* Add [[skills|Skill List]]
+
+Just that easy. Yeeeep.
+
 # Usage
 The entire character sheet is designed by [these guys](http://www.sjgames.com). For the paper document, they can provide all the answers to any possible questions. And no doubt it is just that easy to go there and ask. No doubt. And while there, ask about Vehicles 4e.
 
@@ -12,17 +24,6 @@ Create a new character sheet:\
 ```Select File -> New Character Sheet```
 
 Depending on [[General Settings]] and [[Default Sheet Settings]] a panel will appear with stuff in it.
-
-## Building a Character
-The process is the same as in GURPS Basic Set Characters you bought (winkwinknudgenudge).
-
-* Set character point value
-* Apply required [[templates|Templates]]
-* Set attributes
-* Add [[traits|Trait List]]
-* Add [[skills|Skill List]]
-
-Just that easy. Yeeeep.
 
 # Tool bar
 * Sheet settings: See [[Sheet Settings]]
