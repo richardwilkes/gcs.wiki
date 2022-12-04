@@ -1,12 +1,15 @@
 This is a list of common tool bar icons. They magically show up on various panels.
-# Cancel: A circle with a slash
+### Cancel: A circle with a slash
 This will cancel the changes and closes the panel.
 
-# Menu: Three bars
+### Menu: Three bars
 Panel specific menu options
 
-# Reset: Circle with a dash
+### Reset: Circle with a dash
 Puts everything back to where you found it
 
-# Save: A check mark icon
+### Save: A check mark icon
 This saves the element and closes the panel.
+
+### Delete: trash can
+Delete, usually, a single item
