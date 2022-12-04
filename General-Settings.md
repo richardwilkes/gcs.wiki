@@ -4,8 +4,8 @@
 Changes take effect immediately.
 
 # Tool Bar
-* [[Common icon]]: Reset
-* Menu
+* [[Reset|Common icon#Reset]]
+* [[Menu|Common icon#Menu]]
   * Export...: Writes a JSON file with these values
   * Import...: Reads a JSON file with these values
 
