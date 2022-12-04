@@ -1,4 +1,7 @@
 This is a list of common tool bar icons. They magically show up on various panels.
+### Add: A circle with a plus in it
+Add something or another. Usually a single item.
+
 ### Cancel: A circle with a slash
 This will cancel the changes and closes the panel.
 
