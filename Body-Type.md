@@ -1,4 +1,4 @@
-These are the elements of the damage location table. Body parts can be added, removed or changed. The data is stored [[unlinked data]] with each character sheet.
+These are the elements of the damage location table. Body parts can be added, removed or changed. The data is stored [[unlinked|unlinked data]] with each character sheet.
 
 The default is for a humanoid. Changing this is not a problem, unless you have a humanoid, in which case, leave it alone. On the other hand, if the character is a humanoid with six heads and one arm, or a giant octopus, feel free to add an remove parts.
 
