@@ -2,6 +2,8 @@ This is a list of common tool bar icons. They magically show up on various panel
 ### Cancel: A circle with a slash
 This will cancel the changes and closes the panel.
 
+### Delete: trash can
+Delete, usually, a single item
 ### Menu: Three bars
 Panel specific menu options
 
@@ -10,6 +12,3 @@ Puts everything back to where you found it
 
 ### Save: A check mark icon
 This saves the element and closes the panel.
-
-### Delete: trash can
-Delete, usually, a single item
