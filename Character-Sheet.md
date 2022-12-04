@@ -51,7 +51,7 @@ These are all free form fields. Hard Return won't work.
 The dates are automated. The Player name is free form.
 
 ## Points
-This is a calculated break down of available and used character points. The calculation works on the given total. The edit button in the title allows you to alter the given total by editing the [[Point Record]].
+This is a calculated break down of available and used character points. The calculation works on the given total. The edit button in the title allows you to alter the given total by editing the [[Points Record]].
 
 ## Description
 Height, Weight, Size, and TL are formatted fields. The rest are free form.
