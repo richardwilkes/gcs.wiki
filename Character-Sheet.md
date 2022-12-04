@@ -26,7 +26,7 @@ Create a new character sheet:\
 Depending on [[General Settings]] and [[Default Sheet Settings]] a panel will appear with stuff in it.
 
 # Tool bar
-* Character sheet zoom level as %
+* View scale: As a percentage
 * Sheet settings: See [[Sheet Settings]]
 * Attributes: See [[Sheet Attributes]]
 * Body Type: See [[Body Type]]
