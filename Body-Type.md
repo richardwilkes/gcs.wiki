@@ -14,8 +14,9 @@ The menu bar option is available when a [[Character Sheet]] is active. Changes m
 * [[Save|Common icon#Save]] and [[Cancel|Common icon#Cancel]]
 * [[Add|Common icon#Add]]: add an attribute
 * [[Menu|Common icon#Menu]]
-  * Export...: Writes a JSON file with these values
-  * Import...: Reads a JSON file with these values
+  * [[Export|Settings#Export]]...: Writes a JSON file with these values
+  * [[Import|Settings#Import]]...: Reads a JSON file with these values
+  * Any other options, which are saved [[Settings]] sets
 
 # Fields
 * Name: What the body type is called
