@@ -23,7 +23,7 @@ The menu bar option is available when a [[Character Sheet]] is active. Changes m
 
 For each attribute:
 * ID: variable name
-* Choice Name: 
+* Choice Name: displayed when selecting the location in as an option  (e.g.: equipment feature DR location)
 * Table Name: Text label on damage table
 * Slots: number range for dice roll (e.g.: 1-2 for 3d), slot total equals number of die faces.
 * Hit Penalty: skill penalty if aiming at that spot. Yes, the groin is -3 for everyone.
