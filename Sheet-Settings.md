@@ -6,7 +6,7 @@ Sheet settings are display and calculation options. They are [[stored individual
 The menu bar option is available when a [[Character Sheet]] is active. Changes take effect immediately.
 
 # Tool Bar
-* [[Common icon]]: Reset
+* [[Reset|Common icon#Reset]]
 * [[Menu|Common icon#Menu]]
   * [[Export|Settings#Export]]...: Writes a JSON file with these values
   * [[Import|Settings#Import]]...: Reads a JSON file with these values
