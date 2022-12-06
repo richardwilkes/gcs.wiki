@@ -1,4 +1,4 @@
-These are the elements of the damage location table. Body parts can be added, removed or changed. The data is stored [[unlinked|unlinked data]] with each character sheet.
+These are the elements of the damage location table. Body parts can be added, removed or changed. The data is stored [[unlinked|unlinked data]] with each character sheet. This is also used in places like armor location and DR values.
 
 The default is for a humanoid. Changing this is not a problem, unless you have a humanoid, in which case, leave it alone. On the other hand, if the character is a humanoid with six heads and one arm, or a giant octopus, feel free to add an remove parts.
 
@@ -11,18 +11,19 @@ Initial values are found in [[Default Body Type]] menu option.
 The menu bar option is available when a [[Character Sheet]] is active. Changes must be saved.
 
 # Tool Bar
-* [[Save|Common icon#Save]] and [[Cancel|Common icon#Cancel]]
-* [[Add|Common icon#Add]]: add an attribute
+* [[Save|Common icon#Save]]
+* [[Cancel|Common icon#Cancel]]
+* [[Reset|Common icon#Reset]]
 * [[Menu|Common icon#Menu]]
   * [[Export|Settings#Export]]...: Writes a JSON file with these values
   * [[Import|Settings#Import]]...: Reads a JSON file with these values
-  * Any other options, which are saved [[Settings]] sets
+  * Any saved [[Settings]] sets
 
 # Fields
-* Name: What the body type is called
+* Name: What the body type set is called
 * Roll: dice used for the location roll
 
-For each attribute:
+For each body part:
 * ID: variable name
 * Choice Name: displayed when selecting the location in as an option  (e.g.: equipment feature DR location)
 * Table Name: Text label on damage table
@@ -31,8 +32,16 @@ For each attribute:
 * DR Bonus: Start damage resistance level
 * Description: Any additional information concerning that particular bit. This text is a tooltip display for the electronic character sheet.
 
-The [[trash|Common icon#Delete]] will remove individual body parts. Shouldn't that be a big axe?
-The plus icon will add a sub table. In case you want micro-manage the bullets and have a sub roll to specify which tentacle.
+## Tools
+For the entire body set:
+* [[Add|Common icon#Add]]: add a body part (next to name)
+
+For each body part:
+* [[Handle|Common icon#Order]] to reorder body parts, which sounds worse than it is (click and drag).
+* [[Trash can|Common icon#Delete]] to delete body parts. Shouldn't that be a big axe?
+* [[Plus|Common icon#Add]] to sub-body parts. In case you want micro-manage bullets and roll again for specific tentacles.
+
+Sub-parts, to any level, create sub-tables for additional rolls. They also become available for other uses. Other than that, parts are the same level behave together the same as listed above.
 
 # Parent
 [[Character Sheet]]
