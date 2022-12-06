@@ -10,6 +10,9 @@ Delete, usually, a single item
 ### Menu: Three bars
 Panel specific menu options
 
+### Move: six dots
+Move the element to reorder the list. Click and drag.
+
 ### Reset: Circle with a dash
 Puts everything back to where you found it
 
