@@ -6,8 +6,9 @@ Changes take effect immediately.
 # Tool Bar
 * [[Reset|Common icon#Reset]]
 * [[Menu|Common icon#Menu]]
-  * Export...: Writes a JSON file with these values
-  * Import...: Reads a JSON file with these values
+  * [[Export|Settings#Export]]...: Writes a JSON file with these values
+  * [[Import|Settings#Import]]...: Reads a JSON file with these values
+  * Any saved [[Settings]] sets
 
 # Fields
 * Default Player Name: Auto-filled Player field value
@@ -18,10 +19,11 @@ Changes take effect immediately.
 * Initial points:
   * 25 (child), 75-100 (noob adventurer), 200 (seasoned adventurer) are typical
   * Set this to whatever you are going to create the most
+  * This becomes the first [[Points Record]] entry
 * Default Tech Level: Set to what you create the most
-* Calendar: For dates and date formats
-* List, Editor and Sheet Scale: default zoom levels as a percentage
-* Max Auto Column Width: Auto sizing of columns in opened lists, etc. 
+* Calendar: For random birthday values
+* List, Editor and Sheet Scale: panel default zoom levels as a percentage
+* Max Auto Column Width: Auto sizing of columns when opening lists 
 * Image Export Resolution: Pixels per inch used in image exports (50 - 400 ppi)
 * Tooltip delay: before showing up (0 - 30 seconds)
 * Tooltip dismiss: time until vanishing to the nether (1 - 3600 seconds)
