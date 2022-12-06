@@ -1,4 +1,4 @@
-Sheet settings are display and calculation options. They are [[stored individually|unlinked data]], with each sheet. The initial values are set with [[Default Sheet Settings]].
+Sheet settings for display and calculation options. They are [[stored individually|unlinked data]], with each sheet. The initial values are set with [[Default Sheet Settings]].
 
 # Usage
 ```Settings -> Sheet Settings ...```
