@@ -25,6 +25,9 @@ Create a new character sheet:\
 
 Depending on [[General Settings]] and [[Default Sheet Settings]] a panel will appear with stuff in it.
 
+## Save
+Character sheets have a .gcs extension and can be stored anywhere. Which is exactly where you won't be able to find it. Put them in a GCS directory.
+
 # Tool bar
 * View scale: As a percentage
 * Sheet settings: See [[Sheet Settings]]
