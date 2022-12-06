@@ -22,6 +22,9 @@ To ask on application, just leave the element as is.
 
 **Fancy Tip:** Place template elements in a container named for the template. That makes them easy to find on the character sheet. You will also be able to toggle the state of the container to see the effect of the template on the character.
 
+## Delete
+For an unsaved template, click the 'x' in the template tab. After it is saved, select the template in the Library Tree and use the context menu to delete.
+
 # Field Sets
 Just like the character sheet:
 * [[Traits]]
@@ -36,3 +39,6 @@ Just like the character sheet:
   * None open: does nothing
   * One open: applies to the character sheet
   * More than one: asks which to use
+
+# Related
+[[Library Tree Panel]]
