@@ -7,7 +7,7 @@ The process is the same as in GURPS Basic Set Characters you bought (winkwinknud
 
 * Create a [[new character sheet|Character Sheet#New]]
 * Set character point value
-* Apply required [[templates|Templates]]
+* Apply required [[templates|Character Template]]
 * Set attributes
 * Add [[traits|Trait List]]
 * Add [[skills|Skill List]]
