@@ -1,3 +1,5 @@
+Application settings and few settings for new sheets, which would never change after creation.
+
 # Usage
 ```Settings -> General Settings ...```
 
