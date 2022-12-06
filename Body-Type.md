@@ -41,7 +41,7 @@ For each body part:
 * [[Trash can|Common icon#Delete]] to delete body parts. Shouldn't that be a big axe?
 * [[Plus|Common icon#Add]] to sub-body parts. In case you want micro-manage bullets and roll again for specific tentacles.
 
-Sub-parts, to any level, create sub-tables for additional rolls. They also become available for other uses. Other than that, parts are the same level behave together the same as listed above.
+Sub-parts are grouped to create sub-tables for additional rolls. Other than the damage location table, which is indented, all body parts are on a single list. Provide enough "Choice Name" context to find the right part.
 
 # Parent
 [[Character Sheet]]
