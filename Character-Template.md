@@ -18,7 +18,7 @@ Each field set has a context menu that allows elements or containers to be added
 
 Elements with options, such as skills with specializations, do not set those when added to a template. The assumption is that the options will be asked when the template is applied. Those options can be set in a template by editing the element after being added. This would be done if all the options are the same for the target character would be the same (e.g.: a racial language, types of natural attacks). Anything with modifiers will still ask when the template is applied, but at least the options will be pre-selected.
 
-To ask on each use, just leave the element as is.
+To ask on application, just leave the element as is.
 
 **Fancy Tip:** Place template elements in a container named for the template. That makes them easy to find on the character sheet. You will also be able to toggle the state of the container to see the effect of the template on the character.
 
