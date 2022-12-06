@@ -20,7 +20,7 @@ The menu bar option is available when a [[Character Sheet]] is active. Changes m
   * Any saved [[Settings]] sets
 
 # Fields
-* ID: variable name
+* ID: variable name, must be unique
 * Attribute type: variable type
   * Numbers (integer or decimal)
   * Separators (horizontal bars)
