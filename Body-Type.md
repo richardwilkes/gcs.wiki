@@ -24,7 +24,7 @@ The menu bar option is available when a [[Character Sheet]] is active. Changes m
 * Roll: dice used for the location roll
 
 For each body part:
-* ID: variable name
+* ID: variable name, must be unique within each group
 * Choice Name: displayed when selecting the location in as an option  (e.g.: equipment feature DR location)
 * Table Name: Text label on damage table
 * Slots: number range for dice roll (e.g.: 1-2 for 3d), slot total equals number of die faces.
