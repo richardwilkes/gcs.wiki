@@ -11,13 +11,33 @@ Templates are them applied to a character and after making any needed selections
 What looks like the lower half of the character sheet will appear. Empty.
 
 ## Modify
-Each field set has a context menu that allows elements or containers to be added. Or they can be dragged and dropped from libraries.
+As with all windowing systems, there is more ways to do just about everything, but this will get things going.
 
-Elements with options, such as skills with specializations, do not set those when added to a template. The assumption is that the options will be asked when the template is applied. Those options can be set in a template by editing the element after being added. This would be done if all the options are the same for the target character would be the same (e.g.: a racial language, types of natural attacks). Anything with modifiers will still ask when the template is applied, but at least the options will be pre-selected.
+* Add:
+** Select the template to add elements of any type from the menu bar
+** ```Item -> New <element>```
+** Add an element from the blocks context menu
+** Drag and drop from a library
+* Edit:
+** Select the element and ```Edit -> Open Detail Editor```
+** Double click element
+** ```<element context menu> -> Open Detail Editor```
+* Duplicate:
+** Select the element and ```Edit -> Duplicate```
+** ```<element context menu> -> Duplicate```
+* Delete:
+** Select the element and ```Edit -> Delete```
+** ```<element context menu> -> Delete```
 
-To ask on application, just leave the element as is.
+When adding elements, some present pop-up dialogs to get user input for option and modification input (e.g: a skill with a specialization requirement). When adding these types of elements to a template, the dialogs are not presented and the element is added to the template as is. The assumption is that the dialogs will be resolved when the template is applied. If that is desired, then leave them be.
 
-**Fancy Tip:** Place template elements in a container named for the template. That makes them easy to find on the character sheet. You will also be able to toggle the state of the container to see the effect of the template on the character.
+To pre-select options, edit the element and make the changes. Do this if all the options are the same for the target characters (e.g.: a racial language, types of natural attacks, hatred of bagels).
+
+Anything with modifiers still presents the dialogs, but can have them pre-selected in the template.
+
+Containers are where all the advanced functionality and fancy footwork is done for templates. See [[Containers]] for details.
+
+**Fancy Tip:** Place template elements in a container named for the template. That makes them easy to find on the character sheet. The container can state can be [[toggled|Toggle State]] to see the effect of the template on the character.
 
 ## Save
 Templates are separate files with a .gct extension. Save them in the User Library tree some place.
@@ -25,9 +45,14 @@ Templates are separate files with a .gct extension. Save them in the User Librar
 ```File -> Save As...```\
 ```File -> Save```
 
-
 ## Delete
-For an unsaved template, click the 'x' in the template tab. After it is saved, select the template in the [[Library Tree]] and use the context menu to delete.
+For an unsaved template
+```Click 'x' on template tab```
+For a saved template
+```
+Select the template in the [[Library Tree]]
+<context menu> -> Delete
+```
 
 # Field Sets
 Just like the character sheet:
