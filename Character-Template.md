@@ -1,8 +1,8 @@
-Templates are collections of elements from all the other options. They consist of [[Traits]], [[Skills]], [[Spells]] [[Equipment]] and even [[Notes]]. Pretty much everything you can add to a character can be a template first. Templates can represent races, skill classes, gear sets, etc. Pretty much anything a character might have in common with others.
+Templates are collections of elements from all the possible types. They consist of [[Traits]], [[Skills]], [[Spells]] [[Equipment]] and even [[Notes]]. Pretty much everything you can add to a character can be a template first. Templates represent races, skill classes, gear sets, etc. Pretty much anything a character might have in common with others, can be a template.
 
-Templates are them applied to a character and after making any needed selections, all the repeatable set of elements has been added to the [[Character Sheet]]. Once applied, the template is [[no longer connected|unlinked data]] to the character sheet.
+A template is applied to a character, which may include selection options. Once complete, all various elements are added to the [[Character Sheet]]. After being applied, templates are [[no longer connected|unlinked data]] to the character sheet.
 
-**Fancy Tip:** Add a Note with the text "<template_name> vX.X". If you modify the template, update the version number. When the template is applied, the note is copied to the character sheet, and shows which version of the template was used for that character.
+**Fancy Tip:** Add a Note with the text "<template_name> vX.X". If the template is modified, update the version number. When the template is applied, the note is copied to the character sheet and shows which version of the template was used for that character.
 
 # Usage
 ## New
