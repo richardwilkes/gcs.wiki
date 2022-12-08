@@ -14,20 +14,20 @@ What looks like the lower half of the character sheet will appear. Empty.
 As with all windowing systems, there is more ways to do just about everything, but this will get things going.
 
 * Add:
-** Select the template to add elements of any type from the menu bar
-** ```Item -> New <element>```
-** Add an element from the blocks context menu
-** Drag and drop from a library
+  * Select the template to add elements of any type from the menu bar
+  * ```Item -> New <element>```
+  * Add an element from the blocks context menu
+  * Drag and drop from a library
 * Edit:
-** Select the element and ```Edit -> Open Detail Editor```
-** Double click element
-** ```<element context menu> -> Open Detail Editor```
+  * Select the element and ```Edit -> Open Detail Editor```
+  * Double click element
+  * ```<element context menu> -> Open Detail Editor```
 * Duplicate:
-** Select the element and ```Edit -> Duplicate```
-** ```<element context menu> -> Duplicate```
+  * Select the element and ```Edit -> Duplicate```
+  * ```<element context menu> -> Duplicate```
 * Delete:
-** Select the element and ```Edit -> Delete```
-** ```<element context menu> -> Delete```
+  * Select the element and ```Edit -> Delete```
+  * ```<element context menu> -> Delete```
 
 When adding elements, some present pop-up dialogs to get user input for option and modification input (e.g: a skill with a specialization requirement). When adding these types of elements to a template, the dialogs are not presented and the element is added to the template as is. The assumption is that the dialogs will be resolved when the template is applied. If that is desired, then leave them be.
 
