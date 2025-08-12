@@ -2,7 +2,7 @@ New to GCS? This guide walks you through creating your first character using the
 
 You'll learn how to:
 - Create a new character
-- Set core attributes, 
+- Set core attributes
 - Add traits, skills, and equipment
 
 Along the way, we’ll introduce the most important features of GCS to help you understand how everything fits together - without overwhelming you with details.
