@@ -8,3 +8,9 @@
 - [[Create your first character]]
 
 </details>
+
+<details>
+<summary>Advanced Features</summary>
+
+- [[Page references]]
+</details
