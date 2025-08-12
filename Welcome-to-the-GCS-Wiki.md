@@ -6,7 +6,7 @@ The GCS Wiki is the **central, user‑friendly reference** for learning and usin
 > This wiki focuses on **how to use GCS**, not on teaching the full GURPS rules. For complete rules, refer to the relevant [GURPS books](https://www.sjgames.com/gurps/).
 ## What you’ll find here
 
-> [!important]
+> [!note]
 > This Wiki is a work in progress. Some items may not yet be published but are actively being worked on.
 
 - **Getting Started:** Step‑by‑step guides to install GCS, explore the interface, and create your first character.
