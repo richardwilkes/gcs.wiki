@@ -21,7 +21,7 @@ Many features in GCS align closely with mechanics from the GURPS system.
 
 Throughout the wiki, you'll see **page references to GURPS books** to help you connect GCS features to the corresponding GURPS rules.
 
-For full details, see the [[Page References]] page, which also explains the standard format used for citations throughout the wiki.
+For full details, see the [[Page references]] page, which also explains the standard format used for citations throughout the wiki.
 ## Who this wiki is for
 
 - **New users** – Learn the basics quickly and start creating characters.
