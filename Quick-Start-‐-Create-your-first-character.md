@@ -1,0 +1,282 @@
+New to GCS? This guide walks you through creating your first character using the core features of the GCS - no prior experience required.
+
+You'll learn how to:
+- Create a new character
+- Set core attributes, 
+- Add traits, skills, and equipment
+
+Along the way, we’ll introduce the most important features of GCS to help you understand how everything fits together - without overwhelming you with details.
+
+## Get Started
+To keep things simple, each step below introduces a key part of the character sheet and how GCS works. We’ll focus on learning GCS - not the GURPS rules - but we'll call out important references to *GURPS Basic Set: Characters* when helpful (for example, B14).
+
+What you'll do:
+1. Open GCS and create a new character
+2. Set your attributes (ST, DX, IQ, HT)
+3. Add a few traits (advantages, disadvantages)
+4. Add a few skills
+5. Add a few spells
+6. Add equipment
+7. Save your character
+
+To help illustrate the steps, we'll create a character as an example: **Aelric the Apprentice**.
+
+---
+### Step 1: Create a new character
+Start by creating a blank character sheet.
+### Creating a character
+To create a new character:
+1. Open **GCS**.
+2. Select **File > New Character Sheet**.
+
+A blank character sheet opens with:
+- A randomly generated name and description
+- All primary attributes set to 10
+- A humanoid body type
+- 250 unspent character points (your starting points).
+
+### Renaming your character
+Change the default name and description to something you like.
+> *Example:* For the **Name**, enter *Aelric the Apprentice*.
+
+> [!tip] 
+> You can randomize the description fields by selecting **Randomize** (tbd) for each field.
+
+### Changing starting points
+To change your unspent starting points (B10):
+1. On the **Points block**, select **Edit** (tbd) to open the Points Record.
+2. Enter a new value for the **Initial points**.
+> *Example:* Enter 150 for Aelric's Initial points.
+3. On the tab toolbar, select **Apply Changes** (tbd), then close (tbd) the Points Record.
+
+The Points block updates to show your new unspent starting points. GCS will automatically change this total as you add traits, skills, and spells.
+
+Now that your character sheet is created and your starting points are set, it’s time to define your character’s core abilities by setting their attributes.
+
+---
+## Step 2: Set your attributes
+Your **Primary Attributes** are your basic attributes (B14) that form the foundation of your character. They influence secondary attributes, skill levels, and other calculations throughout the sheet.
+
+### Setting primary attributes
+To set your basic attributes:
+- On the **Primary Attributes block**, enter a score for each of the **four basic attributes**: ST, DX, IQ, and HT.
+> *Example:* Set Aelric's primary attributes to:
+> - **ST**: 10 (average strength)
+> - **DX**: 11 (a bit nimble)
+> - **IQ**: 13 (a smart and perceptive mage)
+> - **HT**: 10 (average health)
+
+As you change these values, GCS will:
+- Show the point cost next to each attribute (number in brackets)
+- Update your unspent points on the **Points block**
+- Adjust related secondary attributes,
+- Apply defaults to traits and skills (which we’ll add in future steps)
+
+### Adjusting secondary attributes
+You can also edit your **Secondary Attributes** (B15), **FP**, and **HP** (B16) .
+> *Example:* Increase Aelric's FP to 12 for a small boost when casting spells.
+
+With your primary and secondary attributes in place, you can give your character defining strengths and weaknesses by adding advantages and disadvantages.
+
+---
+## Step 3: Add a few traits
+The **Trait block** is where you add **advantages** (B32) and **disadvantages** (B119).
+### Master Library
+GCS includes hundreds of traits, skills, spells, and equipment in the **Master Library** that are aligned to GURPS books.
+
+You can expand the Master Library's folders from the **Library Explorer** on the left sidebar.
+
+Many entries include notes and helpful details about the how the trait works.
+
+To open a list from the Master Library:
+1. On the Library Explorer, expand the **Master Library**.
+2. Browse to a folder containing lists.
+3. Double-click a list to open it.
+> *Example:* Expand **Master Library > Basic Set** to see content from *GURPS Basic Set: Characters*.
+
+> [!tip]
+> The tab toolbar on the top of a list contains some useful tools:
+> - **Search:** Use the **Content Filter** to search for a trait by name.
+> - **Filter:** Use the **Any Tag** dropdown to filter by tag (e.g., Advantage, Disadvantage, spell college, etc.). These options change based on the type of list.
+
+### Adding advantages and disadvantages
+To add an advantage (B32) or disadvantage (B119):
+1. On the Library Explorer, go to **Master Library > Basic Set** and open **Basic Set Traits**.
+2. Find a trait you want.
+3. Add a trait by either:
+	- Dragging it from the list to your sheet, or
+	- Right-clicking and selecting **Copy to Character Sheet**.
+
+> *Example (advantage):* Drag **Language Talent** to Aelric's Traits.
+> *Example (disadvantage):* Drag **Cowardice** and **Arachnophobia (Spiders)** to Aelric's Traits.
+
+When you add a trait:
+- GCS highlights the block where the trait can be dropped.
+- The **Points block** updates automatically:
+	- Advantages subtract from unspent points.
+	- Disadvantages (negative points) add to unspent points.
+
+### Adding quirks
+Quirks are added the same way as traits. Some will prompt you to enter details that will appear beneath the quirk on your sheet.
+> *Example:* Filter the Trait list by Quirks, then drag **Obsession** to Aleric's sheet. In the text box, enter "Collects feathers".
+### Modifiers
+Some traits open a Modifiers window when added. You can choose options to customize the trait, which changes its point cost. Some modifiers also allow a short note.
+
+> *Example:* Search for **Magery** and drag the **Magery 1** trait to Aelric's sheet. The Modifier window shows the special limitations for Magery (B67). Leave the modifiers blank and select **OK**. 
+### Increasing a trait's level
+To increase the level:
+- Right-click the trait on your character sheet, then select **Increment**.
+
+> *Example:* Right-click **Magery**, then increase it twice so Aelric has Magery 3.
+
+Once you’ve locked in your traits, you can round out your character’s abilities by adding skills.
+
+---
+## Step 4: Add a few skills
+The **Skills block** is where you can add skills (B167) and techniques (B229). 
+
+### Adding skills
+The **Master Library** includes Skill lists aligned to GURPS books.
+
+Adding skills works the same way as adding traits:
+1. Open a skill list from the Master Library.
+2. Add a skill by either:
+	- Dragging it from the list to your sheet, or
+	- Right-clicking and selecting **Copy to Character Sheet**.
+
+>*Example:* Open the Basic Set Skills list, then drag the following skills to Aelric's sheet:
+>- Occultism
+>- Alchemy
+>- Thaumatology
+>- First Aid
+
+> [!tip]
+> If you own a PDF copy of a GURPS book, you can link it to GCS and select the page references to open to the relevant page. See [[Page References]] for more details.
+
+### Increasing a skill's level
+Skills use your **Primary Attributes** to determine their base level, so changing an attribute can change the skill level.
+
+As you add skills:
+- Skills cost at least 1 point.
+- Higher skill levels cost more points based on the buying skills rules and Skill Cost Table (B170).
+- When added, a skill's starting level is calculated automatically.
+
+To increase the skill level:
+- Right-click the skill on your character sheet and select **Increase Skill Level**.
+
+> *Example:* Increase Aelric's Alchemy skill twice to reach level 12 (4 points total).
+
+### Prerequisites
+Some skills and techniques have prerequisites.
+- If you add one without meeting its requirements, GCS displays an error message below it.
+- Hover over the error to see what's missing.
+
+> *Example:* Drag **Sweep (default Staff)** to Aelric's sheet. Note the error message calling out missing the Staff skill. Drag the **Staff** skill to Aelric's sheet to satisfy the prerequisite.
+
+If your character can use magic, the next step is to add spells, which work just like skills.
+
+---
+## Step 5: Add a few spells
+The **Spell block** is where you add spells (B242), if you character can cast them.
+
+Spells in GCS work the same way as skills. Spells follow the special learning rules for magic (B235), which may change the point cost.
+### Adding spells
+1. Open a spell list from the **Master Library**.
+2. Add a spell by either:
+	- Dragging it from the list to your sheet, or
+	- Right-clicking and selecting **Copy to Character Sheet**.
+> *Example:* Expand **Master Library > Magic**, open the **Magic Spells list**, and add:
+> - Create Fire
+> - Ignite Fire
+> - Fireball
+> - Shape Fire
+
+If a spell has unmet prerequisites, GCS will display an error icon with details.
+
+You can raise a spell’s level the same way as a skill:
+- Right-click the spell and select **Increase Skill Level**.
+
+> [!tip]
+> If you character does not cast spells, you can remove the **Spell bock** by going to **Settings > Sheet Settings** and deleting it from the **Block Layout** section.
+
+With your magical or mundane abilities set, it’s time to give your character the gear they’ll carry into adventure.
+
+---
+## Step 6: Add equipment
+The **Equipment block** is where you add your character's gear (264), including weapons and armor.
+
+Equipment is divided  into two sections:
+- **Carried Equipment:** Items on your person (equipped or not). Counts toward encumbrance.
+- **Other Equipment:** Items you own but aren't carrying. These don't count toward encumbrance and can't be equipped. Items here don't provide any bonuses or stats in play.
+### Tracking encumbrance
+Carried items counts toward encumbrance (B17). The Equipment block calculates the total weight of all carried equipment and updates your current encumbrance level (weight icon) on the **Encumbrance, Move & Dodge block**.
+### Adding equipment
+To add equipment to your sheet:
+1. Open an Equipment list from the **Master Library**.
+2. Add an item by either:
+	- Dragging it from the list to your sheet, or
+	- Right-clicking and selecting **Copy to Character Sheet**.
+
+> *Example:* Open the **Basic Set Equipment list** from the **Master Library** and add:
+> - Backpack, Small
+> - Torch
+> - Tent, 1-Man
+
+### Equipping items
+Items are equipped by default when added to your sheet. Equipped items provide bonuses and update your stats on your sheet.
+- Select the **check mark** next to each item on the **Carried Equipment block** to equip.
+- Clear the **check mark** to carry an item but not equip. This removes any bonuses and stat updates.
+- Drag items to **Other Equipment** if you aren't carrying them.
+### Organizing items with containers
+Some items can hold other items (like a backpack). Containers show a small arrow next their name, which you can expand to show its contents.
+> *Example:* Drag the torch and tent into Aelric's backpack. These items are now contained in it.
+
+> [!tip]
+> As your equipment list grows, you can keep it tidy by:
+> - Collapsing containers to hide their contents.
+> - Sorting items by selecting a column heading in any block (e.g., Name, Weight, Cost).
+
+### Weapons and armor
+- **Weapons (B267):** Equipped weapons appear on the **Melee Weapon** and/or **Ranged Weapon** blocks with weapons stats.
+> *Example:* Add a **Dagger** and a **Quarterstaff** to Aelric's equipment. The dagger appears for both melee and ranged weapons (since it can be stabbed or thrown).
+- **Armor (B282):** Equipped armor updates the Damage Resistance (DR) values on the **Body type (Humanoid) block** based on the protection the armor provides.
+> *Example:* Add **Leather Armor** to Aelric's equipment and note the DR changes.
+
+---
+## Step 7: Save your character
+Once your character is fully equipped, you’ll want to save your work so you can use and update your sheet during play.
+
+To save a character sheet:
+1. Select **File > Save**.
+2. Choose where to save your character file.
+3. Select **Save**.
+
+GCS saves characters as `.gcs` files, which you can re-open and edit anytime.
+
+By default, GCS uses a **User Library** folder. Items saved here appear in the **User Library** section of the Library Explorer, making them easy to find and reuse.
+
+> [!tip]  
+> Create subfolders in your User Library for different campaigns or characters to keep things organized.
+
+> _Example:_ Save your sheet as `Aelric the Apprentice.gcs` in a `GURPS Characters` subfolder inside your User Library.
+
+As you play your GURPS game and your character changes (gains experience, learns new skills, acquires gear) you can edit the sheet at any time. Simply open the file, make your updates, and save again.
+
+---
+## Next Steps
+Now that you have a complete, playable character, you can explore GCS’s other features to customize your sheet and speed up your games.
+### Additional GCS Features
+- **Notes:** Capture campaign notes, backstory, or reminders in Markdown format right on your sheet.
+- **Page References:** Link your PDF GURPS books to the Master Library so you can jump to the exact page for any rule or item.
+- **Calculator:** Quickly determine jumping distances, throwing ranges, and hiking times.
+- **Study Time:** Track your character’s training hours for new skills or spells and see progress toward the next level.
+### Add Custom Content
+GCS isn’t limited to the core libraries—you can:
+- Create your own advantages, disadvantages, skills, and spells.
+- Add house-rule gear, traits, or templates for your campaign.
+- Save them to your **User Library** for future use.
+### Learn More About GCS
+This guide covers only the basics. To discover more advanced features and tips:
+- Browse the rest of the **GCS wiki** for detailed instructions and examples.
+- Explore sections on customization, library management, and advanced sheet settings.
+- Check out community-created resources for inspiration and shared content.
