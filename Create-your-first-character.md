@@ -267,7 +267,7 @@ As you play your GURPS game and your character changes (gains experience, learns
 Now that you have a complete, playable character, you can explore GCS’s other features to customize your sheet and speed up your games.
 ### Additional GCS Features
 - **Notes:** Capture campaign notes, backstory, or reminders in Markdown format right on your sheet.
-- **Page References:** Link your PDF GURPS books to the Master Library so you can jump to the exact page for any rule or item.
+- **[[Page References]]:** Link your PDF GURPS books to the Master Library so you can jump to the exact page for any rule or item.
 - **Calculator:** Quickly determine jumping distances, throwing ranges, and hiking times.
 - **Study Time:** Track your character’s training hours for new skills or spells and see progress toward the next level.
 ### Add Custom Content
