@@ -13,8 +13,6 @@ Follow the instructions below to download and install GCS for your operating sys
 2. Open the downloaded installation file and follow the installation wizard.
 3. Launch GCS as you would any other application on Windows.
 
-> [!NOTE]
-> Some users experience issues launching GCS on Windows. See troubleshooting steps.
 ## Install GCS on Linux
 > [!IMPORTANT]
 > - Requires a 2.6.32+ kernel and glibc 2.31+
