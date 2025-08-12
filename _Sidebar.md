@@ -1,4 +1,4 @@
-## Navigate the Wiki
+## Browse the Wiki
 
 [[Home]]
 <details open>
