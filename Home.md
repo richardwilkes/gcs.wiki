@@ -1,3 +1,4 @@
+## Welcome to the GCS Wiki
 GURPS Character Sheet (GCS) is a standalone, interactive character sheet editor that allows you to build characters for the [GURPS Fourth Edition](http://www.sjgames.com/gurps) roleplaying game.
 
 The GCS Wiki is the **central, user‑friendly reference** for learning and using the GCS application. Whether you’re brand new to GCS or an experienced user, this wiki is here to help you get the most out of the tool.
