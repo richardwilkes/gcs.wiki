@@ -11,13 +11,13 @@ Along the way, we’ll introduce the most important features of GCS to help you 
 To keep things simple, each step below introduces a key part of the character sheet and how GCS works. We’ll focus on learning GCS - not the GURPS rules - but we'll call out important references to *GURPS Basic Set: Characters* when helpful (for example, B14).
 
 What you'll do:
-1. Open GCS and create a new character
-2. Set your attributes (ST, DX, IQ, HT)
-3. Add a few traits (advantages, disadvantages)
-4. Add a few skills
-5. Add a few spells
-6. Add equipment
-7. Save your character
+1. [[Create a new character|Create your first character#step-1-create-a-new-character]]
+2. [[Set your attributes|Create your first character#step-2-set-your-attributes]] (ST, DX, IQ, HT)
+3. [[Add a few traits|Create-your-first-character#step-3-add-a-few-traits]] (advantages, disadvantages)
+4. [[Add a few skills|Create-your-first-character#step-4-add-a-few-skills]]
+5. [[Add a few spells|Create-your-first-character#step-5-add-a-few-spells]]
+6. [[Add equipment|Create-your-first-character#step-6-add-equipment]]
+7. [[Save your character|Create-your-first-character#step-7-save-your-character]]
 
 To help illustrate the steps, we'll create a character as an example: **Aelric the Apprentice**.
 
