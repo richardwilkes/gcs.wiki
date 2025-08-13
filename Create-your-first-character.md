@@ -1,4 +1,4 @@
-New to GCS? This guide walks you through creating your first character using the core features of the GCS - no prior experience required.
+New to GCS? This guide walks you through creating your first character using the core features of GCS - no prior experience required.
 
 You'll learn how to:
 - Create a new character
