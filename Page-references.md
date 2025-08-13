@@ -4,14 +4,16 @@ You can use page references to:
 - Open a PDF to the specific page
 - Look up a page in a physical book
 
-Page references use the book abbreviations linked below and follow this format: `abbreviation:page`
+## Book Abbreviations
+For a list of official book abbreviations used in GCS, visit: https://gurpscharactersheet.com/page_references.html
+
+Page references use a combination of the book abbreviation and page and follow this format: `abbreviation:page`
 
 For example, `B16` references *GURPS Basic Set: Characters*, page 16.
 
 > [!IMPORTANT]
 > If the abbreviation includes a number, you must include a colon between the abbreviation and page. For example, `DF2:25` references *Dungeon Fantasy 2: Dungeons*, page 25.
-## Book Abbreviations
-For a list of official book abbreviations used in GCS, visit: https://gurpscharactersheet.com/page_references.html
+
 ## Page Mappings
 If you own a PDF version of a book, you can map it to GCS and quickly open to the specific page from a page reference.
 ### Open a PDF
