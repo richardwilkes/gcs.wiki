@@ -107,7 +107,7 @@ To add an advantage (B32) or disadvantage (B119):
 	- Dragging it from the list to your sheet, or
 	- Right-clicking and selecting **Copy to Character Sheet**.
 
-> *Example::* Go to **Master Library > Basic Set** and open **Basic Set Traits**. Drag the following traits to Aelric's sheet:
+> *Example:* Go to **Master Library > Basic Set** and open **Basic Set Traits**. Drag the following traits to Aelric's sheet:
 >  - **Language Talent** (advantage)
 >  - **Cowardice** (disadvantage)
 >  - **Arachnophobia (Spiders)** (disadvantage)
