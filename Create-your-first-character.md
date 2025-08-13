@@ -101,14 +101,16 @@ To open a list from the Master Library:
 
 ### Adding advantages and disadvantages
 To add an advantage (B32) or disadvantage (B119):
-1. On the Library Explorer, go to **Master Library > Basic Set** and open **Basic Set Traits**.
+1. Open a Traitlist from the **Master Library**.
 2. Find a trait you want.
 3. Add a trait by either:
 	- Dragging it from the list to your sheet, or
 	- Right-clicking and selecting **Copy to Character Sheet**.
 
-> *Example (advantage):* Drag **Language Talent** to Aelric's Traits.
-> *Example (disadvantage):* Drag **Cowardice** and **Arachnophobia (Spiders)** to Aelric's Traits.
+> *Example::* Go to **Master Library > Basic Set** and open **Basic Set Traits**. Drag the following traits to Aelric's sheet:
+>  - **Language Talent** (advantage)
+>  - **Cowardice** (disadvantage)
+>  - **Arachnophobia (Spiders)** (disadvantage)
 
 When you add a trait:
 - GCS highlights the block where the trait can be dropped.
@@ -197,7 +199,7 @@ You can raise a spell’s level the same way as a skill:
 - Right-click the spell and select **Increase Skill Level**.
 
 > [!tip]
-> If you character does not cast spells, you can remove the **Spell bock** by going to **Settings > Sheet Settings** and deleting it from the **Block Layout** section.
+> If you character does not cast spells, you can remove the **Spell block** by going to **Settings > Sheet Settings** and deleting it from the **Block Layout** section.
 
 With your magical or mundane abilities set, it’s time to give your character the gear they’ll carry into adventure.
 
@@ -205,7 +207,7 @@ With your magical or mundane abilities set, it’s time to give your character t
 ## Step 6: Add equipment
 The **Equipment block** is where you add your character's gear (264), including weapons and armor.
 
-Equipment is divided  into two sections:
+Equipment is divided into two sections:
 - **Carried Equipment:** Items on your person (equipped or not). Counts toward encumbrance.
 - **Other Equipment:** Items you own but aren't carrying. These don't count toward encumbrance and can't be equipped. Items here don't provide any bonuses or stats in play.
 ### Tracking encumbrance
