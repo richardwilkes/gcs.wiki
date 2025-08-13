@@ -5,6 +5,7 @@
 <summary>Getting Started</summary>
 
 - [[Download and install GCS]]
+- [[Explore the GCS interface]]
 - [[Create your first character]]
 
 </details>
