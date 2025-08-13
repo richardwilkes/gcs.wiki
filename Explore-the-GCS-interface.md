@@ -25,7 +25,9 @@ The **Library Explorer toolbar** gives you buttons to expand or collapse folders
 
 For more details, see [[Libraries and Lists]].
 ## Document Workspace
-The Document Workspace is where everything you open in GCS appears: character sheets, lists, PDFs, and settings. Each opens in its own **window** inside the workspace, with its own **toolbar** for relevant actions, like searching and filtering.
+The Document Workspace is where everything you open in GCS appears: character sheets, lists, PDFs, and settings.
+### Windows
+Each document opens in its own **window** inside the workspace.
 
 You can:
 - Resize windows by dragging the dividers
@@ -34,7 +36,7 @@ You can:
 	- Select the **Maximize** button on the top-right corner of the window.
 	- Select the **Restore** button to return to side-by-side view.
 ### Tabs
-When you open multiple documents, each appears in its own **tab** within the window. Tabs make it easy to switch between documents without closing them.
+When you open multiple documents, each appears in its own **tab** within a window and has its own **toolbar** for relevant actions, such as searching and filtering. Tabs make it easy to switch between documents without closing them.
 
 - **Unsaved Changes:** An asterisk (`*`) in a tab's name means the document has unsaved changes. Save to remove the asterisk.
 - **Rearranging Tabs:** Drag tabs to reorder them within a window.
