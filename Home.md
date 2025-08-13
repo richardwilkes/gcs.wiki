@@ -10,7 +10,7 @@ The GCS Wiki is the **central, user‑friendly reference** for learning and usin
 > [!note]
 > This Wiki is a work in progress. Some items may not yet be published but are actively being worked on.
 
-- **Getting Started:** Step‑by‑step guides to [[install GCS|Download and install GCS]], explore the interface, and [[create your first character]].
+- **Getting Started:** Step‑by‑step guides to [[install GCS|Download and install GCS]], [[explore the interface|Explore the GCS interface]], and [[create your first character]].
 - **Core Features:** Detailed explanations of the main tools and features in GCS.
 - **Advanced Tools:** How to work with templates, modifiers, scripting, and other powerful features.
 - **Customization:** How to adjust settings, colors, and defaults to fit your needs.
