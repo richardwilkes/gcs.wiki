@@ -31,3 +31,5 @@ Follow the instructions below to download and install GCS for your operating sys
 4. To update to a new version, overwrite the contents of your chosen folder with the files from the latest `.tgz`.
 ## Releases
 For details on the latest versions, including new features and bug fixes, see the [GCS Releases page on GitHub](https://github.com/richardwilkes/gcs/releases).
+---
+With GCS installed, you’re ready to [[explore its interface|Explore the GCS interface]] to understand how everything is organized.
