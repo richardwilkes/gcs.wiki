@@ -9,7 +9,7 @@ Page references use the book abbreviations listed below and follow this format: 
 For example, `B16` references *GURPS Basic Set: Characters*, page 16.
 
 > [!IMPORTANT]
-> If the abbreviation includes a number, you must include a comma between the abbreviation and page. For example, `DF2:25` references *Dungeon Fantasy 2: Dungeons*, page 25.
+> If the abbreviation includes a number, you must include a colon between the abbreviation and page. For example, `DF2:25` references *Dungeon Fantasy 2: Dungeons*, page 25.
 ## Page Mappings
 If you own a PDF version of a book, you can map it to GCS and quickly open to the specific page from a page reference.
 ### Open a PDF
@@ -41,7 +41,7 @@ From there, you can:
 - **Edit** or **delete** existing mappings.
 
 > [!NOTE]
-> By default, PDFs open inside GCS. If you prefer to use your system's PDF viewer instead, you can change this under General Settings.
+> By default, PDFs open inside GCS. If you prefer to use your system's PDF viewer instead, you can change this under [[General Settings]].
 ## Book Abbreviations
 GCS uses the following abbreviations when referencing GURPS books.
 
