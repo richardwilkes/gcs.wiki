@@ -48,3 +48,6 @@ When you open multiple documents, each appears in its own **tab** within a windo
 > Quickly close tabs by right-clicking:
 > - **Close Other Tabs** closes all tabs except the one you clicked.
 > - **Close All Tabs** closes every open tab in the window, including the one you clicked. This does not quit GCS.
+
+## Next steps
+Now that you’re familiar with the layout and tools, the next step is to [[create your first character]].
