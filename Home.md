@@ -16,15 +16,14 @@ The GCS Wiki is the **central, user‑friendly reference** for learning and usin
 - **Customization:** How to adjust settings, colors, and defaults to fit your needs.
 - **Reference Material:** Lists, expressions, operators, and other quick‑lookup resources.
 - **Troubleshooting:** Solutions to common problems and links to support.
+## How to navigate
+Use the **sidebar** to browse topics, or use the **search bar** to find a specific page. Many pages include links to help you jump between connected topics.
 ## GURPS book references in the wiki
 Many features in GCS align closely with mechanics from the GURPS system.
 
 Throughout the wiki, you'll see **page references to GURPS books** to help you connect GCS features to the corresponding GURPS rules.
 
 For full details, see the [[Page references]] page, which also explains the standard format used for citations throughout the wiki.
-
-## How to navigate
-Use the **sidebar** to browse topics, or use the **search bar** to find a specific page. Many pages include links to help you jump between connected topics.
 ## Getting help
 If you can’t find what you’re looking for:
 - Visit the Troubleshooting section.
