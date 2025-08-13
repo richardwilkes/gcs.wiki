@@ -14,4 +14,4 @@
 <summary>Advanced Features</summary>
 
 - [[Page references]]
-</details
+</details>
