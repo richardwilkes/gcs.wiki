@@ -11,6 +11,12 @@
 </details>
 
 <details>
+<summary>Building characters</summary>
+
+- [[Working with Libraries]]
+</details>
+
+<details>
 <summary>Advanced Features</summary>
 
 - [[Page references]]
