@@ -21,3 +21,9 @@
 
 - [[Page references]]
 </details>
+
+<details>
+<summary>Troubleshooting</summary>
+
+- [[Troubleshooting]]
+</details>
