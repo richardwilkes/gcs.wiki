@@ -26,7 +26,7 @@ Throughout the wiki, you'll see **page references to GURPS books** to help you c
 For full details, see the [[Page references]] page, which also explains the standard format used for citations throughout the wiki.
 ## Getting help
 If you can’t find what you’re looking for:
-- View the User Guide in GCS (Help > User Guide)
+- View the **User Guide** in GCS (**Help > User Guide**).
 - Visit the Troubleshooting section.
 - Ask in the [GCS Discord community](https://discord.gg/MKhuDPPagY).
 - Check the [GURPS Character Sheet website](https://gurpscharactersheet.com/) for updates and official releases.
