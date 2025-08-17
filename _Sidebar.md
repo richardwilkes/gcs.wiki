@@ -13,7 +13,7 @@
 <details>
 <summary>Building characters</summary>
 
-- [[Working with Libraries]]
+- [[Libraries Overview]]
 </details>
 
 <details>
