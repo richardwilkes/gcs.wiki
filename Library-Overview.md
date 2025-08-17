@@ -6,7 +6,7 @@ In GCS, **libraries** hold all the traits, skills, spells, equipment, and other 
 All of these are available in the **Library Explorer** on the left sidebar of the GCS window.
 
 To explore libraries:
-- Select the arrows (![Expand Folders](../images/icons/icn-folderExpand.svg)) to expand or collapse folders.
+- Select the arrows (![Expand Folders](./images/icons/icn-folderExpand.svg)) to expand or collapse folders.
 - Double-click a folder to open it.
 - Use the **Expand/Collapse All** button (![Expand/Collapse All](../images/icons/icn-expand.svg)) on the toolbar to open or close everything at once.
 
