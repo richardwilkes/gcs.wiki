@@ -23,7 +23,7 @@ It contains:
 
 The **Library Explorer toolbar** gives you buttons to expand or collapse folders, create or delete a library or folder, update the Master Library, and manage favorites.
 
-For more details, see [[Working with libraries]].
+For more details, see [[Library Overview]].
 ## Document Workspace
 The Document Workspace is where everything you open in GCS appears: character sheets, lists, PDFs, and settings.
 ### Windows
