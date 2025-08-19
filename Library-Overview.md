@@ -6,9 +6,9 @@ In GCS, **libraries** hold all the traits, skills, spells, equipment, and other 
 All of these are available in the **Library Explorer** on the left sidebar of the GCS window.
 
 To explore libraries:
-- Select the arrows (![Expand Folders](./images/icons/icn-folderExpand.svg)) to expand or collapse folders.
+- Select the arrows ![Expand Folders](./images/icons/icn-folderExpand.svg) to expand or collapse folders.
 - Double-click a folder to open it.
-- Use the **Expand/Collapse All** button (![Expand/Collapse All](./images/icons/icn-expand.svg)) on the toolbar to open or close everything at once.
+- Select **Expand/Collapse All** ![Expand/Collapse All](./images/icons/icn-expand.svg) on the toolbar to open or close everything at once.
 
 To open a library:
 - Double-click it. The library opens in the **Document Workspace** as its own tab.
@@ -16,7 +16,7 @@ To open a library:
 If you use a library often, mark it as a **Favorite** so it's always at the top of the Library Explorer.
  
 To create a favorite:
-- Select the library and select the **Favorite** button (![Favorite button](./images/icons/icn-favorite.svg)) on the toolbar, or
+- Select the library and select **Favorite** ![Favorite button](./images/icons/icn-favorite.svg) on the toolbar, or
 - Right-click the library and select **Toggle Favorite**.
 
 The library will now appear in the **Favorites folder**. To remove it, repeat the same steps.
@@ -33,8 +33,8 @@ The **Master Library** is the built-in collection that comes with GCS. It includ
 The Master Library is updated regularly. You can see the current version number next to its name (for example, *v5.8*).
 
 To update the Master Library:
-- Select the Master Library, then select the **Update** button (![Update Master Library](./images/icons/icn-update.svg)]) on the toolbar.
-- To see what's new, select the **Release Notes** button (![Master Library Release Notes](./images/icons/icn-releaseNotes.svg)).
+- Select the Master Library, then select **Update** ![Update Master Library](./images/icons/icn-update.svg) on the toolbar.
+- To see what's new, select **Release Notes** ![Master Library Release Notes](./images/icons/icn-releaseNotes.svg).
 
 > [!caution]
 > **Do not** make changes directly in the Master Library. Updates replace the entire library, and your edits will be lost. If you want to customize something, copy it into your User Library first.
@@ -65,7 +65,7 @@ You can create your own libraries or import them from others.
 > When you delete a library or file, GCS **permanently deletes** the file from your computer, not just from the Library Explorer.
 
 To delete a library or file:
-- Select the file and select the **Delete** button (![Delete](./images/icons/icn-delete.svg))on the toolbar, or
+- Select the file and select **Delete** ![Delete](./images/icons/icn-delete.svg) on the toolbar, or
 - Right-click the the library and select **Delete**.
 
 ## Library Explorer toolbar
