@@ -31,14 +31,14 @@ Change the default name and description to something you like.
 > *Example:* For the **Name**, enter *Aelric the Apprentice*.
 
 > [!tip] 
-> You can randomize the description fields by selecting **Randomize** (tbd) for each field.
+> You can randomize the description fields by selecting **Randomize** ![](./images/icons/icn-randomize.svg) for each field.
 
 ### Changing starting points
 To change your unspent starting points (B10):
-1. On the **Points block**, select **Edit** (tbd) to open the Points Record.
+1. On the **Points block**, select **Edit** ![](./images/icons/icn-edit.svg) to open the Points Record.
 2. Enter a new value for the **Initial points**.
 > *Example:* Enter 150 for Aelric's Initial points.
-3. On the tab toolbar, select **Apply Changes** (tbd), then close (tbd) the Points Record.
+3. On the tab toolbar, select **Apply Changes** ![](./images/icons/icn-applyChanges.svg), then close the Points Record.
 
 The Points block updates to show your new unspent starting points. GCS will automatically change this total as you add traits, skills, and spells.
 
