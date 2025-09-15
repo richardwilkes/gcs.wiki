@@ -16,8 +16,21 @@ Before trying the issue-specific fixes below, you may want to try these quick st
 **Cause:** A window inside GCS has been maximized. When this happens, it fills the whole Document Workspace and hides any other open windows or tabs.
 
 **Steps to fix:**
-1. Select the **Restore** button on the **top-right corner** of the maximized window.
+1. Select **Restore** ![](./images/icons/icn-windowRestore.svg) on the **top-right corner** of the maximized window.
 2. The window will shrink back to its normal size, and any other open windows or tabs will reappear.
+
+---
+## Issue: Page references open to the wrong page in a PDF
+
+**Cause:** The PDF likely includes extra pages at the beginning (such as covers or front matter) that shift the page numbering.
+
+**Steps to fix:**
+1. Go to **Settings > Page Reference Mappings**.
+2. Update the page offset for the impacted PDF to match the difference. Use a positive offset if the PDF has extra pages at the beginning, or a negative offset if it starts later.
+
+> **Example:** If selecting _B16_ opens your PDF to page 14, set the page offset to `+2` to account for the two-page difference.
+
+See [Page References](Page%20References.md) for more details.
 
 ---
 ## Issue: “Windows protected your PC” warning appears when launching GCS

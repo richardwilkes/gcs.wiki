@@ -14,7 +14,7 @@ It includes:
 - **Window:** Manage how windows and tabs are arranged.
 - **Help:** Access the About page, check for updates, and open the User Guide.
 ## Library Explorer
-The Library Explorer appears in the left sidebar and displays folders containing traits, skills, spells, and equipment, among other content.
+The [Library Explorer](Library%20Explorer.md) appears in the left sidebar and displays folders containing traits, skills, spells, and equipment, among other content.
 
 It contains:
 - **Favorites:** Items you've marked as favorites for quick access.
@@ -23,7 +23,7 @@ It contains:
 
 The **Library Explorer toolbar** gives you buttons to expand or collapse folders, create or delete a library or folder, update the Master Library, and manage favorites.
 
-For more details, see [[Library Overview]].
+For more details, see [Library Explorer](Library%20Explorer.md).
 ## Document Workspace
 The Document Workspace is where everything you open in GCS appears: character sheets, lists, PDFs, and settings.
 ### Windows
@@ -33,8 +33,8 @@ You can:
 - Resize windows by dragging the dividers
 - Scroll horizontally or vertically within a window
 - Maximize a window to fill the width of GCS:
-	- Select the **Maximize** button on the top-right corner of the window.
-	- Select the **Restore** button to return to side-by-side view.
+	- Select **Maximize** ![](./images/icons/icn-windowMaximize.svg) on the top-right corner of the window.
+	- Select **Restore** ![](./images/icons/icn-windowRestore.svg) to return to side-by-side view.
 ### Tabs
 When you open multiple documents, each appears in its own **tab** within a window and has its own **toolbar** for relevant actions, such as searching and filtering. Tabs make it easy to switch between documents without closing them.
 
@@ -50,4 +50,7 @@ When you open multiple documents, each appears in its own **tab** within a windo
 > - **Close All Tabs** closes every open tab in the window, including the one you clicked. This does not quit GCS.
 
 ## Next steps
-Now that you’re familiar with the layout and tools, the next step is to [[create your first character]].
+Now that you’re familiar with the layout and tools, the next step is to [Create your first character](Create%20your%20first%20character.md).
+
+---
+[Return to Home](Home.md)

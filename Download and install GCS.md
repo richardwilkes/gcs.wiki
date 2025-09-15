@@ -15,7 +15,7 @@ Follow the instructions below to download and install GCS for your operating sys
 
 ## Install GCS on Linux
 > [!IMPORTANT]
-> - Requires a 2.6.32+ kernel and glibc 2.31+
+> - GCS requires a 2.6.32+ kernel and glibc 2.31+.
 > - **GCS is not currently supported on ARM-based Linux distributions** (e.g., Raspberry Pi OS, ARM Ubuntu).
 ### Quick install
 1. From the [GCS website](https://gurpscharactersheet.com), select Linux to download the `.tgz` file.
@@ -29,8 +29,12 @@ Follow the instructions below to download and install GCS for your operating sys
     - **By clicking:** Double-click the `gcs` file in your file manager.
     - **Via a desktop launcher:** Create a shortcut/launcher pointing to the `gcs` file for easy access.
 4. To update to a new version, overwrite the contents of your chosen folder with the files from the latest `.tgz`.
+
 ## Releases
 For details on the latest versions, including new features and bug fixes, see the [GCS Releases page on GitHub](https://github.com/richardwilkes/gcs/releases).
 
-## Next steps
-With GCS installed, you’re ready to [[explore its interface|Explore the GCS interface]] to understand how everything is organized.
+## Next Steps
+With GCS installed, you’re ready to [explore the GCS interface](Explore%20the%20GCS%20interface.md) to understand how everything is organized.
+
+---
+[Return to Home](Home.md)

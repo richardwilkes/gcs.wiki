@@ -45,6 +45,8 @@ From there, you can:
 - **Edit** or **delete** existing mappings.
 
 > [!NOTE]
-> By default, PDFs open inside GCS. If you prefer to use your system's PDF viewer instead, you can change this under [[General Settings]].
+> By default, PDFs open inside GCS. If you prefer to use your system's PDF viewer instead, you can change this under [General Settings](General%20Settings.md).
 
  
+---
+[Return to Home](Home.md)
