@@ -1,16 +1,20 @@
-The **Body Type block** shows your hit locations and updates automatically as you equip armor or change other details on your [character sheet](Character%20Sheet%20Overview.md).
+The **Body Type block** shows your hit locations and updates automatically as you equip armor or change other details on your [character sheet](Character%20Sheet%20Overview).
 
 It includes:
+
 - **Random roll table** for determining hit locations (p. B400).
 - **Hit locations** (p. B398) with attack roll penalties.
 - **Damage Resistance (DR)** values (p. B378) based on armor or protections.
 - **Notes** for any important damage information.
 
 Hover over a hit location to see tooltips for special damage effects (p. B552).
+
 ## Changing your body type
+
 By default, GCS sets your body type to **Humanoid**. You can change it to another type, such as quadruped, avian, or arachnoid.
 
 To change your body type:
+
 1. On the character sheet toolbar, select **Body Type** ![](./images/icons/icn-bodyType.svg).
 2. On the Body Type toolbar, select **Menu** ![](./images/icons/icn-menu.svg).
 3. Choose an option from the table below.
@@ -37,22 +41,26 @@ To change your body type:
 | **Vermiform, Winged**   | Serpentine or worm-like body with wings.                                |
 
 ## Importing and exporting body types
+
 You can share body type settings between characters or reuse them in different sheets by importing or exporting.
 
 To import or export a body type:
+
 1. On the Body Type toolbar, select **Menu** ![](./images/icons/icn-menu.svg).
 2. Select one of the following:
-	- **Import:** Load a saved body type into your sheet.
-	- **Export:** Save the current body type as a file.
+   - **Import:** Load a saved body type into your sheet.
+   - **Export:** Save the current body type as a file.
 
 ## Editing your body type
+
 You can edit your existing hit locations or add new ones.
 
 To edit or add hit locations:
+
 1. On the character sheet toolbar, select **Body Type** ![](./images/icons/icn-bodyType.svg).
 2. In the editor, do one of the following:
-	- **Edit** an existing location.
-	- Select **Add** ![](./images/icons/icn-add.svg) to add a new hit location.
+   - **Edit** an existing location.
+   - Select **Add** ![](./images/icons/icn-add.svg) to add a new hit location.
 3. Enter values in the form using the fields below.
 4. On the Body Type toolbar, select **Apply Changes** ![](images/icons/icn-applyChanges.svg) to save.
 
@@ -70,22 +78,28 @@ To edit or add hit locations:
 | **DR Bonus**    | Starting Damage Resistance for the location.                                                                                                                                                |
 | **Decription**  | Notes or special damage effects. Displays as a tooltip when hovered.                                                                                                                        |
 | **Sub-Roll**    | Used when adding a sub-table. Defines the dice rolled for the sub-location.                                                                                                                 |
+
 ### Sub Tables
+
 You can create sub-tables for any hit location. These work the same way as normal hit locations and can be expanded or collapsed on the Body Type block.
 
 To add a sub hit location:
+
 1. On the parent hit location, select **Add Sub Table** ![](./images/icons/icn-add.svg).
 2. Enter values in the form using the fields above.
 3. On the Body Type toolbar, select **Apply Changes** ![](images/icons/icn-applyChanges.svg) to save.
 
 ## Managing hit locations
+
 - **Discard changes:** Select **Discard changes** ![](./images/icons/icn-discardChanges.svg).
 - **Delete a hit location:** Select **Delete** ![](./images/icons/icn-delete.svg).
 - **Reorder hit locations:** Drag a hit location using its grip ![](./images/icons/icn-grip.svg). Note: the order affects the dice roll table.
 - **Reset body type to defaults:** Select **Reset** ![](./images/icons/icn-reset.svg) to restore your hit locations to the default settings.
 
 ## Default body type
-You can change the default body type for new characters in [Default Body Type](Default%20Settings.md).
+
+You can change the default body type for new characters in [Default Body Type](Default%20Settings).
 
 ---
-[Return to Home](Home.md)
+
+[Return to Home](Home)

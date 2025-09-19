@@ -1,4 +1,4 @@
-Operators define how GCS compares values in fields for [Prerequisites](Prerequisites.md), [Features](Features.md), [Defaults](Defaults.md), [Trait Modifiers](Trait%20Modifiers.md), and [Equipment Modifiers](Equipment%20Modifiers.md).
+Operators define how GCS compares values in fields for [Prerequisites](Prerequisites), [Features](Features), [Defaults](Defaults), [Trait Modifiers](Trait%20Modifiers), and [Equipment Modifiers](Equipment%20Modifiers).
 
 Some operators are used with **text fields** (names, notes, tags), while others are used with **numbers** (levels, modifiers).
 
@@ -12,11 +12,13 @@ Some operators are used with **text fields** (names, notes, tags), while others 
 | `contains` / `does not contain`       | Text         | Must include / must not include the value |
 | `starts with` / `does not start with` | Text         | Must (not) begin with the value           |
 | `ends with` / `does not end with`     | Text         | Must (not) end with the value             |
+
 ## Using operators
+
 - In **Prerequisites**, operators control how rules check for required traits, skills, or attributes.
 - In **Features**, operators define how modifiers apply to skills, spells, or weapons.
 - In **Defaults**, operators are used to set Tech Level rules.
 
-
 ---
-[Return to Home](Home.md)
+
+[Return to Home](Home)
