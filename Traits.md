@@ -21,7 +21,7 @@ The trait list on your character sheet includes the following columns. Select a 
 > From the character sheet toolbar, you can quickly expand or collapse traits and notes:
 >
 > - **Expand/Collapse All** ![](images/icons/icn-expand.svg) shows or hides all traits within containers.
-> - **Open/Close All Notes** ![](images/icons/icn-openCloseNotes.svg) shows or hides all embedded.
+> - **Open/Close All Notes** ![](images/icons/icn-openCloseNotes.svg) shows or hides all embedded [Notes](Notes).
 
 ## Adding traits
 
@@ -33,7 +33,7 @@ To add an advantage or disadvantage:
    - Drag it from the library to your sheet, or
    - Right-click it and select **Copy to Character Sheet**.
 
-You can also create a new trait:
+You can also [create a new custom trait](Custom%20Content):
 
 - On your character sheet, go to **Item > New Trait**.
 
@@ -43,7 +43,7 @@ When you add a trait:
 - The **Points block** updates automatically:
   - Advantages subtract from unspent points.
   - Disadvantages (negative points) add to unspent points.
-- Some traits include **placeholders** (for example, `@details@`). You can set these when first adding the trait, or later with **Set Substitutions** ![](./images/icons/icn-substitutions.svg) in the toolbar or by editing the notes directly in the Trait Editor.
+- Some traits include **substitutions** (for example, `@details@`). You can set these when first adding the trait, or later with **Set Substitutions** ![](./images/icons/icn-substitutions.svg) in the toolbar or by editing the notes directly in the **Trait Editor**.
 - Some traits support multiple **modifiers**. When you first add a trait that has modifiers, GCS prompts you to select them. You can select one, several, or none. If you skip this step, you can add or edit modifiers later in the **Trait Detail Editor**. See [Trait Modifiers](Trait%20Modifiers) for more details.
 
 ## Managing traits
@@ -95,33 +95,33 @@ Save your changes when you're done from the **Trait toolbar** (see below).
 
 The Trait Detail Editor includes the following fields:
 
-| Trait Editor Field      | Description                                                                                                                                                                                     |
-| ----------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Name**                | The trait's name.                                                                                                                                                                               |
-| **Notes**               | Notes about what the trait does. These appear below the trait in the list. Select the Scripting Guide ![](./images/icons/icn-scriptingGuide.svg) for instructions on how to include JavaScript. |
-| **VTT Notes**           | Notes for use in your Virtual Tabletop system. See your VTT’s documentation.                                                                                                                    |
-| **User Description**    | Additional notes for your reference. These appear as a tooltip when you hover.                                                                                                                  |
-| **Tags**                | Comma-separated tags to help organize traits.                                                                                                                                                   |
-| **Enabled**             | If checked, the trait applies to your sheet.                                                                                                                                                    |
-| **Point Cost**          | Ready-only. Total cost of the trait, with levels and modifiers applied.                                                                                                                         |
-| **Round Down**          | If checked, rounds the total point cost down.                                                                                                                                                   |
-| **Base Cost**           | The cost before modifiers or levels.                                                                                                                                                            |
-| **Levels**              | If checked, the trait uses levels.                                                                                                                                                              |
-| **Cost Per Level**      | Point cost per level.                                                                                                                                                                           |
-| **Self-Control Roll**   | The self-control roll to resist (p. B120). The CR rating will show in parenthesis on your character sheet.                                                                                      |
-| **CR Adjustment**       | Adjustments tied to self-control rolls, such as reaction or fright check penalties.                                                                                                             |
-| **Page Reference**      | Page number for the trait. See [Page References](Page%20References) for details.                                                                                                                |
-| **Page Highlight**      | Text to highlight in the PDF. Leave blank unless the default highlights fail.                                                                                                                   |
-| **ID**                  | The trait’s unique ID.                                                                                                                                                                          |
-| **Source ID**           | The trait’s unique ID in the source library.                                                                                                                                                    |
-| **Source Library**      | The name of the source library.                                                                                                                                                                 |
-| **Source Path**         | The path to the source library.                                                                                                                                                                 |
-| **Prerequisites**       | Any requirements for this trait. See [Prerequisites](Prerequisites).                                                                                                                            |
-| **Features**            | Lists attribute, conditions, skill, spell, reaction, or weapon changes applied by the trait. See [Features](Features).                                                                          |
-| **Trait Modifier**      | Modifiers that apply to the trait. You can enable a modifier to apply it to your sheet. See [Trait Modifiers](Trait%20Modifiers).                                                               |
-| **Melee Weapon Usage**  | Lists melee weapon statistics (p. B268), including skill defaults. See [Melee and Ranged Weapons](Melee%20and%20Ranged%20Weapons).                                                              |
-| **Ranged Weapon Usage** | Lists ranged weapon statistics (p. B268), including skill defaults. See [Melee and Ranged Weapons](Melee%20and%20Ranged%20Weapons).                                                             |
-| **Study**               | Allows you to track study time for this trait. See [Study time](Study%20time).                                                                                                                  |
+| Trait Editor Field      | Description                                                                                                                                                                                                                            |
+| ----------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Name**                | The trait's name.                                                                                                                                                                                                                      |
+| **Notes**               | Notes about what the trait does. These appear below the trait in the list. Select the Scripting Guide ![](./images/icons/icn-scriptingGuide.svg) for instructions on how to include JavaScript. Supports [Markdown](Markdown%20Guide). |
+| **VTT Notes**           | Notes for use in your Virtual Tabletop system. See your VTT’s documentation.                                                                                                                                                           |
+| **User Description**    | Additional notes for your reference. These appear as a tooltip when you hover.                                                                                                                                                         |
+| **Tags**                | Comma-separated [Tags](Tags) to help organize traits.                                                                                                                                                                                  |
+| **Enabled**             | If checked, the trait applies to your sheet.                                                                                                                                                                                           |
+| **Point Cost**          | Ready-only. Total cost of the trait, with levels and modifiers applied.                                                                                                                                                                |
+| **Round Down**          | If checked, rounds the total point cost down.                                                                                                                                                                                          |
+| **Base Cost**           | The cost before modifiers or levels.                                                                                                                                                                                                   |
+| **Levels**              | If checked, the trait uses levels.                                                                                                                                                                                                     |
+| **Cost Per Level**      | Point cost per level.                                                                                                                                                                                                                  |
+| **Self-Control Roll**   | The self-control roll to resist (p. B120). The CR rating will show in parenthesis on your character sheet.                                                                                                                             |
+| **CR Adjustment**       | Adjustments tied to self-control rolls, such as reaction or fright check penalties.                                                                                                                                                    |
+| **Page Reference**      | Page number for the trait. See [Page References](Page%20References) for details.                                                                                                                                                       |
+| **Page Highlight**      | Text to highlight in the PDF. Leave blank unless the default highlights fail.                                                                                                                                                          |
+| **ID**                  | The trait’s unique ID.                                                                                                                                                                                                                 |
+| **Source ID**           | The trait’s unique ID in the source library.                                                                                                                                                                                           |
+| **Source Library**      | The name of the source library.                                                                                                                                                                                                        |
+| **Source Path**         | The path to the source library.                                                                                                                                                                                                        |
+| **Prerequisites**       | Any requirements for this trait. See [Prerequisites](Prerequisites).                                                                                                                                                                   |
+| **Features**            | Lists attribute, conditions, skill, spell, reaction, or weapon changes applied by the trait. See [Features](Features).                                                                                                                 |
+| **Trait Modifier**      | Modifiers that apply to the trait. You can enable a modifier to apply it to your sheet. See [Trait Modifiers](Trait%20Modifiers).                                                                                                      |
+| **Melee Weapon Usage**  | Lists melee weapon statistics (p. B268), including skill defaults. See [Melee and Ranged Weapons](Melee%20and%20Ranged%20Weapons).                                                                                                     |
+| **Ranged Weapon Usage** | Lists ranged weapon statistics (p. B268), including skill defaults. See [Melee and Ranged Weapons](Melee%20and%20Ranged%20Weapons).                                                                                                    |
+| **Study**               | Allows you to track study time for this trait. See [Study time](Study%20time).                                                                                                                                                         |
 
 ## Trait toolbar
 

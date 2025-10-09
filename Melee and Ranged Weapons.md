@@ -81,7 +81,7 @@ The Melee Weapon Detail Editor includes the following fields:
 | ------------------------ | ------------------------------------------------------------------------------------- |
 | **Hide**                 | If checked, hides the weapon stat from the melee weapon list on your character sheet. |
 | **Usage**                | Name for the entry. A weapon can have multiple usages.                                |
-| **Notes**                | Notes that appear with the weapon entry.                                              |
+| **Notes**                | Notes that appear with the weapon entry. Supports [Markdown](Markdown%20Guide).       |
 | **Parry**                | Parry bonus or penalty (p. B269).                                                     |
 | **Fencing**              | Uses fencing parry rules (p. B296).                                                   |
 | **Unbalanced**           | Weapon can’t attack and parry on the same turn (p. B269).                             |
@@ -112,7 +112,7 @@ The Ranged Weapon Detail Editor includes the following fields:
 | --------------------------------- | -------------------------------------------------------------------------------------- |
 | **Hide**                          | If checked, hides the weapon stat from the ranged weapon list on your character sheet. |
 | **Usage**                         | Name for the entry. A weapon can have multiple usages.                                 |
-| **Notes**                         | Notes that appear with the weapon entry.                                               |
+| **Notes**                         | Notes that appear with the weapon entry. Supports [Markdown](Markdown%20Guide).        |
 | **Accuracy**                      | Base accuracy bonus (p. B269).                                                         |
 | **Scope**                         | Adds scope bonus to accuracy (p. B269 or HT155).                                       |
 | **Jet**                           | Attack is treated as a jet (continuous stream) (p. B106).                              |

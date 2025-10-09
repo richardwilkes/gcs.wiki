@@ -1,4 +1,4 @@
-Prerequisites appear on the **Detail Editor** of [Traits](Traits), [Skills](Skills), [Spells](Spells), and Equipment. They define the requirements your character must meet before taking or using the item.
+Prerequisites appear on the **Detail Editor** of [Traits](Traits), [Skills](Skills), [Spells](Spells), and [Equipment](Equipment). They define the requirements your character must meet before taking or using the item.
 
 ## Unmet prerequisites
 
@@ -83,7 +83,7 @@ Requires that a character **has** or **does not have** a certain attribute level
 Requires that a character **has** or **does not have** a specific piece of equipment equipped.
 
 - **Name**: Compare the equipment name (_is_, _is not_, _contains_, etc.). Enter the name in the text field.
-- **Tags**: Require _at least one tag_ or _all tags_. Enter tags in the text field.
+- **Tags**: Require _at least one tag_ or _all tags_. Enter [Tags](Tags) in the text field.
 
 ### Skill
 

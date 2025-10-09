@@ -9,7 +9,7 @@ The **GCS User Guide** is your reference for learning and using the app. Whether
 
 ## What you’ll find here
 
-This guide includes step-by-step tutorials to [install GCS](Download%20and%20install%20GCS), [explore the interface](Explore%20the%20GCS%20interface), and [create your first character](Create%20your%20first%20character). It also has detailed explanations of the main tools and features in GCS.
+This guide includes step-by-step tutorials to [install GCS](Installing%20and%20Updating%20GCS), [explore the interface](Explore%20the%20GCS%20interface), and [create your first character](Create%20your%20first%20character). It also has detailed explanations of the main tools and features in GCS.
 
 See the **Table of Contents** below for a complete list of pages. Most pages cross-link to related topics for easy navigation.
 
@@ -33,10 +33,9 @@ If you can’t find what you’re looking for:
 
 ### Getting Started
 
-- [Download and Install GCS](Download%20and%20install%20GCS)
+- [Installing and Updating GCS](Installing%20and%20Updating%20GCS)
 - [Explore the GCS Interface](Explore%20the%20GCS%20interface)
 - [Create Your First Character](Create%20your%20first%20character)
-- [Update GCS](Updating%20GCS)
 
 ### Building Characters
 
@@ -61,18 +60,19 @@ If you can’t find what you’re looking for:
 ### Advanced Features
 
 - **Content Creation**
-  - Character Templates
-  - Custom Content
+  - [Character templates](Character%20templates)
+  - [Custom Content](Custom%20Content)
   - [Trait Modifiers](Trait%20Modifiers)
   - [Equipment Modifiers](Equipment%20Modifiers)
   - [Prerequisites](Prerequisites)
   - [Defaults](Defaults)
   - [Features](Features)
+  - [Contributing to the Master Library](Contributing%20to%20the%20Master%20Library)
 - **Advanced Tools**
   - [Calculator](Calculator)
-  - Loot Sheets
+  - [Loot Sheets](Loot%20Sheets)
   - [Page References](Page%20References)
-  - Tags
+  - [Tags](Tags)
 
 ### Customization
 
@@ -80,17 +80,16 @@ If you can’t find what you’re looking for:
   - [General Settings](General%20Settings)
   - [Sheet Settings](Sheet%20Settings)
   - [Default Settings](Default%20Settings)
-  - Menu Keys
+  - [Menu Keys](Menu%20Keys)
 - **Appearance**
-  - Colors and Fonts
+  - [Colors and Fonts](Colors%20and%20Fonts)
 
 ### Technical Reference
 
 - [Operators](Operators)
-- Markdown Guide
-- Scripting Guide
+- [Markdown Guide](Markdown%20Guide)
+- [Scripting Guide](Scripting%20Guide)
 
 ### Troubleshooting
 
 - [Troubleshooting](Troubleshooting)
-- Where to Get Help

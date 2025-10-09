@@ -1,3 +1,5 @@
+Containers are one of the most important organizational tools in GCS. They let you group items for clarity, automate totals (like weight or points), and power advanced features in [character templates](Character%20templates).
+
 You can create containers for [Traits](Traits), [Skills](Skills), [Spells](Spells), [Equipment](Equipment), and [Notes](Notes).
 
 Containers let you **group and organize items**. For example:
@@ -37,6 +39,16 @@ To move something into a container:
 > [!TIP]  
 > For equipment, container contents count toward the **container’s weight and value** totals (for example, a backpack full of gear).
 
+## Ancestry container type
+
+If your group of traits is specific to an ancestry type (like Elf, Dwarf, or Human) you can specify this in the container. The container will include a tag for **Ancestry** on the character sheet.
+
+To select the ancestry:
+
+- For **Container Type**, select **Ancestry** and choose the **Ancestry type**.
+
+This ensures that GCS applies the correct metadata (like random names, height, and weight).
+
 ## Template Choices
 
 When creating [Character templates](Character%20templates), (p. B258), containers can also act as **choice groups**. This lets you enforce that a character picks a certain **number of options** or spends a certain **amount of points** from the container’s contents.
@@ -47,17 +59,22 @@ You can set the Template Choice type to:
 - **Points:** Character must select items that total a point value.
 - **Count:** Character must select a certain number of items.
 
-The template choices use [Operators](Operators) to specify the point and count requirements.
+The template choices use [Operators](Operators) (`is at least`, `is at most`, `is`) to specify the point and count requirements.
 
-For example:
+### Example Template Choices
 
-- A **Count choice (Pick 2)** might let the player choose any two skills from a list.
-- A **Points choice (Spend 10 points)** might let the player pick a combination of traits totaling 10 points.
+| Statement                                           | Select                 |
+| --------------------------------------------------- | ---------------------- |
+| **Advantages**: _X points chosen from among..._     | `Points` `is at most`  |
+| **Disadvantages**: _-X points chosen from among..._ | `Points` `is at least` |
+| **Skills**: _Select X skills from:_                 | `Count` `is`           |
 
 You can also **nest containers** (for example, one “Pick 1 of 3 Skills” box inside another “Pick 10 Points of Skills” box). GCS handles simple nesting automatically, but very complex setups may be better documented in the template notes. See [Character templates](Character%20templates) for more details on creating templates with advanced containers.
 
 > [!TIP]  
 > If you’re not building templates, you can ignore Template Choices. They don’t affect day-to-day use of containers.
+
+For recommendations on how to structure Template Choices effectively, see **Best practices for templates** on [Character templates](Character%20templates).
 
 ## Trait container fields
 
@@ -69,13 +86,13 @@ Containers for [Traits](Traits) include the following fields:
 | **Notes**             | Notes that appear under the container. Select the Scripting Guide ![](./images/icons/icn-scriptingGuide.svg) for instructions on how to include JavaScript. |
 | **VTT Notes**         | Notes for use in your Virtual Tabletop system. See your VTT’s documentation.                                                                                |
 | **User Description**  | Additional notes for your reference. These appear as a tooltip when you hover.                                                                              |
-| **Tags**              | Comma-separated tags for organizaiton.                                                                                                                      |
+| **Tags**              | Comma-separated [Tags](Tags) for organizaiton.                                                                                                              |
 | **Enabled**           | If checked, the container and its contents are active on your character sheet.                                                                              |
 | **Self-Control Roll** | The self-control roll to resist (p. B120). The CR rating will show in parenthesis on your character sheet.                                                  |
 | **CR Adjustment**     | Adjustments tied to self-control rolls, such as reaction or fright check penalties.                                                                         |
-| Container Type        | Defines special grouping rules: **Group**, **Alternate Abilities**, **Ancestry**, **Attributes**, or **Meta-Trait**.                                        |
-| Ancestry              | Available when Container Type is **Ancestry**. Choose ancestry type (for example, Human or Elf).                                                            |
-| Template Choices      | Defines whether the container enforces a **Points** or **Count** choice when used in a template (see above).                                                |
+| **Container Type**    | Defines special grouping rules: Group, Alternate Abilities, Ancestry, Attributes, or Meta-Trait.                                                            |
+| **Ancestry**          | Available when Container Type is Ancestry. Choose ancestry type (for example, Human or Elf).                                                                |
+| **Template Choices**  | Defines whether the container enforces a Points or Count choice when used in a template (see above).                                                        |
 | **Page Reference**    | Page number in the source book. See [Page References](Page%20References) for details.                                                                       |
 | **Page Highlight**    | Text to highlight in the PDF. Leave blank unless the default highlights fail.                                                                               |
 | **ID**                | The containers’s unique ID.                                                                                                                                 |
@@ -89,19 +106,19 @@ Containers for [Traits](Traits) include the following fields:
 
 [Skills](Skills) and [Spells](Spells) containers support the following fields:
 
-| Skill / Spell Container Field | Description                                                                                                  |
-| ----------------------------- | ------------------------------------------------------------------------------------------------------------ |
-| **Name**                      | The container’s name (for example, “Combat Skills” or “Fire Spells”).                                        |
-| **Notes**                     | Notes that appear under the container.                                                                       |
-| **VTT Notes**                 | Notes for use in your Virtual Tabletop system. See your VTT’s documentation.                                 |
-| **Tags**                      | Comma-separated tags to help organize containers.                                                            |
-| Template Choices              | Defines whether the container enforces a **Points** or **Count** choice when used in a template (see above). |
-| **Page Reference**            | The page number in the source book. See [Page References](Page%20References).                                |
-| **Page Highlight**            | Text to highlight in the PDF. Leave blank unless the default highlights fail.                                |
-| **ID**                        | The container’s unique ID.                                                                                   |
-| **Source ID**                 | The unique ID for this contianer in the source library.                                                      |
-| **Source Library**            | The name of the source library.                                                                              |
-| **Source Path**               | The path to the source library.                                                                              |
+| Skill / Spell Container Field | Description                                                                                          |
+| ----------------------------- | ---------------------------------------------------------------------------------------------------- |
+| **Name**                      | The container’s name (for example, “Combat Skills” or “Fire Spells”).                                |
+| **Notes**                     | Notes that appear under the container.                                                               |
+| **VTT Notes**                 | Notes for use in your Virtual Tabletop system. See your VTT’s documentation.                         |
+| **Tags**                      | Comma-separated tags to help organize containers.                                                    |
+| **Template Choices**          | Defines whether the container enforces a Points or Count choice when used in a template (see above). |
+| **Page Reference**            | The page number in the source book. See [Page References](Page%20References).                        |
+| **Page Highlight**            | Text to highlight in the PDF. Leave blank unless the default highlights fail.                        |
+| **ID**                        | The container’s unique ID.                                                                           |
+| **Source ID**                 | The unique ID for this contianer in the source library.                                              |
+| **Source Library**            | The name of the source library.                                                                      |
+| **Source Path**               | The path to the source library.                                                                      |
 
 ## Equipment container fields
 
@@ -113,16 +130,16 @@ See _Organizing items with containers_ in [Equipment](Equipment) for more on con
 
 Containers for [Notes](Notes) support the following fields:
 
-| Note Container Field | Description                                                                   |
-| -------------------- | ----------------------------------------------------------------------------- |
-| **Notes**            | A multi-line text field for notes. Supports scripting and markdown.           |
-| **Page Reference**   | The page number in the source. See [Page References](Page%20References).      |
-| **Page Highlight**   | Text to highlight in the PDF. Leave blank unless the default highlights fail. |
-| **ID**               | The container’s unique ID.                                                    |
-| **Source ID**        | The unique ID for this container in the source library.                       |
-| **Source Library**   | The name of the source library.                                               |
-| **Source Path**      | The path to the source library.                                               |
-| **Markdown Preview** | Preview of how the notes will render.                                         |
+| Note Container Field | Description                                                                             |
+| -------------------- | --------------------------------------------------------------------------------------- |
+| **Notes**            | A multi-line text field for notes. Supports scripting and [Markdown](Markdown%20Guide). |
+| **Page Reference**   | The page number in the source. See [Page References](Page%20References).                |
+| **Page Highlight**   | Text to highlight in the PDF. Leave blank unless the default highlights fail.           |
+| **ID**               | The container’s unique ID.                                                              |
+| **Source ID**        | The unique ID for this container in the source library.                                 |
+| **Source Library**   | The name of the source library.                                                         |
+| **Source Path**      | The path to the source library.                                                         |
+| **Markdown Preview** | Preview of how the notes will render.                                                   |
 
 ## Container Editors toolbar
 

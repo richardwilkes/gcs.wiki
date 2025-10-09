@@ -29,7 +29,7 @@ To add a skill:
    - Drag it from the library to your sheet, or
    - Right-click it and select **Copy to Character Sheet**.
 
-You can also create a new custom skill:
+You can also [create a new custom skill](Custom%20Content):
 
 - On your character sheet, go to **Item > New Skill**.
 
@@ -110,31 +110,31 @@ Save your changes when you're done from the **Skill toolbar** (see below).
 
 The Skill Detail Editor includes the following fields:
 
-| Skill Editor Field      | Description                                                                                                                                                                      |
-| ----------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Name**                | The skill’s name.                                                                                                                                                                |
-| **Specialization**      | The specific specialty of the skill, if required (p. B169).                                                                                                                      |
-| **Tech Level**          | The Tech Level associated with the skill, if applicable. This field is greyed out unless **Required** is checked.                                                                |
-| **Required**            | If checked, the Tech Level must match for the skill to be available.                                                                                                             |
-| **Notes**               | Notes about the skill. These appear below the skill in the list. Select the Scripting Guide ![](./images/icons/icn-scriptingGuide.svg) for instructions on including JavaScript. |
-| **VTT Notes**           | Notes for use in your Virtual Tabletop system. See your VTT’s documentation.                                                                                                     |
-| **Tags**                | Comma-separated tags to help organize skills.                                                                                                                                    |
-| **Difficulty**          | Select the controlling attribute (p. B167) and the difficulty level (p. B168). Options include Easy, Average, Hard, Very Hard, and Wildcard (p. B175).                           |
-| **Encumbrance Penalty** | Multiplies the current encumbrance level. Applies to skills like Stealth, Climbing, and Swimming (p. B17).                                                                       |
-| **Points**              | Total character points invested in this skill.                                                                                                                                   |
-| **Level**               | Read-only. Shows the calculated skill level and relative skill level (`DX+2`). Levels are calculated based on the GURPS skill cost table (p. B170).                              |
-| **Page Reference**      | The page number where the skill appears. See [Page References](Page%20References).                                                                                               |
-| **Page Highlight**      | Text to highlight in the PDF. Leave blank unless the default highlights fail.                                                                                                    |
-| **ID**                  | The skill’s unique ID.                                                                                                                                                           |
-| **Source ID**           | The unique ID for this skill in the source library.                                                                                                                              |
-| **Source Library**      | The name of the source library.                                                                                                                                                  |
-| **Source Path**         | The path to the source library.                                                                                                                                                  |
-| **Prerequisites**       | Requirements for this skill. See [Prerequisites](Prerequisites).                                                                                                                 |
-| **Defaults**            | Lists default skills and values (p. B173). See [Defaults](Defaults).                                                                                                             |
-| **Features**            | Lists attribute, condition, skill, spell, reaction, or weapon changes applied by the skill. See [Features](Features).                                                            |
-| **Melee Weapon Usage**  | Melee weapon statistics (p. B268), including defaults. See [Melee and Ranged Weapons](Melee%20and%20Ranged%20Weapons).                                                           |
-| **Ranged Weapon Usage** | Ranged weapon statistics (p. B268), including defaults. See [Melee and Ranged Weapons](Melee%20and%20Ranged%20Weapons).                                                          |
-| **Study**               | Tracks study time for this skill. See [Study time](Study%20time).                                                                                                                |
+| Skill Editor Field      | Description                                                                                                                                                                                                             |
+| ----------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Name**                | The skill’s name.                                                                                                                                                                                                       |
+| **Specialization**      | The specific specialty of the skill, if required (p. B169).                                                                                                                                                             |
+| **Tech Level**          | The Tech Level associated with the skill, if applicable. This field is greyed out unless **Required** is checked.                                                                                                       |
+| **Required**            | If checked, the Tech Level must match for the skill to be available.                                                                                                                                                    |
+| **Notes**               | Notes about the skill. These appear below the skill in the list. Select the Scripting Guide ![](./images/icons/icn-scriptingGuide.svg) for instructions on including JavaScript. Supports [Markdown](Markdown%20Guide). |
+| **VTT Notes**           | Notes for use in your Virtual Tabletop system. See your VTT’s documentation.                                                                                                                                            |
+| **Tags**                | Comma-separated [Tags](Tags) to help organize skills.                                                                                                                                                                   |
+| **Difficulty**          | Select the controlling attribute (p. B167) and the difficulty level (p. B168). Options include Easy, Average, Hard, Very Hard, and Wildcard (p. B175).                                                                  |
+| **Encumbrance Penalty** | Multiplies the current encumbrance level. Applies to skills like Stealth, Climbing, and Swimming (p. B17).                                                                                                              |
+| **Points**              | Total character points invested in this skill.                                                                                                                                                                          |
+| **Level**               | Read-only. Shows the calculated skill level and relative skill level (`DX+2`). Levels are calculated based on the GURPS skill cost table (p. B170).                                                                     |
+| **Page Reference**      | The page number where the skill appears. See [Page References](Page%20References).                                                                                                                                      |
+| **Page Highlight**      | Text to highlight in the PDF. Leave blank unless the default highlights fail.                                                                                                                                           |
+| **ID**                  | The skill’s unique ID.                                                                                                                                                                                                  |
+| **Source ID**           | The unique ID for this skill in the source library.                                                                                                                                                                     |
+| **Source Library**      | The name of the source library.                                                                                                                                                                                         |
+| **Source Path**         | The path to the source library.                                                                                                                                                                                         |
+| **Prerequisites**       | Requirements for this skill. See [Prerequisites](Prerequisites).                                                                                                                                                        |
+| **Defaults**            | Lists default skills and values (p. B173). See [Defaults](Defaults).                                                                                                                                                    |
+| **Features**            | Lists attribute, condition, skill, spell, reaction, or weapon changes applied by the skill. See [Features](Features).                                                                                                   |
+| **Melee Weapon Usage**  | Melee weapon statistics (p. B268), including defaults. See [Melee and Ranged Weapons](Melee%20and%20Ranged%20Weapons).                                                                                                  |
+| **Ranged Weapon Usage** | Ranged weapon statistics (p. B268), including defaults. See [Melee and Ranged Weapons](Melee%20and%20Ranged%20Weapons).                                                                                                 |
+| **Study**               | Tracks study time for this skill. See [Study time](Study%20time).                                                                                                                                                       |
 
 ## Skill toolbar
 

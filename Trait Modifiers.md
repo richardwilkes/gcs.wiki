@@ -64,7 +64,7 @@ The Trait Modifier Detail Editor includes the following fields:
 | Trait Modifier field                | Description                                                                                                                                |
 | ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
 | **Name**                            | The trait modifier's name.                                                                                                                 |
-| **Notes**                           | Notes about what the trait modifier does. These appear below the trait on your character sheet.                                            |
+| **Notes**                           | Notes about what the trait modifier does. These appear below the trait on your character sheet. Supports [Markdown](Markdown%20Guide).     |
 | **Also show notes in weapon usage** | If checked, notes also appear in the weapon usage section.                                                                                 |
 | **VTT Notes**                       | Notes for use in your Virtual Tabletop system. See your VTT’s documentation.                                                               |
 | **Enabled**                         | If checked, the modifier is active and applies its effects.                                                                                |

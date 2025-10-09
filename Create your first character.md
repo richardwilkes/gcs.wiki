@@ -342,7 +342,7 @@ Now that you have a complete, playable character, you can explore GCS’s other 
 ### Additional GCS Features
 
 - **Building Characters:** Check out the deep dives into the [Library Explorer](Library%20Explorer) and the [Character Sheet](Character%20Sheet%20Overview).
-- **[Notes](Notes):** Capture campaign notes, backstory, or reminders in Markdown format right on your sheet.
+- **[Notes](Notes):** Capture campaign notes, backstory, or reminders in [Markdown](Markdown%20Guide) format right on your sheet.
 - **[Page References](Page%20References):** Link your PDF GURPS books to the Master Library so you can jump to the exact page for any rule or item.
 - **[Calculator](Calculator):** Quickly determine jumping distances, throwing ranges, and hiking distances.
 - **[Study time](Study%20time):** Track your character’s training hours for new skills or spells and see progress toward the next level.

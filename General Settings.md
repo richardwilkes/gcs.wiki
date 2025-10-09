@@ -1,6 +1,6 @@
 You can adjust how GCS behaves using the **General Settings** menu.
 
-For other settings options, see [Default Settings](Default%20Settings).
+For other settings options, see [Default Settings](Default%20Settings), [Sheet Settings](Sheet%20Settings), [Colors and Fonts](Colors%20and%20Fonts), and [Menu Keys](Menu%20Keys).
 
 To open General Settings:
 

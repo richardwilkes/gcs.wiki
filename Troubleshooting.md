@@ -14,13 +14,22 @@ Before trying the issue-specific fixes below, you may want to try these quick st
 > - Ask for help in the [GCS Discord community](https://discord.gg/MKhuDPPagY).
 > - Report a bug or request a feature by [creating an issue on GitHub](https://github.com/richardwilkes/gcs/issues).
 
+## List of common issues and steps to fix:
+
+- Some windows or tabs are missing in GCS
+- Page references open to the wrong page in a PDF
+- "Windows protected your PC" warning appears when launching GCS
+- GCS doesn't start on Windows
+- GCS is very slow to start
+  - Character sheets appear much smaller than 100%
+
 ---
 
 ## Issue: Some windows or tabs are missing in GCS
 
 **Cause:** A window inside GCS has been maximized. When this happens, it fills the whole Document Workspace and hides any other open windows or tabs.
 
-**Steps to fix:**
+**How to fix:**
 
 1. Select **Restore** ![](./images/icons/icn-windowRestore.svg) on the **top-right corner** of the maximized window.
 2. The window will shrink back to its normal size, and any other open windows or tabs will reappear.
@@ -31,7 +40,7 @@ Before trying the issue-specific fixes below, you may want to try these quick st
 
 **Cause:** The PDF likely includes extra pages at the beginning (such as covers or front matter) that shift the page numbering.
 
-**Steps to fix:**
+**How to fix:**
 
 1. Go to **Settings > Page Reference Mappings**.
 2. Update the page offset for the impacted PDF to match the difference. Use a positive offset if the PDF has extra pages at the beginning, or a negative offset if it starts later.
@@ -46,14 +55,18 @@ See [Page References](Page%20References) for more details.
 
 **Cause:** Windows Defender SmartScreen is blocking the app because it doesn’t recognize the publisher. This often happens the first time you run new software that isn’t signed with a Microsoft certificate.
 
-**Steps to fix:**
+**How to fix:**
 
 1. On the warning window, select **More info**.
 2. Select **Run anyway**.
 3. GCS will launch normally. You won’t see this warning again for that version.
 
 > [!NOTE]
-> This message may appear each time you update GCS to a new version.
+> This message may appear each time you [update](Installing%20and%20Updating%20GCS) GCS to a new version.
+
+| Warning Window - More info                      | Warning Window - Run anyway                     |
+| ----------------------------------------------- | ----------------------------------------------- |
+| ![](./images/screenshots/scrn-WinProtect01.png) | ![](./images/screenshots/scrn-WinProtect02.png) |
 
 ---
 
@@ -64,7 +77,7 @@ See [Page References](Page%20References) for more details.
 1. Your system doesn’t support **OpenGL 3.2 or higher** (required by GCS).
 2. GCS may already be running in the background without a visible window.
 
-**Steps to fix:**
+**How to fix:**
 
 1. **Check OpenGL support:**
    - Make sure your graphics drivers are up to date and your system supports OpenGL 3.2+.
@@ -79,7 +92,29 @@ See [Page References](Page%20References) for more details.
 
 **Cause:** A faulty input device driver (for example, certain headsets that incorrectly register as input devices) can delay GCS from opening its initial window.
 
-**Steps to fix:**
+**How to fix:**
 
 1. If GCS takes several seconds or more to open, update or remove any suspicious device drivers.
 2. Known examples include USB headsets that appear as input devices without actually supporting input.
+
+---
+
+## Issue: Character sheets appear much smaller than 100%
+
+**Cause:** If your primary monitor does not correctly report its resolution, GCS may scale the interface incorrectly. This issue is most common on **Windows systems** using custom display scaling or multiple monitors.
+
+**How to fix:**
+
+1. In GCS, go to **Settings > [General Settings](General%20Settings)**.
+2. Find the **Monitor Resolution** field.
+3. Manually set the correct resolution for your primary monitor.
+4. Save your changes and restart GCS.
+
+This forces GCS to use the correct scaling information and should restore the sheet to its normal size.
+
+> [!TIP]  
+> If you’re unsure of your monitor’s resolution, right-click your desktop, select **Display settings**, and check the “Display resolution” value under **Scale and layout** in Windows.
+
+---
+
+[Return to Home](Home)

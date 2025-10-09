@@ -1,4 +1,4 @@
-You can add **Notes** to your [Character Sheet Overview](Character%20Sheet%20Overview) for extra details, reminders, or references.
+You can add **Notes** to your [character sheet](Character%20Sheet%20Overview) for extra details, reminders, or references.
 
 Notes are useful for:
 
@@ -6,7 +6,7 @@ Notes are useful for:
 - Notes for your gameplay.
 - Quick rules references or house rules.
 
-Notes always show their **full content** at the bottom of your character sheet (you don’t have to open them separately to read). Notes support **Markdown** and **Scripting** for formatting and automation.
+Notes always show their **full content** at the bottom of your character sheet (you don’t have to open them separately to read). Notes support **[Markdown](Markdown%20Guide)** and **Scripting** for formatting and automation.
 
 ## Adding notes
 
@@ -46,16 +46,16 @@ Save your changes when you're done from the **Note Editor toolbar** (see below).
 
 The Note Editor includes the following fields:
 
-| Note Field           | Description                                                                   |
-| -------------------- | ----------------------------------------------------------------------------- |
-| **Notes**            | A multi-line text field for notes. Supports scripting and markdown.           |
-| **Page Reference**   | The page number in the source. See [Page References](Page%20References).      |
-| **Page Highlight**   | Text to highlight in the PDF. Leave blank unless the default highlights fail. |
-| **ID**               | The note’s unique ID.                                                         |
-| **Source ID**        | The unique ID for this note in the source library.                            |
-| **Source Library**   | The name of the source library.                                               |
-| **Source Path**      | The path to the source library.                                               |
-| **Markdown Preview** | Preview of how the notes will render on your character sheet.                 |
+| Note Field           | Description                                                                             |
+| -------------------- | --------------------------------------------------------------------------------------- |
+| **Notes**            | A multi-line text field for notes. Supports scripting and [Markdown](Markdown%20Guide). |
+| **Page Reference**   | The page number in the source. See [Page References](Page%20References).                |
+| **Page Highlight**   | Text to highlight in the PDF. Leave blank unless the default highlights fail.           |
+| **ID**               | The note’s unique ID.                                                                   |
+| **Source ID**        | The unique ID for this note in the source library.                                      |
+| **Source Library**   | The name of the source library.                                                         |
+| **Source Path**      | The path to the source library.                                                         |
+| **Markdown Preview** | Preview of how the notes will render on your character sheet.                           |
 
 ## Note Editor toolbar
 

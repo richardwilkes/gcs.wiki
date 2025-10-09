@@ -17,14 +17,14 @@ You can also create your own custom spells.
 
 The spell list on your character sheet includes the following columns. Select a column heading to sort ascending ![](./images/icons/icn-sortAscending.svg) or descending ![](./images/icons/icn-sortDescending.svg).
 
-| Column                                    | Description                                                                                                                                                                |
-| ----------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Spell                                     | The spell name and any notes, including Magic Ritual information. Select the notes icon ![](./images/icons/icn-notesExpand.svg) to open or close the notes for this spell. |
-| **SL**                                    | The calculated skill level, based on its controlling attribute and points spent.                                                                                           |
-| **Rsl**                                   | The relative skill level compared to its controlling attribute. For example, `IQ+2`.                                                                                       |
-| **Pts**                                   | The total points you’ve invested in the spell.                                                                                                                             |
-| ![](./images/icons/icn-pageReference.svg) | Page reference for the skill. See [Page References](Page%20References) for more details.                                                                                   |
-| ![](./images/icons/icn-source.svg)        | Tracks whether the skill matches the official **Master Library**. See _Master Library Syncing_ in [Character Sheet Overview](Character%20Sheet%20Overview)                 |
+| Column                                        | Description                                                                                                                                                                |
+| --------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Spell**                                     | The spell name and any notes, including Magic Ritual information. Select the notes icon ![](./images/icons/icn-notesExpand.svg) to open or close the notes for this spell. |
+| **SL**                                        | The calculated skill level, based on its controlling attribute and points spent.                                                                                           |
+| **Rsl**                                       | The relative skill level compared to its controlling attribute. For example, `IQ+2`.                                                                                       |
+| **Pts**                                       | The total points you’ve invested in the spell.                                                                                                                             |
+| **![](./images/icons/icn-pageReference.svg)** | Page reference for the skill. See [Page References](Page%20References) for more details.                                                                                   |
+| **![](./images/icons/icn-source.svg)**        | Tracks whether the skill matches the official **Master Library**. See _Master Library Syncing_ in [Character Sheet Overview](Character%20Sheet%20Overview)                 |
 
 ## Adding spells
 
@@ -36,7 +36,7 @@ To add a spell:
    - Drag it from the library to your sheet, or
    - Right-click it and select **Copy to Character Sheet**.
 
-You can also create a new custom spell:
+You can also [create a new custom spell](Custom%20Content):
 
 - On your character sheet, go to **Item > New Spell**.
 
@@ -156,7 +156,7 @@ The Spell Detail Editor includes the following fields:
 | **Casting Time**                         | How long it takes to cast the spell (p. B236). Usually 1 second (`1 sec`).                                                                                                                         |
 | **Duration**                             | How long the spell lasts (p. B237).                                                                                                                                                                |
 | **Item**                                 | Notes on how this spell can be enchanted into an item (p. M16).                                                                                                                                    |
-| **Tags**                                 | Comma-separated tags to help organize spells.                                                                                                                                                      |
+| **Tags**                                 | Comma-separated [Tags](Tags) to help organize spells.                                                                                                                                              |
 | **Page Reference**                       | The page number where the spell appears. See [Page References](Page%20References).                                                                                                                 |
 | **Page Highlight**                       | Text to highlight in the PDF. Leave blank unless the default highlights fail.                                                                                                                      |
 | **ID**                                   | The spell’s unique ID.                                                                                                                                                                             |

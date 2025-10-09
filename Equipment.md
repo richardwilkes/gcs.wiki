@@ -27,7 +27,7 @@ Each section (Carried Equipment and Other Equipment) includes the **total weight
 | Column                                                                   | Description                                                                                                                                                    |
 | ------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **![](./images/icons/icn-applyChanges.svg)**                             | If checked, the equipment is **equipped** and any bonuses apply to your character. Available only for Carried Equipment.                                       |
-| **#**                                                                    | Quantity of the item.                                                                                                                                          |
+| **#**                                                                    | Quantity of the item. Equipment with a quantity of zero won't add weapons to the [Melee and Ranged Weapons](Melee%20and%20Ranged%20Weapons) table.             |
 | **Carried Equipment**                                                    | The item's name and any notes, including usage information. Select the notes icon ![](./images/icons/icn-notesExpand.svg) to open or close the notes.          |
 | **TL**                                                                   | Tech level (p. B22)                                                                                                                                            |
 | **LC**                                                                   | Legality class (p. B267)                                                                                                                                       |
@@ -48,7 +48,7 @@ To add equipment to your sheet:
    - Drag it from the library to your sheet, or
    - Right-click it and select **Copy to Character Sheet**.
 
-You can also create a new custom equipment:
+You can also [create new custom equipment](Custom%20Content):
 
 - On your character sheet, go to **Item > New Carried Equipment** (or **New Other Equipment**).
 
@@ -129,36 +129,36 @@ Save your changes when you're done from the **Equipment toolbar** (see below).
 
 The Equipment Detail Editor includes the following fields:
 
-| Equipment Editor Field       | Description                                                                                                                                                                    |
-| ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| **Name**                     | The item’s name.                                                                                                                                                               |
-| **Notes**                    | Notes about the item. These appear below the item in the list. Select the Scripting Guide ![](./images/icons/icn-scriptingGuide.svg) for instructions on including JavaScript. |
-| **VTT Notes**                | Notes for use in your Virtual Tabletop system. See your VTT’s documentation.                                                                                                   |
-| **Tech Level**               | The Tech Level (p. B22) associated with the item, if applicable.                                                                                                               |
-| **Legality Class**           | The Legality Class (p. B267).                                                                                                                                                  |
-| **Quantity**                 | How many of the item you have.                                                                                                                                                 |
-| **Equipped**                 | Whether the item is equipped. Equipped items apply any bonuses to your character.                                                                                              |
-| **Value**                    | Value of one item.                                                                                                                                                             |
-| **Extended Value**           | Total value based on quantity.                                                                                                                                                 |
-| **Weight**                   | Weight of one item.                                                                                                                                                            |
-| **Extended Weight**          | Total weight based on quantity.                                                                                                                                                |
-| **Ignore weight for skills** | If checked, it excludes the item’s weight from encumbrance penalties for certain skills. It does not reduce overall encumbrance.                                               |
-| **Uses left**                | The number of uses available. Greyed out unless Maximum Uses > 0.                                                                                                              |
-| **Maximum Uses**             | Maximum number of uses.                                                                                                                                                        |
-| **Rated ST**                 | Strength rating for using the item effectively.                                                                                                                                |
-| **Level**                    | The item’s level (if applicable).                                                                                                                                              |
-| **Tags**                     | Comma-separated tags to help organize items.                                                                                                                                   |
-| **Page Reference**           | The page number where the item appears. See [Page References](Page%20References).                                                                                              |
-| **Page Highlight**           | Text to highlight in the PDF. Leave blank unless the default highlights fail.                                                                                                  |
-| **ID**                       | The item’s unique ID.                                                                                                                                                          |
-| **Source ID**                | The unique ID for this item in the source library.                                                                                                                             |
-| **Source Library**           | The name of the source library.                                                                                                                                                |
-| **Source Path**              | The path to the source library.                                                                                                                                                |
-| **Prerequisites**            | Requirements for this item. See [Prerequisites](Prerequisites) for details.                                                                                                    |
-| **Features**                 | Lists any attribute, condition, or stat changes the item provides. See [Features](Features) for details.                                                                       |
-| **Equipment Modifiers**      | Any modifications to the item's base cost and weight. See [Equipment Modifiers](Equipment%20Modifiers) for details.                                                            |
-| **Melee Weapon Usage**       | Melee weapon stats, if applicable. See [Melee and Ranged Weapons](Melee%20and%20Ranged%20Weapons).                                                                             |
-| **Ranged Weapon Usage**      | Ranged weapon stats, if applicable. See [Melee and Ranged Weapons](Melee%20and%20Ranged%20Weapons).                                                                            |
+| Equipment Editor Field       | Description                                                                                                                                                                                                           |
+| ---------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Name**                     | The item’s name.                                                                                                                                                                                                      |
+| **Notes**                    | Notes about the item. These appear below the item in the list. Select the Scripting Guide ![](./images/icons/icn-scriptingGuide.svg) for instructions on including JavaScript. Supports [Markdown](Markdown%20Guide). |
+| **VTT Notes**                | Notes for use in your Virtual Tabletop system. See your VTT’s documentation.                                                                                                                                          |
+| **Tech Level**               | The Tech Level (p. B22) associated with the item, if applicable.                                                                                                                                                      |
+| **Legality Class**           | The Legality Class (p. B267).                                                                                                                                                                                         |
+| **Quantity**                 | How many of the item you have.                                                                                                                                                                                        |
+| **Equipped**                 | Whether the item is equipped. Equipped items apply any bonuses to your character.                                                                                                                                     |
+| **Value**                    | Value of one item.                                                                                                                                                                                                    |
+| **Extended Value**           | Total value based on quantity.                                                                                                                                                                                        |
+| **Weight**                   | Weight of one item.                                                                                                                                                                                                   |
+| **Extended Weight**          | Total weight based on quantity.                                                                                                                                                                                       |
+| **Ignore weight for skills** | If checked, it excludes the item’s weight from encumbrance penalties for certain skills. It does not reduce overall encumbrance.                                                                                      |
+| **Uses left**                | The number of uses available. Greyed out unless Maximum Uses > 0.                                                                                                                                                     |
+| **Maximum Uses**             | Maximum number of uses.                                                                                                                                                                                               |
+| **Rated ST**                 | Strength rating for using the item effectively.                                                                                                                                                                       |
+| **Level**                    | The item’s level (if applicable).                                                                                                                                                                                     |
+| **Tags**                     | Comma-separated [Tags](Tags) to help organize items.                                                                                                                                                                  |
+| **Page Reference**           | The page number where the item appears. See [Page References](Page%20References).                                                                                                                                     |
+| **Page Highlight**           | Text to highlight in the PDF. Leave blank unless the default highlights fail.                                                                                                                                         |
+| **ID**                       | The item’s unique ID.                                                                                                                                                                                                 |
+| **Source ID**                | The unique ID for this item in the source library.                                                                                                                                                                    |
+| **Source Library**           | The name of the source library.                                                                                                                                                                                       |
+| **Source Path**              | The path to the source library.                                                                                                                                                                                       |
+| **Prerequisites**            | Requirements for this item. See [Prerequisites](Prerequisites) for details.                                                                                                                                           |
+| **Features**                 | Lists any attribute, condition, or stat changes the item provides. See [Features](Features) for details.                                                                                                              |
+| **Equipment Modifiers**      | Any modifications to the item's base cost and weight. See [Equipment Modifiers](Equipment%20Modifiers) for details.                                                                                                   |
+| **Melee Weapon Usage**       | Melee weapon stats, if applicable. See [Melee and Ranged Weapons](Melee%20and%20Ranged%20Weapons).                                                                                                                    |
+| **Ranged Weapon Usage**      | Ranged weapon stats, if applicable. See [Melee and Ranged Weapons](Melee%20and%20Ranged%20Weapons).                                                                                                                   |
 
 ## Equipment toolbar
 

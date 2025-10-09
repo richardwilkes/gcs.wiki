@@ -5,10 +5,9 @@
 <details open>
 <summary>Getting Started</summary>
 
-- [Download and Install GCS](Download%20and%20install%20GCS)
+- [Installing and Updating GCS](Installing%20and%20Updating%20GCS)
 - [Explore the GCS Interface](Explore%20the%20GCS%20interface)
 - [Create Your First Character](Create%20your%20first%20character)
-- [Update GCS](Updating%20GCS)
 
 </details>
 
@@ -39,18 +38,19 @@
 <summary>Advanced Features</summary>
 
 - **Content Creation**
-  - Character Templates
-  - Custom Content
+  - [Character templates](Character%20templates)
+  - [Custom Content](Custom%20Content)
   - [Trait Modifiers](Trait%20Modifiers)
   - [Equipment Modifiers](Equipment%20Modifiers)
   - [Prerequisites](Prerequisites)
   - [Defaults](Defaults)
   - [Features](Features)
+  - [Contributing to the Master Library](Contributing%20to%20the%20Master%20Library)
 - **Advanced Tools**
   - [Calculator](Calculator)
-  - Loot Sheets
+  - [Loot Sheets](Loot%20Sheets)
   - [Page References](Page%20References)
-  - Tags
+  - [Tags](Tags)
 
 </details>
 
@@ -61,9 +61,9 @@
   - [General Settings](General%20Settings)
   - [Sheet Settings](Sheet%20Settings)
   - [Default Settings](Default%20Settings)
-  - Menu Keys
+  - [Menu Keys](Menu%20Keys)
 - **Appearance**
-  - Colors and Fonts
+  - [Colors and Fonts](Colors%20and%20Fonts)
 
 </details>
 
@@ -71,8 +71,8 @@
 <summary>Technical Reference</summary>
 
 - [Operators](Operators)
-- Markdown Guide
-- Scripting Guide
+- [Markdown Guide](Markdown%20Guide)
+- [Scripting Guide](Scripting%20Guide)
 
 </details>
 
@@ -80,6 +80,5 @@
 <summary>Troubleshooting</summary>
 
 - [Troubleshooting](Troubleshooting)
-- Where to get help
 
 </details>

@@ -57,25 +57,25 @@ Save your changes when you're done from the **Equipment modifier toolbar** (see 
 
 The Equipment Modifier Detail Editor includes the following fields:
 
-| Equipment Modifier field            | Description                                                                                                                                |
-| ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
-| **Name**                            | The Equipment modifier's name.                                                                                                             |
-| **Tech Level**                      | The Tech Level.                                                                                                                            |
-| **Notes**                           | Notes about what the Equipment modifier does. These appear below the Equipment on your character sheet.                                    |
-| **Also show notes in weapon usage** | If checked, notes also appear in the weapon usage section.                                                                                 |
-| **VTT Notes**                       | Notes for use in your Virtual Tabletop system. See your VTT’s documentation.                                                               |
-| **Enabled**                         | If checked, the modifier is active and applies its effects.                                                                                |
-| **Cost Modifier**                   | Adjusts the item’s monetary cost. See **Cost and Weight Modifiers** section below.                                                         |
-| **Weight Modifier**                 | Adjusts the item’s weight. See **Cost and Weight Modifiers** section below.                                                                |
-| **Per Level**                       | If checked, applies the cost/weight change for each level of the equipment.                                                                |
-| **Tags**                            | Comma-separated tags to help organize modifiers.                                                                                           |
-| **Page Reference**                  | Page number for the modifier. See [Page References](Page%20References) for details.                                                        |
-| **Page Highlight**                  | Text to highlight in the PDF. Leave blank unless the default highlights fail.                                                              |
-| **ID**                              | The modifiers’s unique ID.                                                                                                                 |
-| **Source ID**                       | The unique ID for the modifier in the source library.                                                                                      |
-| **Source Library**                  | The name of the source library.                                                                                                            |
-| **Source Path**                     | The path to the source library.                                                                                                            |
-| **Features**                        | Lists attribute, conditions, skill, spell, reaction, or weapon changes applied by the modifier. See [Features](Features) for more details. |
+| Equipment Modifier field            | Description                                                                                                                                    |
+| ----------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Name**                            | The Equipment modifier's name.                                                                                                                 |
+| **Tech Level**                      | The Tech Level.                                                                                                                                |
+| **Notes**                           | Notes about what the Equipment modifier does. These appear below the Equipment on your character sheet. Supports [Markdown](Markdown%20Guide). |
+| **Also show notes in weapon usage** | If checked, notes also appear in the weapon usage section.                                                                                     |
+| **VTT Notes**                       | Notes for use in your Virtual Tabletop system. See your VTT’s documentation.                                                                   |
+| **Enabled**                         | If checked, the modifier is active and applies its effects.                                                                                    |
+| **Cost Modifier**                   | Adjusts the item’s monetary cost. See **Cost and Weight Modifiers** section below.                                                             |
+| **Weight Modifier**                 | Adjusts the item’s weight. See **Cost and Weight Modifiers** section below.                                                                    |
+| **Per Level**                       | If checked, applies the cost/weight change for each level of the equipment.                                                                    |
+| **Tags**                            | Comma-separated [Tags](Tags) to help organize modifiers.                                                                                       |
+| **Page Reference**                  | Page number for the modifier. See [Page References](Page%20References) for details.                                                            |
+| **Page Highlight**                  | Text to highlight in the PDF. Leave blank unless the default highlights fail.                                                                  |
+| **ID**                              | The modifiers’s unique ID.                                                                                                                     |
+| **Source ID**                       | The unique ID for the modifier in the source library.                                                                                          |
+| **Source Library**                  | The name of the source library.                                                                                                                |
+| **Source Path**                     | The path to the source library.                                                                                                                |
+| **Features**                        | Lists attribute, conditions, skill, spell, reaction, or weapon changes applied by the modifier. See [Features](Features) for more details.     |
 
 ## Cost and Weight Modifiers
 

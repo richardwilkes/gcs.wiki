@@ -50,9 +50,15 @@ To update the Master Library:
 
 By default, content from the Master Library is saved in: `<home directory> > GCS > Master Library`.
 
+> [!tip]
+> The tab toolbar on the top of a library contains some useful tools:
+>
+> - **Search:** Use the **Content Filter** to search for a trait by name.
+> - **Filter:** Use the **Tag filter** to filter by [Tags](../User%20Guide/Tags) (e.g., Advantage, Disadvantage, spell college, etc.). These options change based on the type of library.
+
 ## User Library
 
-The **User Library** is your personal space for custom content. It’s where you keep anything that belongs to _you_ rather than the official Master Library, such as:
+The **User Library** is your personal space for [custom content](Custom%20Content). It’s where you keep anything that belongs to _you_ rather than the official Master Library, such as:
 
 - Saved [character sheets](Character%20Sheet%20Overview)
 - Homebrew traits, skills, spells, or equipment
@@ -70,7 +76,7 @@ Anything saved here will not change when the Master Library updates.
 
 You can create your own libraries or import them from others.
 
-- **Create a new library:** Go to **File > New \<type> Library**. Choose the type (traits, skills, equipment, etc.), and GCS will open a new library window for you to add content. Once you add at least one item and save it, the new library will appear in your User Library.
+- **Create a new library:** Go to **File > New `<type>` Library**. Choose the type (traits, skills, equipment, etc.), and GCS will open a new library window for you to add [custom content](Custom%20Content). Once you add at least one item and save it, the new library will appear in your User Library.
 - **Import an existing library:** If you’ve downloaded a library (or received one from another player), select **File > Open**, choose the file, and then save it into your User Library.
 
 ### Deleting Libraries and Files
@@ -112,7 +118,7 @@ Each library and document type in GCS has its own file extension and icon. Here�
 | -------------------------- | ----------------------------------------------------------------- | ---------------------- | ----------------------------------------------------------------------------------------------------- |
 | **Character Sheet**        | ![Character Sheet](images/icons/icn-gcsSheet.svg)                 | `.gcs`                 | Complete characters you build and play. See [Character Sheet Overview](Character%20Sheet%20Overview). |
 | **Character Template**     | ![Template](images/icons/icn-gcsTemplate.svg)                     | `.gct`                 | Templates you can reuse for new characters. See [Character templates](Character%20templates).         |
-| **Loot Sheet**             | ![](images/icons/icn-loot.svg)                                    | `.loot`                | List to track loot obtained during play.                                                              |
+| **Loot Sheet**             | ![](images/icons/icn-loot.svg)                                    | `.loot`                | List to track [Loot](Loot%20Sheets) obtained during play.                                             |
 | **Trait**                  | ![Trait](images/icons/icn-gcsTraits.svg)                          | `.adq`                 | [Traits](Traits) including Advantages, disadvantages, and quirks libraries.                           |
 | **Trait Modification**     | ![Trait Modification](images/icons/icn-gcsTraitModifiers.svg)     | `.adm`                 | [Trait Modifiers](Trait%20Modifiers).                                                                 |
 | **Skill**                  | ![Skills](images/icons/icn-gcsSkills.svg)                         | `.skl`                 | [Skills](Skills) library.                                                                             |
@@ -120,7 +126,7 @@ Each library and document type in GCS has its own file extension and icon. Here�
 | **Equipment**              | ![Equipment](images/icons/icn-gcsEquipment.svg)                   | `.eqp`                 | [Equipment](Equipment) library.                                                                       |
 | **Equipment Modification** | ![EquipmentModifiers](images/icons/icn-gcsEquipmentModifiers.svg) | `.eqm`                 | [Equipment Modifiers](Equipment%20Modifiers).                                                         |
 | **Note**                   | ![Notes](images/icons/icn-gcsNotes.svg)                           | `.not`                 | [Notes](Notes)                                                                                        |
-| **Markdown**               | ![Markdown file](images/icons/icn-fileMarkdown.svg)               | `.md`                  | Notes written in Markdown format.                                                                     |
+| **Markdown**               | ![Markdown file](images/icons/icn-fileMarkdown.svg)               | `.md`                  | Notes written in [Markdown](Markdown%20Guide) format.                                                 |
 | **PDF**                    | ![PDF file](images/icons/icn-filePDF.svg)                         | `.pdf`                 | PDFs.                                                                                                 |
 | **Image**                  | ![Image file](images/icons/icn-fileImage.svg)                     | `.gif`, `.jpg`, `.png` | Images or graphics.                                                                                   |
 

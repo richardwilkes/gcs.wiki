@@ -1,4 +1,4 @@
-Features appear in the **Detail Editor** of [Traits](Traits), [Skills](Skills), [Spells](Spells), and Equipment and provide your character with specific benefits. They’re different from [Prerequisites](Prerequisites):
+Features appear in the **Detail Editor** of [Traits](Traits), [Skills](Skills), [Spells](Spells), and [Equipment](Equipment) and provide your character with specific benefits. They’re different from [Prerequisites](Prerequisites):
 
 - **Prerequisites** determine _who can take_ something.
 - **Features** determine _what it does_ once you have it.
