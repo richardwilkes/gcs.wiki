@@ -67,6 +67,10 @@ The available features types are chosen from a dropdown.
 - Gives a spell level modifier of
 - Gives a spell point modifier of
 
+## Traits
+
+- Gives a trait level modifier of
+
 ### Weapon modifiers
 
 - Gives a weapon damage modifier of

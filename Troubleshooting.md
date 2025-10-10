@@ -99,21 +99,25 @@ See [Page References](Page%20References) for more details.
 
 ---
 
-## Issue: Character sheets appear much smaller than 100%
+## Issue: Character sheets appear smaller than expected
 
-**Cause:** If your primary monitor does not correctly report its resolution, GCS may scale the interface incorrectly. This issue is most common on **Windows systems** using custom display scaling or multiple monitors.
+**Cause:** If your primary monitor doesn’t correctly report its resolution, GCS may scale the interface incorrectly. This issue is most common on **Windows systems** using custom display scaling or multiple monitors, but it can also occur on **macOS** or **Linux** if the system’s display settings don’t match the physical monitor specs.
 
 **How to fix:**
 
 1. In GCS, go to **Settings > [General Settings](General%20Settings)**.
 2. Find the **Monitor Resolution** field.
-3. Manually set the correct resolution for your primary monitor.
-4. Save your changes and restart GCS.
+3. Enter the correct pixels per inch (PPI) for your primary monitor. You can use [this online calculator](https://www.sven.de/dpi/) to find your monitor’s PPI based on its resolution and size.
+4. Restart GCS (your changes are saved automatically).
 
 This forces GCS to use the correct scaling information and should restore the sheet to its normal size.
 
 > [!TIP]  
-> If you’re unsure of your monitor’s resolution, right-click your desktop, select **Display settings**, and check the “Display resolution” value under **Scale and layout** in Windows.
+> **Windows:** Right-click your desktop, select **Display settings**, and check the **Display resolution** value under **Scale and layout**. If your **Scale** setting is higher than 100%, try reducing the **Monitor Resolution** value slightly in GCS.
+>
+> **macOS:** Go to **System Settings > Displays**, then check your **Resolution** and **Scale** options. Choose **Default for display** or **Scaled** and note the resolution used.
+>
+> **Linux:** Open your display settings (for example, **Settings > Displays** in GNOME) and confirm your **Resolution** and **Scale** values.
 
 ---
 

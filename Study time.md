@@ -43,6 +43,10 @@ GCS automatically calculates:
 - **Effective study hours**, based on the study type (see below).
 - **Total accumulated hours** toward your next point.
 
+You can also enter **negative study hours** to track when study time was _converted into character points_. This lets you record that you’ve earned a point while keeping a complete study history instead of deleting your old entries.
+
+**Example:** After reaching 200 hours and gaining 1 character point, add a new study entry with **–200 hours** to reset your progress. Your total hours return to 0, but your log still shows the time you invested.
+
 ### Study types
 
 | Study type               | Multiplier | Description                                |

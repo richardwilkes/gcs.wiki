@@ -1,7 +1,7 @@
 You can adjust how your [Character Sheet](Character%20Sheet%20Overview) behaves using the **Sheet Settings** menu.
 
-> [!NOTE]  
-> **Sheet Settings** apply only to the character sheet you currently have open.  
+> [!NOTE]
+> **Sheet Settings** apply only to the character sheet you currently have open.
 > To set defaults for _all new sheets you create_, use [Default Sheet Settings](Default%20Settings).
 
 For other settings options, see [General Settings](General%20Settings).
@@ -32,6 +32,7 @@ The following sheet settings are available:
 | **Show legality class (LC) column**                   | Displays the Legality Class (p. B267) column in the equipment list.                                                                                                               |
 | **Show trait modifier cost adjustments**              | Shows modifier cost in a Trait's notes.                                                                                                                                           |
 | **Show equipment modifier cost & weight adjustments** | Shows cost and weight changes in Equipment notes. For example: `[x2 to original cost; x2 to base weight]`.                                                                        |
+| **Show all weapons**                                  | Displays every weapon entry on your sheet, even if isn’t carried or equipped. Weapons from unequipped or uncarried items are marked as `(not carried)` or `(not equipped)`, as appropriate.                           |
 | **Show spell ritual, cost & time adjustments**        | Displays casting details for spells (p. B237).                                                                                                                                    |
 | **Show the title instead of the name in the footer**  | Displays the character’s title from the Description list instead of their name.                                                                                                   |
 | **Use Multiplicative Modifiers**                      | Applies the optional rule for Multiplicative Modifiers (p. P102) which lets you total and apply enhancements, then total and apply limitations.                                   |
@@ -69,7 +70,7 @@ Choose how damage scales with Strength.
 
 Adjust paper size, orientation, and margins.
 
-> [!IMPORTANT]  
+> [!IMPORTANT]
 > Page size names must be entered exactly as shown in the table.
 
 | Page Name | Size                           |
@@ -96,7 +97,7 @@ Customize which blocks appear on your character sheet and where.
 - You can **place blocks side by side** by entering multiple names on the same line, separated by spaces.
 - You **cannot move** fixed elements such as primary/secondary attributes, body type, or description.
 
-> [!IMPORTANT]  
+> [!IMPORTANT]
 > Block names must be entered exactly as shown in the table.
 
 | Blocks Names            | Description                                      |

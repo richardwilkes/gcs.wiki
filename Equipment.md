@@ -68,6 +68,8 @@ Items are equipped by default when added to **Carried Equipment**. Equipped item
 - Clear the **check mark** to carry an item without equipping it.
 - You can also right-click and select **Toggle State** (or go to **Edit > Toggle State**) to equip/unequip quickly.
 
+When you unequip a **[container](Containers)**, all items inside it are also automatically unequipped. Those contained items don’t contribute any of their features until the container is re-equipped, or you move them out and equip them individually.
+
 ### Moving items around
 
 Move items to the **Other Equipment list** if you aren’t carrying them:

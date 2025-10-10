@@ -8,6 +8,9 @@ These lists include:
 
 Weapons are added through the **Equipment list**. An item with a **Melee** or **Ranged Weapon Usage** automatically appears in the appropriate weapon list. To change or delete a weapon, edit or remove the item from the **Equipment list**.
 
+> [!NOTE]
+> Normally, only **carried** _and_ **equipped** weapons appear here. If you enable **Show all weapons** in [Sheet Settings](Sheet%20Settings), GCS will also display weapons from items that are _not_ carried or equipped. These are clearly marked as `(not carried)` or `(not equipped)`, as appropriate.
+
 ### Master Library
 
 GCS includes hundreds of official weapons in the **Master Library**. See [Library Explorer](Library%20Explorer) for more details.
@@ -70,7 +73,7 @@ To edit a weapon’s details:
 
 - Open the weapon’s source item from the **Equipment list**, then edit its **Weapon Usage fields**.
 
-> [!NOTE]  
+> [!NOTE]
 > A weapon must have at least one **default skill** (e.g., Broadsword, Spear) to calculate its skill level. See [Defaults](Defaults).
 
 ## Melee Weapon Usage fields

@@ -4,23 +4,26 @@ Markdown is also supported in the notes field in the **Detail Editors** for [Tra
 
 ## Quick Reference
 
-| **Element**          | Syntax                                             | Output                                                  |
-| -------------------- | -------------------------------------------------- | ------------------------------------------------------- |
-| **Headings**         | `# Heading 1`<br>`## Heading 2`<br>`### Heading 3` | (headings shown below)                                  |
-| **Bold**             | `**bold**` or `__bold__`                           | **bold text**                                           |
-| **Italic**           | `*italic*` or `_italic_`                           | _italic text_                                           |
-| **Bold+Italic**      | `***text***` or `___text___`                       | _**bold & italic text**_                                |
-| **Strikethrough**    | `~~text~~`                                         | ~~strikethrough text~~                                  |
-| **Quote**            | `> quoted text`                                    | > quoted text                                           |
-| **Inline code**      | `` `code` ``                                       | `inline code`                                           |
-| **Code block**       | ` ```code``` `                                     | (block shown below)                                     |
-| **Horizontal rule**  | `---` or `***`                                     | ---                                                     |
-| **Link**             | `[text](https://example.com)`                      | [text](https://example.com)                             |
-| **Image**            | `![alt](url)`                                      | ![alt](https://gurpscharactersheet.com/images/logo.gif) |
-| **List (unordered)** | `- item`<br>`- item`                               | - test<br>- test                                        |
-| **List (ordered)**   | `1. item`<br>`2. item`                             | 1. item<br>2. item                                      |
-| **Table**            | See details below                                  | (table shown below)                                     |
-| **Escape Markdown**  | `\**escape\**`                                     | \*\*escape\*\*                                          |
+| **Element**             | Syntax                                             | Output                                                  |
+| ----------------------- | -------------------------------------------------- | ------------------------------------------------------- |
+| **Headings**            | `# Heading 1`<br>`## Heading 2`<br>`### Heading 3` | (headings shown below)                                  |
+| **Bold**                | `**bold**` or `__bold__`                           | **bold text**                                           |
+| **Italic**              | `*italic*` or `_italic_`                           | _italic text_                                           |
+| **Bold+Italic**         | `***text***` or `___text___`                       | _**bold & italic text**_                                |
+| **Strikethrough**       | `~~text~~`                                         | ~~strikethrough text~~                                  |
+| **Quote**               | `> quoted text`                                    | > quoted text                                           |
+| **Alerts**              | `> [!NOTE]`<br>`> The alert text.`                 | (alerts shown below)                                    |
+| **Inline code**         | `` `code` ``                                       | `inline code`                                           |
+| **Code block**          | ` ```code``` `                                     | (block shown below)                                     |
+| **Horizontal rule**     | `---` or `***`                                     | ---                                                     |
+| **Link**                | `[text](https://example.com)`                      | [text](https://example.com)                             |
+| **Markdown Link**       | `[Markdown Guide](md:Markdown%20Guide)`            | [Markdown Guide](md:Markdown%20Guide)                   |
+| **Page reference link** | `[Basic Set, page 45](B45)`                        | [Basic Set, page 45](B45)                               |
+| **Image**               | `![alt](url)`                                      | ![alt](https://gurpscharactersheet.com/images/logo.gif) |
+| **List (unordered)**    | `- item`<br>`- item`                               | - test<br>- test                                        |
+| **List (ordered)**      | `1. item`<br>`2. item`                             | 1. item<br>2. item                                      |
+| **Table**               | See details below                                  | (table shown below)                                     |
+| **Escape Markdown**     | `\**escape\**`                                     | \*\*escape\*\*                                          |
 
 ## Headings
 
@@ -121,6 +124,46 @@ Use `>` to mark quoted text. Add more `>` for nested quotes.
 > a quoted line
 >
 > > a nested quote
+
+---
+
+## Alerts
+
+Use alerts to emphasize critical information. Alerts are displayed with distinctive colors and icons to indicate the significance of the content.
+
+```
+
+> [!NOTE]
+> Useful information the reader should know, even when skimming.
+
+> [!TIP]
+> Helpful advice for doing things better or more easily.
+
+> [!IMPORTANT]
+> Key information needed to achieve a goal.
+
+> [!WARNING]
+> Urgent info that needs immediate attention to avoid problems.
+
+> [!CAUTION]
+> Advises about risks or negative outcomes of certain actions.
+
+```
+
+> [!NOTE]  
+> Useful information the reader should know, even when skimming.
+
+> [!TIP]  
+> Helpful advice for doing things better or more easily.
+
+> [!IMPORTANT]  
+> Key information needed to achieve a goal.
+
+> [!WARNING]  
+> Urgent info that needs immediate attention to avoid problems.
+
+> [!CAUTION]  
+> Advises about risks or negative outcomes of certain actions.
 
 ---
 
