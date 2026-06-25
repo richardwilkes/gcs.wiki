@@ -65,9 +65,9 @@ The toolbar above the Note Editor gives you quick access to common actions:
 |:-------------------------------------------|-----------------------|-------------------------------------------------------------------|
 | ![](images/icons/icn-help.svg)             | **Help**              | Opens the help page from the User Guide.                          |
 | 100%                                       | **Zoom**              | Adjusts the display size of the Note Editor.                      |
-| ![](./images/icons/icn-applyChanges.svg)   | **Apply Changes**     | Saves and closes the Note Editor.                                 |
-| ![](./images/icons/icn-discardChanges.svg) | **Discard Changes**   | Exits without saving changes.                                     |
-| ![](./images/icons/icn-substitutions.svg)  | **Set Substitutions** | Lets you enter values for items with placeholders in their notes. |
+| ![](images/icons/icn-applyChanges.svg)   | **Apply Changes**     | Saves and closes the Note Editor.                                 |
+| ![](images/icons/icn-discardChanges.svg) | **Discard Changes**   | Exits without saving changes.                                     |
+| ![](images/icons/icn-substitutions.svg)  | **Set Substitutions** | Lets you enter values for items with placeholders in their notes. |
 
 ---
 

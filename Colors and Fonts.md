@@ -11,8 +11,8 @@ To open the **Colors** and **Fonts** settings:
 
 You can manage color and font settings the same way as other settings:
 
-- **Reset settings to defaults:** Select **Reset** ![](./images/icons/icn-reset.svg).
-- **Import or export settings:** On the Colors or Fonts toolbars, select **Menu** ![](./images/icons/icn-menu.svg), then choose:
+- **Reset settings to defaults:** Select **Reset** ![](images/icons/icn-reset.svg).
+- **Import or export settings:** On the Colors or Fonts toolbars, select **Menu** ![](images/icons/icn-menu.svg), then choose:
   - **Import:** Load saved settings into GCS.
   - **Export:** Save your current settings as a file.
 
@@ -67,7 +67,7 @@ You can set colors in several ways:
 
 The preview panel shows both the **new color** and the **original color**.
 
-Next to every color option is a **reset button** ![](./images/icons/icn-reset.svg). Select this to return that color to the GCS default
+Next to every color option is a **reset button** ![](images/icons/icn-reset.svg). Select this to return that color to the GCS default
 
 ## Fonts
 
@@ -99,7 +99,7 @@ Each font entry lets you choose:
 - **Style**: _Upright_ or _Italic_.
 - **Variant**: Standard (default) or other available options.
 
-Next to every font option is a **reset button** ![](./images/icons/icn-reset.svg). Select this to return that font to the GCS default
+Next to every font option is a **reset button** ![](images/icons/icn-reset.svg). Select this to return that font to the GCS default
 
 > [!IMPORTANT]
 > Changing fonts usually requires restarting GCS to display content correctly.

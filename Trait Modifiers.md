@@ -8,16 +8,16 @@ You can also create your own custom trait modifiers.
 
 ## Trait Modifier list
 
-The **Trait Modifier** section in the Trait Detail Editor includes the following columns. Select a column heading to sort ascending ![](./images/icons/icn-sortAscending.svg) or descending ![](./images/icons/icn-sortDescending.svg).
+The **Trait Modifier** section in the Trait Detail Editor includes the following columns. Select a column heading to sort ascending ![](images/icons/icn-sortAscending.svg) or descending ![](images/icons/icn-sortDescending.svg).
 
 | Column                                    | Description                                                                                                                                                    |
 |-------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ![](./images/icons/icn-applyChanges.svg)  | If checked, the modifier is **enabled** and its effects apply to the trait.                                                                                    |
-| **Trait Modifier**                        | The modifier’s name and any notes. Select the notes icon ![](./images/icons/icn-notesExpand.svg) to open or close the notes.                                   |
+| ![](images/icons/icn-applyChanges.svg)  | If checked, the modifier is **enabled** and its effects apply to the trait.                                                                                    |
+| **Trait Modifier**                        | The modifier’s name and any notes. Select the notes icon ![](images/icons/icn-notesExpand.svg) to open or close the notes.                                   |
 | **Cost Adjustment**                       | The calculated adjustment to the trait’s [character point](Character%20points) cost.                                                                           |
 | **Tags**                                  | Tags used to help organize modifiers.                                                                                                                          |
-| ![](./images/icons/icn-pageReference.svg) | Page reference for the modifier. See [Page References](Page%20References).                                                                                     |
-| ![](./images/icons/icn-source.svg)        | Tracks whether the modifier matches the official **Master Library**. See _Master Library Syncing_ in [Character Sheet Overview](Character%20Sheet%20Overview). |
+| ![](images/icons/icn-pageReference.svg) | Page reference for the modifier. See [Page References](Page%20References).                                                                                     |
+| ![](images/icons/icn-source.svg)        | Tracks whether the modifier matches the official **Master Library**. See _Master Library Syncing_ in [Character Sheet Overview](Character%20Sheet%20Overview). |
 
 ## Adding trait modifiers
 
@@ -42,10 +42,10 @@ You can also create a new custom modifier:
 You can manage modifiers directly in the Trait Detail Editor:
 
 - **Enable/disable:** Check or uncheck the box to apply or remove a modifier’s effects.
-- **Delete:** Select the modifier and choose **Delete** ![](./images/icons/icn-delete.svg).
+- **Delete:** Select the modifier and choose **Delete** ![](images/icons/icn-delete.svg).
 
 > [!TIP]
-> Some modifiers include **placeholders** (for example, `@condition@`). You can set these when first adding the modifier, or later with **Set Substitutions** ![](./images/icons/icn-substitutions.svg) in the toolbar.
+> Some modifiers include **placeholders** (for example, `@condition@`). You can set these when first adding the modifier, or later with **Set Substitutions** ![](images/icons/icn-substitutions.svg) in the toolbar.
 
 ## Editing trait modifiers
 
@@ -87,10 +87,10 @@ The toolbar above the Trait Modifier Editor gives you quick access to common act
 
 | Button                                     | Name                | Description                                            |
 |--------------------------------------------|---------------------|--------------------------------------------------------|
-| ![](./images/icons/icn-help.svg)           | **Help**            | Opens the help page from the User Guide.               |
+| ![](images/icons/icn-help.svg)           | **Help**            | Opens the help page from the User Guide.               |
 | 100%                                       | **Zoom**            | Adjusts the display size of the Trait Modifier Editor. |
-| ![](./images/icons/icn-applyChanges.svg)   | **Apply Changes**   | Saves and closes the Trait Modifier Editor.            |
-| ![](./images/icons/icn-discardChanges.svg) | **Discard Changes** | Exits without saving changes.                          |
+| ![](images/icons/icn-applyChanges.svg)   | **Apply Changes**   | Saves and closes the Trait Modifier Editor.            |
+| ![](images/icons/icn-discardChanges.svg) | **Discard Changes** | Exits without saving changes.                          |
 
 ---
 

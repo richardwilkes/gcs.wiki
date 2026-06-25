@@ -104,13 +104,13 @@ The **Trait list** is where you add **advantages** ([B32](B32)) and **disadvanta
 
 GCS includes hundreds of official traits, skills, spells, and equipment in the **Master Library** that are taken from GURPS books and other supplements.
 
-You can expand ![](./images/icons/icn-folderExpand.svg) the Master Library's folders from the **Library Explorer** on the left sidebar.
+You can expand ![](images/icons/icn-folderExpand.svg) the Master Library's folders from the **Library Explorer** on the left sidebar.
 
 Many items include notes and explanations, and when added to your sheet they automatically adjust stats and points for you.
 
 To open a library from the Master Library:
 
-1. On the Library Explorer, expand ![](./images/icons/icn-folderExpand.svg) the **Master Library**.
+1. On the Library Explorer, expand ![](images/icons/icn-folderExpand.svg) the **Master Library**.
 2. Browse to a folder containing libraries.
 3. Double-click a library to open it.
    > **_Example:_** Expand **Master Library > Basic Set** to see content from _GURPS Basic Set: Characters_.
@@ -265,7 +265,7 @@ The **Equipment list** is where you add your character's gear ([B264](B264)), in
 
 ### Tracking encumbrance
 
-Carried items counts toward encumbrance ([B17](B17)). The Equipment list calculates the total weight of all carried equipment and updates your current encumbrance level ![](./images/icons/icn-weight.svg) on the **Encumbrance, Move & Dodge block**.
+Carried items counts toward encumbrance ([B17](B17)). The Equipment list calculates the total weight of all carried equipment and updates your current encumbrance level ![](images/icons/icn-weight.svg) on the **Encumbrance, Move & Dodge block**.
 
 ### Adding equipment
 
@@ -292,7 +292,7 @@ Items are equipped by default when added to your sheet. Equipped items provide b
 
 ### Organizing items with containers
 
-Some items can hold other items (like a backpack). [Containers](Containers) show a small arrow ![](./images/icons/icn-folderExpand.svg) next their name, which you can expand to show its contents.
+Some items can hold other items (like a backpack). [Containers](Containers) show a small arrow ![](images/icons/icn-folderExpand.svg) next their name, which you can expand to show its contents.
 
 > **_Example:_** Drag the torch and tent into Aelric's backpack (drag them to just underneath and slightly to the side). These items are now contained in it.
 

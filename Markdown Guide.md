@@ -237,7 +237,7 @@ You can link to files in the same library using **relative paths**. This makes y
 [Markdown Guide](./Markdown%20Guide)
 ```
 
-[Markdown Guide](./Markdown%20Guide)
+[Markdown Guide](Markdown%20Guide)
 
 **Rules for relative paths:**
 

@@ -10,7 +10,7 @@ Features are edited directly in the **Detail Editor** under the **Features** lis
 To add a feature:
 
 1. Open the **Detail Editor** for the trait, skill, spell, or equipment.
-2. In the Features list, select **Add** ![](./images/icons/icn-add.svg).
+2. In the Features list, select **Add** ![](images/icons/icn-add.svg).
 3. Choose a feature type from the dropdown (see list below).
 4. Fill in any required details (text or number fields).
 
@@ -20,7 +20,7 @@ You can apply **multiple features** to the same trait, skill, spell, or piece of
 
 To delete a feature:
 
-- Select **Delete** ![](./images/icons/icn-delete.svg).
+- Select **Delete** ![](images/icons/icn-delete.svg).
 
 When you select a feature type from the dropdown, GCS adds more fields to define the effect.
 
@@ -109,7 +109,7 @@ The available features types are chosen from a dropdown.
 On the Detail Editor toolbar:
 
 - **Apply changes:** Select **Apply Changes** ![](images/icons/icn-applyChanges.svg) to save.
-- **Discard changes:** Select **Discard changes** ![](./images/icons/icn-discardChanges.svg) to exit without saving.
+- **Discard changes:** Select **Discard changes** ![](images/icons/icn-discardChanges.svg) to exit without saving.
 
 ---
 

@@ -58,7 +58,7 @@ The table below gives an overview of each block. You can click through to indivi
 | **Points**                           | Tracks your [character points](character%20points).                                                                                                                                                        |
 | **Primary and Secondary Attributes** | Shows your basic attributes and secondary characteristics. See [Attributes](attributes) for details.                                                                                                       |
 | **Point Pools**                      | Tracks your fatigue points (FP), hit points (HP), and other pools. See [Point pools](Point%20pools).                                                                                                       |
-| **Body Type**                        | Displays your [body type](Body%20type), damage resistance (DR), and hit location table. It includes a space for notes ![](./images/icons/icn-firstAid.svg) for the hit location (for example, “crippled”). |
+| **Body Type**                        | Displays your [body type](Body%20type), damage resistance (DR), and hit location table. It includes a space for notes ![](images/icons/icn-firstAid.svg) for the hit location (for example, “crippled”). |
 | **Encumbrance, Move & Dodge**        | Shows encumbrance and movement speeds. The weight icon ![](images/icons/icn-weight.svg) indicates your current encumbrance level.                                                                          |
 | **Lifting & Moving Things**          | Calculates how much weight your character can lift and carry.                                                                                                                                              |
 | **Basic Damage**                     | Lists thrust and swing damage based on ST.                                                                                                                                                                 |
@@ -94,7 +94,7 @@ By default, changes in the Master Library don’t affect your sheet. To update y
 
 The toolbar above the character sheet gives you quick access to common actions:
 
-![Character Sheet Toolbar](./images/screenshots/scrn-toolbar-characterSheet.png)
+![Character Sheet Toolbar](images/screenshots/scrn-toolbar-characterSheet.png)
 
 | Button                                   | Name                    | Description                                                                                  |
 |:-----------------------------------------|-------------------------|----------------------------------------------------------------------------------------------|

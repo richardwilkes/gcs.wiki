@@ -8,16 +8,16 @@ You can also create your own custom skills.
 
 ## Skill list
 
-The skill list on your character sheet includes the following columns. Select a column heading to sort ascending ![](./images/icons/icn-sortAscending.svg) or descending ![](./images/icons/icn-sortDescending.svg).
+The skill list on your character sheet includes the following columns. Select a column heading to sort ascending ![](images/icons/icn-sortAscending.svg) or descending ![](images/icons/icn-sortDescending.svg).
 
 | Column                                    | Description                                                                                                                                                                           |
 |-------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Skill / Technique**                     | The skill or technique name, specialization (in parentheses), and any notes. Select the notes icon ![](./images/icons/icn-notesExpand.svg) to open or close the notes for this skill. |
+| **Skill / Technique**                     | The skill or technique name, specialization (in parentheses), and any notes. Select the notes icon ![](images/icons/icn-notesExpand.svg) to open or close the notes for this skill. |
 | **SL**                                    | The calculated skill level, based on its controlling attribute and points spent.                                                                                                      |
 | **Rsl**                                   | The relative skill level compared to its controlling attribute. For example, `DX+2`.                                                                                                  |
 | **Pts**                                   | The total points you’ve invested in the skill.                                                                                                                                        |
-| ![](./images/icons/icn-pageReference.svg) | Page reference for the skill. See [Page References](Page%20References) for more details.                                                                                              |
-| ![](./images/icons/icn-source.svg)        | Tracks whether the skill matches the official **Master Library**. See _Master Library Syncing_ in [Character Sheet Overview](Character%20Sheet%20Overview)                            |
+| ![](images/icons/icn-pageReference.svg) | Page reference for the skill. See [Page References](Page%20References) for more details.                                                                                              |
+| ![](images/icons/icn-source.svg)        | Tracks whether the skill matches the official **Master Library**. See _Master Library Syncing_ in [Character Sheet Overview](Character%20Sheet%20Overview)                            |
 
 ## Adding skills
 
@@ -116,7 +116,7 @@ The Skill Detail Editor includes the following fields:
 | **Specialization**      | The specific specialty of the skill, if required ([B169](B169)).                                                                                                                                                        |
 | **Tech Level**          | The Tech Level associated with the skill, if applicable. This field is greyed out unless **Required** is checked.                                                                                                       |
 | **Required**            | If checked, the Tech Level must match for the skill to be available.                                                                                                                                                    |
-| **Notes**               | Notes about the skill. These appear below the skill in the list. Select the Scripting Guide ![](./images/icons/icn-scriptingGuide.svg) for instructions on including JavaScript. Supports [Markdown](Markdown%20Guide). |
+| **Notes**               | Notes about the skill. These appear below the skill in the list. Select the Scripting Guide ![](images/icons/icn-scriptingGuide.svg) for instructions on including JavaScript. Supports [Markdown](Markdown%20Guide). |
 | **VTT Notes**           | Notes for use in your Virtual Tabletop system. See your VTT’s documentation.                                                                                                                                            |
 | **Tags**                | Comma-separated [Tags](Tags) to help organize skills.                                                                                                                                                                   |
 | **Difficulty**          | Select the controlling attribute ([B167](B167)) and the difficulty level ([B168](B168)). Options include Easy, Average, Hard, Very Hard, and Wildcard ([B175](B175)).                                                   |
@@ -144,9 +144,9 @@ The toolbar above the Skill Editor gives you quick access to common actions:
 |:-------------------------------------------|-----------------------|--------------------------------------------------------------------------------------|
 | ![](images/icons/icn-help.svg)             | **Help**              | Opens the help page from the User Guide.                                             |
 | 100%                                       | **Zoom**              | Adjusts the display size of the Skill Editor.                                        |
-| ![](./images/icons/icn-applyChanges.svg)   | **Apply Changes**     | Saves and closes the Skill Editor.                                                   |
-| ![](./images/icons/icn-discardChanges.svg) | **Discard Changes**   | Exits without saving changes.                                                        |
-| ![](./images/icons/icn-substitutions.svg)  | **Set Substitutions** | Lets you enter values for skills with placeholders in their specialization or notes. |
+| ![](images/icons/icn-applyChanges.svg)   | **Apply Changes**     | Saves and closes the Skill Editor.                                                   |
+| ![](images/icons/icn-discardChanges.svg) | **Discard Changes**   | Exits without saving changes.                                                        |
+| ![](images/icons/icn-substitutions.svg)  | **Set Substitutions** | Lets you enter values for skills with placeholders in their specialization or notes. |
 
 ---
 

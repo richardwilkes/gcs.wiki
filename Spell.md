@@ -1,6 +1,6 @@
 # Scripting: Spell
 
-> [Return to the Scripting Guide.](../Scripting%20Guide)
+> [Return to the Scripting Guide.](Scripting%20Guide)
 
 This object represents a single Spell or Spell container.
 
@@ -40,4 +40,4 @@ The **For** column indicates whether the property or method is defined for a con
 |  C  | find        | name: string, tag: string                   | object[]    | Returns the Spells within the hierarchy of this container that match the given **name** and have the given **tag**, case-insensitively. When matching, an empty or undefined value passed in will match everything. | GCS 5.36+    |
 |  L  | findWeapons | melee: boolean, name: string, usage: string | object[]    | Returns the [Weapons](Weapon) that match the given **name** and **usage**, case-insensitively. When matching, an empty or undefined value passed in will match everything.                                          | GCS 5.41+    |
 
-> [Return to the Scripting Guide.](../Scripting%20Guide)
+> [Return to the Scripting Guide.](Scripting%20Guide)

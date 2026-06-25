@@ -21,7 +21,7 @@ See the **Table of Contents** below for a complete list of pages. Most pages cro
 If you can’t find what you’re looking for:
 
 - Ask in the [GCS Discord community](https://discord.gg/MKhuDPPagY).
-- View this **User Guide** in GCS (go to **Help > User Guide** or select **Help** ![](./images/icons/icn-help.svg) on the toolbar to go right to the relevant page).
+- View this **User Guide** in GCS (go to **Help > User Guide** or select **Help** ![](images/icons/icn-help.svg) on the toolbar to go right to the relevant page).
 - Check the [GURPS Character Sheet website](https://gurpscharactersheet.com/) for updates and releases.
 - Visit the [Troubleshooting](Troubleshooting) section.
 

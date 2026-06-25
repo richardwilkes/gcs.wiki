@@ -19,7 +19,7 @@ You can also create your own custom weapons.
 
 ## Melee Weapon list
 
-The **Melee Weapon list** on your character sheet includes the following columns. Select a column heading to sort ascending ![](./images/icons/icn-sortAscending.svg) or descending ![](./images/icons/icn-sortDescending.svg).
+The **Melee Weapon list** on your character sheet includes the following columns. Select a column heading to sort ascending ![](images/icons/icn-sortAscending.svg) or descending ![](images/icons/icn-sortDescending.svg).
 
 | Column           | Description                                                           |
 |------------------|-----------------------------------------------------------------------|
@@ -34,7 +34,7 @@ The **Melee Weapon list** on your character sheet includes the following columns
 
 ## Ranged Weapon list
 
-The **Ranged Weapon list** on your character sheet includes the following columns. Select a column heading to sort ascending ![](./images/icons/icn-sortAscending.svg) or descending ![](./images/icons/icn-sortDescending.svg).
+The **Ranged Weapon list** on your character sheet includes the following columns. Select a column heading to sort ascending ![](images/icons/icn-sortAscending.svg) or descending ![](images/icons/icn-sortDescending.svg).
 
 | Column            | Description                                                            |
 |-------------------|------------------------------------------------------------------------|
@@ -164,8 +164,8 @@ The toolbar above the Weapon Editor gives you quick access to common actions:
 |:-------------------------------------------|---------------------|------------------------------------------------|
 | ![](images/icons/icn-help.svg)             | **Help**            | Opens the help page from the User Guide.       |
 | 100%                                       | **Zoom**            | Adjusts the display size of the Weapon Editor. |
-| ![](./images/icons/icn-applyChanges.svg)   | **Apply Changes**   | Saves and closes the Weapon Editor.            |
-| ![](./images/icons/icn-discardChanges.svg) | **Discard Changes** | Exits without saving changes.                  |
+| ![](images/icons/icn-applyChanges.svg)   | **Apply Changes**   | Saves and closes the Weapon Editor.            |
+| ![](images/icons/icn-discardChanges.svg) | **Discard Changes** | Exits without saving changes.                  |
 
 ---
 

@@ -4,7 +4,7 @@ Prerequisites appear on the **Detail Editor** of [Traits](Traits), [Skills](Skil
 
 If you add something to your [character sheet](Character%20Sheet%20Overview) without meeting its requirements, GCS shows an error message below it.
 
-![](./images/screenshots/scrn-unmetPrerequisite.png)
+![](images/screenshots/scrn-unmetPrerequisite.png)
 
 Hover over the error to see what's missing.
 
@@ -13,15 +13,15 @@ Hover over the error to see what's missing.
 To add a prerequisite:
 
 1. Open the **Detail Editor** for the trait, skill, or spell.
-2. In the Prerequisite list, select **Add** ![](./images/icons/icn-add.svg).
+2. In the Prerequisite list, select **Add** ![](images/icons/icn-add.svg).
 
 To add a sub-list at a specific level:
 
-- Select **Add child** ![](./images/icons/icn-addChild.svg) next to that prerequisite.
+- Select **Add child** ![](images/icons/icn-addChild.svg) next to that prerequisite.
 
 To delete a requirement:
 
-- Select **Delete** ![](./images/icons/icn-delete.svg).
+- Select **Delete** ![](images/icons/icn-delete.svg).
 
 ## How a prerequisite is built
 
@@ -104,7 +104,7 @@ Lets you require spells by name, college, tag, or count.
 
 ### Script
 
-Requires a custom script to check the prerequisite. See the scripting guide ![](./images/icons/icn-scriptingGuide.svg) for more details.
+Requires a custom script to check the prerequisite. See the scripting guide ![](images/icons/icn-scriptingGuide.svg) for more details.
 
 - The script must return an **empty string** (`""`) if the prerequisite is met.
 - If the prerequisite is not met, return a **string describing what is missing**.
@@ -131,7 +131,7 @@ A sub-list is a **group of prerequisites nested inside another rule**. Use them 
 On the Detail Editor toolbar:
 
 - **Apply changes**: Select **Apply Changes** ![](images/icons/icn-applyChanges.svg) to save.
-- **Discard changes**: Select **Discard changes** ![](./images/icons/icn-discardChanges.svg) to exit without saving.
+- **Discard changes**: Select **Discard changes** ![](images/icons/icn-discardChanges.svg) to exit without saving.
 
 ---
 

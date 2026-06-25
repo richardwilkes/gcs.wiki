@@ -8,12 +8,12 @@ Containers let you **group and organize items**. For example:
 - Nest a **pouch** inside a **backpack** for equipment.
 - Group spells by college or theme.
 
-A container is identified by the **expand/collapse arrow** ![](./images/icons/icn-folderExpand.svg) next to its name. Depending on the type, you may also see extra details, such as **container type** (Traits) or **template choice settings** (Templates).
+A container is identified by the **expand/collapse arrow** ![](images/icons/icn-folderExpand.svg) next to its name. Depending on the type, you may also see extra details, such as **container type** (Traits) or **template choice settings** (Templates).
 
 Containers can also hold other containers, so you can build complex structures when needed.
 
-- Expand or collapse a container with the arrow ![](./images/icons/icn-folderExpand.svg).
-- Show or hide **all containers** with the expand/collapse button ![](./images/icons/icn-expand.svg).
+- Expand or collapse a container with the arrow ![](images/icons/icn-folderExpand.svg).
+- Show or hide **all containers** with the expand/collapse button ![](images/icons/icn-expand.svg).
 - Totals (points, weight, value) include all contents automatically, depending on container type.
 
 ## Creating a container
@@ -83,7 +83,7 @@ Containers for [Traits](Traits) include the following fields:
 | Trait Container Field | Description                                                                                                                                                 |
 |-----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Name**              | The container’s name (e.g., “Advantages,” “Psionic Powers,” “Alternate Form”).                                                                              |
-| **Notes**             | Notes that appear under the container. Select the Scripting Guide ![](./images/icons/icn-scriptingGuide.svg) for instructions on how to include JavaScript. |
+| **Notes**             | Notes that appear under the container. Select the Scripting Guide ![](images/icons/icn-scriptingGuide.svg) for instructions on how to include JavaScript. |
 | **VTT Notes**         | Notes for use in your Virtual Tabletop system. See your VTT’s documentation.                                                                                |
 | **User Description**  | Additional notes for your reference. These appear as a tooltip when you hover.                                                                              |
 | **Tags**              | Comma-separated [Tags](Tags) for organization.                                                                                                              |
@@ -149,9 +149,9 @@ The toolbar above a Container Editor gives you quick access to common actions:
 |:-------------------------------------------|-----------------------|-------------------------------------------------------------------|
 | ![](images/icons/icn-help.svg)             | **Help**              | Opens the help page from the User Guide.                          |
 | 100%                                       | **Zoom**              | Adjusts the display size of the Container Editor.                 |
-| ![](./images/icons/icn-applyChanges.svg)   | **Apply Changes**     | Saves and closes the Container Editor.                            |
-| ![](./images/icons/icn-discardChanges.svg) | **Discard Changes**   | Exits without saving changes.                                     |
-| ![](./images/icons/icn-substitutions.svg)  | **Set Substitutions** | Lets you enter values for items with placeholders in their notes. |
+| ![](images/icons/icn-applyChanges.svg)   | **Apply Changes**     | Saves and closes the Container Editor.                            |
+| ![](images/icons/icn-discardChanges.svg) | **Discard Changes**   | Exits without saving changes.                                     |
+| ![](images/icons/icn-substitutions.svg)  | **Set Substitutions** | Lets you enter values for items with placeholders in their notes. |
 
 ---
 

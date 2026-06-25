@@ -10,8 +10,8 @@ Changes are applied immediately. You don’t need to save.
 
 ## Managing Settings
 
-- **Reset settings to defaults:** Select **Reset** ![](./images/icons/icn-reset.svg).
-- **Import or export settings:** On the Settings toolbar, select **Menu** ![](./images/icons/icn-menu.svg), then choose:
+- **Reset settings to defaults:** Select **Reset** ![](images/icons/icn-reset.svg).
+- **Import or export settings:** On the Settings toolbar, select **Menu** ![](images/icons/icn-menu.svg), then choose:
   - **Import:** Load saved settings into GCS.
   - **Export:** Save your current settings as a file.
 

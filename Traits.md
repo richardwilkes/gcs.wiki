@@ -8,14 +8,14 @@ You can also create your own custom traits.
 
 ## Trait list
 
-The trait list on your character sheet includes the following columns. Select a column heading to sort ascending ![](./images/icons/icn-sortAscending.svg) or descending ![](./images/icons/icn-sortDescending.svg).
+The trait list on your character sheet includes the following columns. Select a column heading to sort ascending ![](images/icons/icn-sortAscending.svg) or descending ![](images/icons/icn-sortDescending.svg).
 
 | Column                                    | Description                                                                                                                                                 |
 |-------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Trait**                                 | The trait name and any notes or control rolls. Select the notes icon ![](./images/icons/icn-notesExpand.svg) to open or close the notes for this trait.     |
+| **Trait**                                 | The trait name and any notes or control rolls. Select the notes icon ![](images/icons/icn-notesExpand.svg) to open or close the notes for this trait.     |
 | **Pts**                                   | Total [character point](Character%20points) cost for the trait.                                                                                             |
-| ![](./images/icons/icn-pageReference.svg) | Page reference for the trait. See [Page References](Page%20References) for more details.                                                                    |
-| ![](./images/icons/icn-source.svg)        | Tracks whether the trait matches the official **Master Library**. See _Master Library Syncing_ in [Character Sheet Overview](Character%20Sheet%20Overview). |
+| ![](images/icons/icn-pageReference.svg) | Page reference for the trait. See [Page References](Page%20References) for more details.                                                                    |
+| ![](images/icons/icn-source.svg)        | Tracks whether the trait matches the official **Master Library**. See _Master Library Syncing_ in [Character Sheet Overview](Character%20Sheet%20Overview). |
 
 > [!TIP]
 > From the character sheet toolbar, you can quickly expand or collapse traits and notes:
@@ -43,7 +43,7 @@ When you add a trait:
 - The **Points block** updates automatically:
   - Advantages subtract from unspent points.
   - Disadvantages (negative points) add to unspent points.
-- Some traits include **substitutions** (for example, `@details@`). You can set these when first adding the trait, or later with **Set Substitutions** ![](./images/icons/icn-substitutions.svg) in the toolbar or by editing the notes directly in the **Trait Editor**.
+- Some traits include **substitutions** (for example, `@details@`). You can set these when first adding the trait, or later with **Set Substitutions** ![](images/icons/icn-substitutions.svg) in the toolbar or by editing the notes directly in the **Trait Editor**.
 - Some traits support multiple **modifiers**. When you first add a trait that has modifiers, GCS prompts you to select them. You can select one, several, or none. If you skip this step, you can add or edit modifiers later in the **Trait Detail Editor**. See [Trait Modifiers](Trait%20Modifiers) for more details.
 
 ## Managing traits
@@ -98,7 +98,7 @@ The Trait Detail Editor includes the following fields:
 | Trait Editor Field          | Description                                                                                                                                                                                                                            |
 |-----------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Name**                    | The trait's name.                                                                                                                                                                                                                      |
-| **Notes**                   | Notes about what the trait does. These appear below the trait in the list. Select the Scripting Guide ![](./images/icons/icn-scriptingGuide.svg) for instructions on how to include JavaScript. Supports [Markdown](Markdown%20Guide). |
+| **Notes**                   | Notes about what the trait does. These appear below the trait in the list. Select the Scripting Guide ![](images/icons/icn-scriptingGuide.svg) for instructions on how to include JavaScript. Supports [Markdown](Markdown%20Guide). |
 | **VTT Notes**               | Notes for use in your Virtual Tabletop system. See your VTT’s documentation.                                                                                                                                                           |
 | **User Description**        | Additional notes for your reference. These appear as a tooltip when you hover.                                                                                                                                                         |
 | **Tags**                    | Comma-separated [Tags](Tags) to help organize traits.                                                                                                                                                                                  |
@@ -132,9 +132,9 @@ The toolbar above the Trait Editor gives you quick access to common actions:
 |:-------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------------------------------------------|
 | ![](images/icons/icn-help.svg)             | **Help**              | Opens the help page from the User Guide.                                                                                                   |
 | 100%                                       | **Zoom**              | Adjusts the display size of the Trait Editor.                                                                                              |
-| ![](./images/icons/icn-applyChanges.svg)   | **Apply Changes**     | Saves and closes the Trait Editor.                                                                                                         |
-| ![](./images/icons/icn-discardChanges.svg) | **Discard Changes**   | Exits without saving changes.                                                                                                              |
-| ![](./images/icons/icn-substitutions.svg)  | **Set Substitutions** | Lets you enter values for traits with placeholders in their notes. For example, for _Enemy_ you can replace `@enemy@` with the foe's name. |
+| ![](images/icons/icn-applyChanges.svg)   | **Apply Changes**     | Saves and closes the Trait Editor.                                                                                                         |
+| ![](images/icons/icn-discardChanges.svg) | **Discard Changes**   | Exits without saving changes.                                                                                                              |
+| ![](images/icons/icn-substitutions.svg)  | **Set Substitutions** | Lets you enter values for traits with placeholders in their notes. For example, for _Enemy_ you can replace `@enemy@` with the foe's name. |
 
 > [!NOTE]
 > When you first add a trait with substitutions, a pop-up appears for you to fill them in.

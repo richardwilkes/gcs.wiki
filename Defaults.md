@@ -16,14 +16,14 @@ For example:
 To add a default:
 
 1. Open the skill, spell, or item’s **Detail Editor**.
-2. In the **Defaults** list, select **Add** ![](./images/icons/icn-add.svg).
+2. In the **Defaults** list, select **Add** ![](images/icons/icn-add.svg).
 3. Choose a **Source** (Attribute, FP, HP, Parry, Block, or Skill).
 4. Enter the **modifier** (e.g., `-5`, `+0`) and any other fields that appear.
 5. (Optional) Set a **Tech Level** condition.
 
 To delete a default:
 
-- Select **Delete** ![](./images/icons/icn-delete.svg).
+- Select **Delete** ![](images/icons/icn-delete.svg).
 
 ## How a default is built
 
@@ -75,7 +75,7 @@ Each default can include a **Tech Level** clause. This is used if the default on
 On the **Detail Editor** toolbar:
 
 - **Apply changes:** Select **Apply Changes** ![](images/icons/icn-applyChanges.svg) to save.
-- **Discard changes:** Select **Discard changes** ![](./images/icons/icn-discardChanges.svg) to exit without saving.
+- **Discard changes:** Select **Discard changes** ![](images/icons/icn-discardChanges.svg) to exit without saving.
 
 ---
 

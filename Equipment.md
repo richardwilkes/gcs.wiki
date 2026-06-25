@@ -10,7 +10,7 @@ Equipment is divided into two sections:
 
 ## Tracking encumbrance
 
-Carried items count toward encumbrance ([B17](B17)). The Equipment list automatically totals the weight of all carried gear and highlights your current encumbrance level ![](./images/icons/icn-weight.svg) in the **Encumbrance, Move & Dodge block**.
+Carried items count toward encumbrance ([B17](B17)). The Equipment list automatically totals the weight of all carried gear and highlights your current encumbrance level ![](images/icons/icn-weight.svg) in the **Encumbrance, Move & Dodge block**.
 
 ### Master Library
 
@@ -20,23 +20,23 @@ You can also create your own custom equipment.
 
 ## Equipment list
 
-The Equipment list on your character sheet includes the following columns. Select a column heading to sort ascending ![](./images/icons/icn-sortAscending.svg) or descending ![](./images/icons/icn-sortDescending.svg).
+The Equipment list on your character sheet includes the following columns. Select a column heading to sort ascending ![](images/icons/icn-sortAscending.svg) or descending ![](images/icons/icn-sortDescending.svg).
 
 Each section (Carried Equipment and Other Equipment) includes the **total weight and value** for all items in that section.
 
 | Column                                                                   | Description                                                                                                                                                    |
 |--------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **![](./images/icons/icn-applyChanges.svg)**                             | If checked, the equipment is **equipped** and any bonuses apply to your character. Available only for Carried Equipment.                                       |
+| **![](images/icons/icn-applyChanges.svg)**                             | If checked, the equipment is **equipped** and any bonuses apply to your character. Available only for Carried Equipment.                                       |
 | **#**                                                                    | Quantity of the item. Equipment with a quantity of zero won't add weapons to the [Melee and Ranged Weapons](Melee%20and%20Ranged%20Weapons) table.             |
-| **Carried Equipment**                                                    | The item's name and any notes, including usage information. Select the notes icon ![](./images/icons/icn-notesExpand.svg) to open or close the notes.          |
+| **Carried Equipment**                                                    | The item's name and any notes, including usage information. Select the notes icon ![](images/icons/icn-notesExpand.svg) to open or close the notes.          |
 | **TL**                                                                   | Tech level ([B22](B22))                                                                                                                                        |
 | **LC**                                                                   | Legality class ([B267](B267))                                                                                                                                  |
-| **![](./images/icons/icn-value.svg)**                                    | Value of one item                                                                                                                                              |
-| **![](./images/icons/icn-weight.svg)**                                   | Weight of one item                                                                                                                                             |
-| **![](./images/icons/icn-stack.svg) ![](./images/icons/icn-value.svg)**  | Total value, including any contained items.                                                                                                                    |
-| **![](./images/icons/icn-stack.svg) ![](./images/icons/icn-weight.svg)** | Total weight, including any contained items.                                                                                                                   |
-| **![](./images/icons/icn-pageReference.svg)**                            | Page reference for the equipment. See [Page References](Page%20References) for more details.                                                                   |
-| **![](./images/icons/icn-source.svg)**                                   | Tracks whether the equipment matches the official **Master Library**. See _Master Library Syncing_ in [Character Sheet Overview](Character%20Sheet%20Overview) |
+| **![](images/icons/icn-value.svg)**                                    | Value of one item                                                                                                                                              |
+| **![](images/icons/icn-weight.svg)**                                   | Weight of one item                                                                                                                                             |
+| **![](images/icons/icn-stack.svg) ![](images/icons/icn-value.svg)**  | Total value, including any contained items.                                                                                                                    |
+| **![](images/icons/icn-stack.svg) ![](images/icons/icn-weight.svg)** | Total weight, including any contained items.                                                                                                                   |
+| **![](images/icons/icn-pageReference.svg)**                            | Page reference for the equipment. See [Page References](Page%20References) for more details.                                                                   |
+| **![](images/icons/icn-source.svg)**                                   | Tracks whether the equipment matches the official **Master Library**. See _Master Library Syncing_ in [Character Sheet Overview](Character%20Sheet%20Overview) |
 
 ## Adding equipment
 
@@ -101,7 +101,7 @@ You can also increase levels from the **Edit** menu.
 
 [Containers](Containers) are items that can hold other items, such as backpacks or pouches (and other containers). These help organize gear and automatically total contained weight and value.
 
-Containers show an arrow ![](./images/icons/icn-folderExpand.svg) next their name. Select the arrow to expand/collapse its contents.
+Containers show an arrow ![](images/icons/icn-folderExpand.svg) next their name. Select the arrow to expand/collapse its contents.
 
 You can convert an item to a container (or a non-container):
 
@@ -134,7 +134,7 @@ The Equipment Detail Editor includes the following fields:
 | Equipment Editor Field       | Description                                                                                                                                                                                                           |
 |------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Name**                     | The item’s name.                                                                                                                                                                                                      |
-| **Notes**                    | Notes about the item. These appear below the item in the list. Select the Scripting Guide ![](./images/icons/icn-scriptingGuide.svg) for instructions on including JavaScript. Supports [Markdown](Markdown%20Guide). |
+| **Notes**                    | Notes about the item. These appear below the item in the list. Select the Scripting Guide ![](images/icons/icn-scriptingGuide.svg) for instructions on including JavaScript. Supports [Markdown](Markdown%20Guide). |
 | **VTT Notes**                | Notes for use in your Virtual Tabletop system. See your VTT’s documentation.                                                                                                                                          |
 | **Tech Level**               | The Tech Level ([B22](B22)) associated with the item, if applicable.                                                                                                                                                  |
 | **Legality Class**           | The Legality Class ([B267](B267)).                                                                                                                                                                                    |
@@ -170,9 +170,9 @@ The toolbar above the Equipment Editor gives you quick access to common actions:
 |:-------------------------------------------|-----------------------|-----------------------------------------------------------------------|
 | ![](images/icons/icn-help.svg)             | **Help**              | Opens the help page from the User Guide.                              |
 | 100%                                       | **Zoom**              | Adjusts the display size of the Equipment Editor.                     |
-| ![](./images/icons/icn-applyChanges.svg)   | **Apply Changes**     | Saves and closes the Equipment Editor.                                |
-| ![](./images/icons/icn-discardChanges.svg) | **Discard Changes**   | Exits without saving changes.                                         |
-| ![](./images/icons/icn-substitutions.svg)  | **Set Substitutions** | Lets you enter values for equipment with placeholders in their notes. |
+| ![](images/icons/icn-applyChanges.svg)   | **Apply Changes**     | Saves and closes the Equipment Editor.                                |
+| ![](images/icons/icn-discardChanges.svg) | **Discard Changes**   | Exits without saving changes.                                         |
+| ![](images/icons/icn-substitutions.svg)  | **Set Substitutions** | Lets you enter values for equipment with placeholders in their notes. |
 
 ---
 

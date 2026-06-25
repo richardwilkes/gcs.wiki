@@ -85,7 +85,7 @@ Tables are ideal when readers need to compare or scan structured information qui
 - For toolbar buttons without labels, add the **icon** after the name.
 - Omit alt text for icons (name already provides context).
 - Save all screenshots and icons to the `/images` folder.
-- Use relative paths in Markdown: `![](./images/icons/icn-add.svg)`
+- Use relative paths in Markdown: `![](images/icons/icn-add.svg)`
 
 ### Alerts
 

@@ -22,7 +22,7 @@ To log study time:
 
 1. Open the **Detail Editor** for the skill, spell, or trait.
 2. Update the **Standard Learning** value if you need fewer than 200 hours (for example, due to Talents or Magery).
-3. In the **Study** section, select **Add** ![](./images/icons/icn-add.svg).
+3. In the **Study** section, select **Add** ![](images/icons/icn-add.svg).
 4. Enter the details for the study entry (see below).
 
 Save your changes when you’re done. See **Saving study entries** below.
@@ -60,7 +60,7 @@ You can also enter **negative study hours** to track when study time was _conver
 
 To remove a study entry:
 
-- Select **Delete** ![](./images/icons/icn-delete.svg).
+- Select **Delete** ![](images/icons/icn-delete.svg).
 
 ## Gaining a point
 
@@ -78,7 +78,7 @@ When you’ve reached the required hours (normally 200), you must:
 On the Detail Editor toolbar:
 
 - **Apply changes:** Select **Apply Changes** ![](images/icons/icn-applyChanges.svg) to save.
-- **Discard changes:** Select **Discard changes** ![](./images/icons/icn-discardChanges.svg) to exit without saving.
+- **Discard changes:** Select **Discard changes** ![](images/icons/icn-discardChanges.svg) to exit without saving.
 
 ---
 

@@ -31,7 +31,7 @@ Before trying the issue-specific fixes below, you may want to try these quick st
 
 **How to fix:**
 
-1. Select **Restore** ![](./images/icons/icn-windowRestore.svg) on the **top-right corner** of the maximized window.
+1. Select **Restore** ![](images/icons/icn-windowRestore.svg) on the **top-right corner** of the maximized window.
 2. The window will shrink back to its normal size, and any other open windows or tabs will reappear.
 
 ---
@@ -66,7 +66,7 @@ See [Page References](Page%20References) for more details.
 
 | Warning Window - More info                      | Warning Window - Run anyway                     |
 |-------------------------------------------------|-------------------------------------------------|
-| ![](./images/screenshots/scrn-WinProtect01.png) | ![](./images/screenshots/scrn-WinProtect02.png) |
+| ![](images/screenshots/scrn-WinProtect01.png) | ![](images/screenshots/scrn-WinProtect02.png) |
 
 ---
 

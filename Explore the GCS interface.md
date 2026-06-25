@@ -45,8 +45,8 @@ You can:
 - Resize windows by dragging the dividers
 - Scroll horizontally or vertically within a window
 - Maximize a window to fill the width of GCS:
-  - Select **Maximize** ![](./images/icons/icn-windowMaximize.svg) on the top-right corner of the window.
-  - Select **Restore** ![](./images/icons/icn-windowRestore.svg) to return to side-by-side view.
+  - Select **Maximize** ![](images/icons/icn-windowMaximize.svg) on the top-right corner of the window.
+  - Select **Restore** ![](images/icons/icn-windowRestore.svg) to return to side-by-side view.
 
 ### Tabs
 

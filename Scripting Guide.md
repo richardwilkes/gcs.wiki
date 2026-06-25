@@ -12,22 +12,22 @@ My ST + DX is <script>$st + $dx</script> and my name is <script>entity.name</scr
 
 When your Javascript code is called, the following globals will be available for you to use:
 
-- [console](Scripting/Console)
-- [dice](Scripting/Dice)
-- [entity](./Scripting/Entity): The character sheet.
-- [Math](Scripting/Math%20Extensions) Extensions
-- [measure](Scripting/Measure)
+- [console](Console)
+- [dice](Dice)
+- [entity](Entity): The character sheet.
+- [Math](Math%20Extensions) Extensions
+- [measure](Measure)
 - self: This will be set to the object that the script is attached to. Note that in some cases, this will be `undefined`, such as for scripts attached to ancestries and notes from the sheet's Notes list. Possible types:
-  - [Attribute](Scripting/Attribute)
-  - [Encumbrance](Scripting/Encumbrance)
-  - [Equipment](Scripting/Equipment)
-  - [Equipment Modifiers](Scripting/Equipment%20Modifier)
-  - [Skills](Scripting/Skill)
-  - [Spells](Scripting/Spell)
-  - [Traits](Scripting/Trait)
-  - [Trait Modifiers](Scripting/Trait%20Modifier)
-  - [Weapon](Scripting/Weapon)
-- [Top-Level Functions](Scripting/Top-Level%20Functions)
+  - [Attribute](Attribute)
+  - [Encumbrance](Encumbrance)
+  - [Equipment](Scripting%20Equipment)
+  - [Equipment Modifiers](Equipment%20Modifier)
+  - [Skills](Skill)
+  - [Spells](Spell)
+  - [Traits](Trait)
+  - [Trait Modifiers](Trait%20Modifier)
+  - [Weapon](Weapon)
+- [Top-Level Functions](Top-Level%20Functions)
   - formatNum
   - iff
   - signedValue

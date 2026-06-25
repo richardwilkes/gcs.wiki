@@ -1,6 +1,6 @@
 # Scripting: Dice
 
-> [Return to the Scripting Guide.](../Scripting%20Guide)
+> [Return to the Scripting Guide.](Scripting%20Guide)
 
 This object provides dice specification manipulation utilities.
 
@@ -18,4 +18,4 @@ This object provides dice specification manipulation utilities.
 | sides      | diceSpec: string                                                   | number      | Returns the number of sides on each die in the **diceSpec.** For example, `dice.sides("2d+3")` would return `6`.                                                                                                                                                                                                                                                                                | GCS 5.36+    |
 | subtract   | left: string, right: string                                        | string      | Subtracts **right** dice specification from **left** one and returns a string with the new specification. For example, `dice.subtract("3d+1", "2d+2")` would return `1d-1`.                                                                                                                                                                                                                     | GCS 5.36+    |
 
-> [Return to the Scripting Guide.](../Scripting%20Guide)
+> [Return to the Scripting Guide.](Scripting%20Guide)

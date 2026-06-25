@@ -1,6 +1,6 @@
 # Scripting: Attribute
 
-> [Return to the Scripting Guide.](../Scripting%20Guide)
+> [Return to the Scripting Guide.](Scripting%20Guide)
 
 This object represents a single Attribute.
 
@@ -18,4 +18,4 @@ For convenience, if you pass the attribute object as a value, it will resolve as
 | current   | number  | The current value of the attribute. For attributes other than **pool**, this will always be the same as the maximum. | GCS 5.36+    |
 | isDecimal | boolean | True if values other than whole numbers might be present.                                                            | GCS 5.36+    |
 
-> [Return to the Scripting Guide.](../Scripting%20Guide)
+> [Return to the Scripting Guide.](Scripting%20Guide)

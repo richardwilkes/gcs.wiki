@@ -8,8 +8,8 @@ For building skill defaults, see [Defaults](Defaults).
 
 You can manage default settings the same way as other settings:
 
-- **Reset settings to defaults:** Select **Reset** ![](./images/icons/icn-reset.svg).
-- **Import or export settings:** On the Settings toolbar, select **Menu** ![](./images/icons/icn-menu.svg), then choose:
+- **Reset settings to defaults:** Select **Reset** ![](images/icons/icn-reset.svg).
+- **Import or export settings:** On the Settings toolbar, select **Menu** ![](images/icons/icn-menu.svg), then choose:
   - **Import:** Load saved settings into GCS.
   - **Export:** Save your current settings as a file.
 

@@ -15,16 +15,16 @@ You can also create your own custom spells.
 
 ## Spell list
 
-The spell list on your character sheet includes the following columns. Select a column heading to sort ascending ![](./images/icons/icn-sortAscending.svg) or descending ![](./images/icons/icn-sortDescending.svg).
+The spell list on your character sheet includes the following columns. Select a column heading to sort ascending ![](images/icons/icn-sortAscending.svg) or descending ![](images/icons/icn-sortDescending.svg).
 
 | Column                                        | Description                                                                                                                                                                |
 |-----------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Spell**                                     | The spell name and any notes, including Magic Ritual information. Select the notes icon ![](./images/icons/icn-notesExpand.svg) to open or close the notes for this spell. |
+| **Spell**                                     | The spell name and any notes, including Magic Ritual information. Select the notes icon ![](images/icons/icn-notesExpand.svg) to open or close the notes for this spell. |
 | **SL**                                        | The calculated skill level, based on its controlling attribute and points spent.                                                                                           |
 | **Rsl**                                       | The relative skill level compared to its controlling attribute. For example, `IQ+2`.                                                                                       |
 | **Pts**                                       | The total points you’ve invested in the spell.                                                                                                                             |
-| **![](./images/icons/icn-pageReference.svg)** | Page reference for the skill. See [Page References](Page%20References) for more details.                                                                                   |
-| **![](./images/icons/icn-source.svg)**        | Tracks whether the skill matches the official **Master Library**. See _Master Library Syncing_ in [Character Sheet Overview](Character%20Sheet%20Overview)                 |
+| **![](images/icons/icn-pageReference.svg)** | Page reference for the skill. See [Page References](Page%20References) for more details.                                                                                   |
+| **![](images/icons/icn-source.svg)**        | Tracks whether the skill matches the official **Master Library**. See _Master Library Syncing_ in [Character Sheet Overview](Character%20Sheet%20Overview)                 |
 
 ## Adding spells
 
@@ -139,7 +139,7 @@ The Spell Detail Editor includes the following fields:
 | Spell Editor Field                       | Description                                                                                                                                                                                        |
 |------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Name**                                 | The spell’s name.                                                                                                                                                                                  |
-| **Notes**                                | Notes about the spell. These appear below the spell in the list. Select the Scripting Guide ![](./images/icons/icn-scriptingGuide.svg) for instructions on including JavaScript.                   |
+| **Notes**                                | Notes about the spell. These appear below the spell in the list. Select the Scripting Guide ![](images/icons/icn-scriptingGuide.svg) for instructions on including JavaScript.                   |
 | **VTT Notes**                            | Notes for use in your Virtual Tabletop system. See your VTT’s documentation.                                                                                                                       |
 | **Tech Level**                           | The Tech Level associated with the spell, if applicable. This field is greyed out unless **Required** is checked.                                                                                  |
 | **Required**                             | If checked, the Tech Level must match for the spell to be available.                                                                                                                               |
@@ -176,9 +176,9 @@ The toolbar above the Spell Editor gives you quick access to common actions:
 |:-------------------------------------------|-----------------------|--------------------------------------------------------------------|
 | ![](images/icons/icn-help.svg)             | **Help**              | Opens the help page from the User Guide.                           |
 | 100%                                       | **Zoom**              | Adjusts the display size of the Spell Editor.                      |
-| ![](./images/icons/icn-applyChanges.svg)   | **Apply Changes**     | Saves and closes the Spell Editor.                                 |
-| ![](./images/icons/icn-discardChanges.svg) | **Discard Changes**   | Exits without saving changes.                                      |
-| ![](./images/icons/icn-substitutions.svg)  | **Set Substitutions** | Lets you enter values for spells with placeholders in their notes. |
+| ![](images/icons/icn-applyChanges.svg)   | **Apply Changes**     | Saves and closes the Spell Editor.                                 |
+| ![](images/icons/icn-discardChanges.svg) | **Discard Changes**   | Exits without saving changes.                                      |
+| ![](images/icons/icn-substitutions.svg)  | **Set Substitutions** | Lets you enter values for spells with placeholders in their notes. |
 
 ---
 

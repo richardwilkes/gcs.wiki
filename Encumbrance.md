@@ -1,6 +1,6 @@
 # Scripting: Encumbrance
 
-> [Return to the Scripting Guide.](../Scripting%20Guide)
+> [Return to the Scripting Guide.](Scripting%20Guide)
 
 This object holds encumbrance-related data for an [Entity](Entity).
 
@@ -20,4 +20,4 @@ This object holds encumbrance-related data for an [Entity](Entity).
 | carryOnBack              | number | The number of pounds that can be carried slung across the back.                             | GCS 5.36+    |
 | shiftSlightly            | number | The number of pounds that can be shifted slightly on a floor.                               | GCS 5.36+    |
 
-> [Return to the Scripting Guide.](../Scripting%20Guide)
+> [Return to the Scripting Guide.](Scripting%20Guide)

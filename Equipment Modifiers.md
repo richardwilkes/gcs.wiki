@@ -8,18 +8,18 @@ You can also create your own custom Equipment modifiers.
 
 ## Equipment Modifier list
 
-The **Equipment Modifier** section in the Equipment Detail Editor includes the following columns. Select a column heading to sort ascending ![](./images/icons/icn-sortAscending.svg) or descending ![](./images/icons/icn-sortDescending.svg).
+The **Equipment Modifier** section in the Equipment Detail Editor includes the following columns. Select a column heading to sort ascending ![](images/icons/icn-sortAscending.svg) or descending ![](images/icons/icn-sortDescending.svg).
 
 | Column                                        | Description                                                                                                                                                    |
 |-----------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **![](./images/icons/icn-applyChanges.svg)**  | If checked, the modifier is **enabled** and its effects apply to the item.                                                                                     |
-| **Equipment Modifier**                        | The modifier’s name and any notes. Select the notes icon ![](./images/icons/icn-notesExpand.svg) to open or close the notes.                                   |
+| **![](images/icons/icn-applyChanges.svg)**  | If checked, the modifier is **enabled** and its effects apply to the item.                                                                                     |
+| **Equipment Modifier**                        | The modifier’s name and any notes. Select the notes icon ![](images/icons/icn-notesExpand.svg) to open or close the notes.                                   |
 | **TL**                                        | The Tech Level.                                                                                                                                                |
 | **Cost Adjustment**                           | The calculated adjustment to the Equipment’s monetary cost.                                                                                                    |
 | **Weight Adjustment**                         | The calculated adjustment to the Equipment's weight.                                                                                                           |
 | **Tags**                                      | Tags used to help organize modifiers.                                                                                                                          |
-| **![](./images/icons/icn-pageReference.svg)** | Page reference for the modifier. See [Page References](Page%20References).                                                                                     |
-| **![](./images/icons/icn-source.svg)**        | Tracks whether the modifier matches the official **Master Library**. See _Master Library Syncing_ in [Character Sheet Overview](Character%20Sheet%20Overview). |
+| **![](images/icons/icn-pageReference.svg)** | Page reference for the modifier. See [Page References](Page%20References).                                                                                     |
+| **![](images/icons/icn-source.svg)**        | Tracks whether the modifier matches the official **Master Library**. See _Master Library Syncing_ in [Character Sheet Overview](Character%20Sheet%20Overview). |
 
 ## Adding Equipment modifiers
 
@@ -125,10 +125,10 @@ The toolbar above the Equipment Modifier Editor gives you quick access to common
 
 | Button                                     | Name                | Description                                                |
 |--------------------------------------------|---------------------|------------------------------------------------------------|
-| ![](./images/icons/icn-help.svg)           | **Help**            | Opens the help page from the User Guide.                   |
+| ![](images/icons/icn-help.svg)           | **Help**            | Opens the help page from the User Guide.                   |
 | 100%                                       | **Zoom**            | Adjusts the display size of the Equipment Modifier Editor. |
-| ![](./images/icons/icn-applyChanges.svg)   | **Apply Changes**   | Saves and closes the Equipment Modifier Editor.            |
-| ![](./images/icons/icn-discardChanges.svg) | **Discard Changes** | Exits without saving changes.                              |
+| ![](images/icons/icn-applyChanges.svg)   | **Apply Changes**   | Saves and closes the Equipment Modifier Editor.            |
+| ![](images/icons/icn-discardChanges.svg) | **Discard Changes** | Exits without saving changes.                              |
 
 ---
 

@@ -1,6 +1,6 @@
 # Scripting: Measure
 
-> [Return to the Scripting Guide.](../Scripting%20Guide)
+> [Return to the Scripting Guide.](Scripting%20Guide)
 
 This object provides measurement utilities.
 
@@ -21,4 +21,4 @@ Valid units for weights are: **oz, lb, \#, tn, t, g,** and **kg.**
 | modifier             | length: number, units: string, forSize: boolean | number      | Converts the given length into either a range modifier (if **forSize** is false) or a size modifier (if **forSize** is true).                      | GCS 5.36+    |
 | modifierToYards      | modifier: number                                | number      | Converts a range or size modifier into yards.                                                                                                      | GCS 5.36+    |
 
-> [Return to the Scripting Guide.](../Scripting%20Guide)
+> [Return to the Scripting Guide.](Scripting%20Guide)

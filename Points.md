@@ -1,6 +1,6 @@
 # Scripting: Points
 
-> [Return to the Scripting Guide.](../Scripting%20Guide)
+> [Return to the Scripting Guide.](Scripting%20Guide)
 
 This object holds a points breakdown for an [Entity](Entity).
 
@@ -16,4 +16,4 @@ This object holds a points breakdown for an [Entity](Entity).
 | skills        | number | The points spent on skills.                                           | GCS 5.43+    |
 | spells        | number | The points spent on spells.                                           | GCS 5.43+    |
 
-> [Return to the Scripting Guide.](../Scripting%20Guide)
+> [Return to the Scripting Guide.](Scripting%20Guide)

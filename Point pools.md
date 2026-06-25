@@ -32,10 +32,10 @@ You can customize or create new pools. This works the same way as editing [Attri
 
 To edit or add a pool:
 
-1. On the character sheet toolbar, select **Attributes** ![](./images/icons/icn-attributes.svg).
+1. On the character sheet toolbar, select **Attributes** ![](images/icons/icn-attributes.svg).
 2. On the editor, do one of the following:
    - **Edit** an existing **Pool** or **Pool Threshold**.
-   - Select **Add** ![](./images/icons/icn-add.svg) to add a new **Pool** or **Pool Threshold**.
+   - Select **Add** ![](images/icons/icn-add.svg) to add a new **Pool** or **Pool Threshold**.
 3. Fill in the fields in the form (see table below).
 4. On the Attribute toolbar, select **Apply Changes** ![](images/icons/icn-applyChanges.svg) to save.
 
@@ -50,7 +50,7 @@ You can add thresholds to show how effects change as your pool decreases.
 
 To add a point threshold:
 
-- Select **Add pool threshold** ![](./images/icons/icn-add.svg) on the Attribute entry.
+- Select **Add pool threshold** ![](images/icons/icn-add.svg) on the Attribute entry.
 
 Each threshold includes the following fields:
 
@@ -67,10 +67,10 @@ You can calculate thresholds using JavaScript methods. This is useful if you wan
 
 ## Managing point pools
 
-- **Discard changes:** Select **Discard changes** ![](./images/icons/icn-discardChanges.svg).
-- **Delete a threshold or pool:** Select **Delete** ![](./images/icons/icn-delete.svg).
-- **Reorder thresholds:** Drag a threshold using its grip ![](./images/icons/icn-grip.svg).
-- **Reset attributes (including point pools) to defaults:** Select **Reset** ![](./images/icons/icn-reset.svg) to restore your attributes to the default settings.
+- **Discard changes:** Select **Discard changes** ![](images/icons/icn-discardChanges.svg).
+- **Delete a threshold or pool:** Select **Delete** ![](images/icons/icn-delete.svg).
+- **Reorder thresholds:** Drag a threshold using its grip ![](images/icons/icn-grip.svg).
+- **Reset attributes (including point pools) to defaults:** Select **Reset** ![](images/icons/icn-reset.svg) to restore your attributes to the default settings.
 
 ## Default point pools
 

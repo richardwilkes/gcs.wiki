@@ -4,7 +4,7 @@ The **Calculator** in GCS provides quick tools for resolving common movement and
 
 To open the calculator from your [character sheet](Character%20Sheet%20Overview):
 
-- Select **Calculator** ![](./images/icons/icn-calculator.svg) from the **Character Sheet toolbar**.
+- Select **Calculator** ![](images/icons/icn-calculator.svg) from the **Character Sheet toolbar**.
 
 ## Jumping
 

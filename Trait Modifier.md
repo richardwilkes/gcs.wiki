@@ -1,6 +1,6 @@
 # Scripting: Trait Modifier
 
-> [Return to the Scripting Guide.](../Scripting%20Guide)
+> [Return to the Scripting Guide.](Scripting%20Guide)
 
 This object represents a single Trait Modifier. Only active Trait Modifiers (which are never containers) can be accessed via scripting.
 
@@ -13,4 +13,4 @@ This object represents a single Trait Modifier. Only active Trait Modifiers (whi
 | notes      | string              | The notes.                                                                       | GCS 5.41+    |
 | tags       | string[]            | The associated tags.                                                             | GCS 5.41+    |
 
-> [Return to the Scripting Guide.](../Scripting%20Guide)
+> [Return to the Scripting Guide.](Scripting%20Guide)
