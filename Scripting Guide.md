@@ -14,7 +14,7 @@ When your Javascript code is called, the following globals will be available for
 
 - [console](Scripting/Console)
 - [dice](Scripting/Dice)
-- [entity](Scripting/Entity): The character sheet.
+- [entity](./Scripting/Entity): The character sheet.
 - [Math](Scripting/Math%20Extensions) Extensions
 - [measure](Scripting/Measure)
 - self: This will be set to the object that the script is attached to. Note that in some cases, this will be `undefined`, such as for scripts attached to ancestries and notes from the sheet's Notes list. Possible types:
